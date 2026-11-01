@@ -284,212 +284,240 @@ BuildingIcons/Inventory Recorder
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/IoNet
+BuildingIcons/Io Defense Array
   rotate: false
   xy: 436, 298
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+BuildingIcons/IoNet
+  rotate: false
+  xy: 544, 406
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 BuildingIcons/Landing Beacon
   rotate: false
-  xy: 868, 730
+  xy: 328, 82
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Launchpad
   rotate: false
-  xy: 544, 298
+  xy: 652, 406
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Life Support System
   rotate: false
-  xy: 652, 406
+  xy: 760, 514
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Magnetic Tap
   rotate: false
-  xy: 436, 82
+  xy: 544, 190
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Memristive Memory Bank
+  rotate: false
+  xy: 760, 406
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Next-Gen Assembly Line
   rotate: false
-  xy: 1084, 730
+  xy: 652, 190
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Parallel Processor
   rotate: false
-  xy: 652, 190
+  xy: 868, 406
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Parts Recycler
   rotate: false
-  xy: 760, 298
+  xy: 976, 514
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Peer-to-Peer Network
   rotate: false
-  xy: 868, 406
+  xy: 1084, 622
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Pilot Plant
   rotate: false
-  xy: 976, 514
+  xy: 1192, 730
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Plume Converter
   rotate: false
-  xy: 652, 82
+  xy: 868, 298
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Polymer Synthesizer
   rotate: false
-  xy: 760, 190
+  xy: 976, 406
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Production Analysis Lab
   rotate: false
-  xy: 976, 406
+  xy: 1192, 622
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Project Thor
   rotate: false
-  xy: 1192, 622
+  xy: 760, 82
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Quantum-Safe Protocol
-  rotate: false
-  xy: 1300, 730
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Regenerator
+BuildingIcons/Quantum Gate Array
   rotate: false
   xy: 868, 190
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Reinforced Data Center
+BuildingIcons/Quantum-Safe Protocol
   rotate: false
   xy: 976, 298
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Resupply Chain
+BuildingIcons/Regenerator
   rotate: false
   xy: 1192, 514
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Seismic Dampening System
+BuildingIcons/Reinforced Data Center
+  rotate: false
+  xy: 1300, 622
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Resupply Chain
+  rotate: false
+  xy: 868, 82
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/SETI Array
   rotate: false
   xy: 976, 190
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+BuildingIcons/Seismic Dampening System
+  rotate: false
+  xy: 1408, 622
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 BuildingIcons/Space Elevator
-  rotate: false
-  xy: 1192, 406
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Synchrotron
-  rotate: false
-  xy: 1516, 730
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Tactical Simulator
   rotate: false
   xy: 976, 82
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Tectonic Harness
+BuildingIcons/Synchrotron
   rotate: false
-  xy: 1192, 298
+  xy: 1300, 406
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Tensor Processor
+BuildingIcons/Tactical Simulator
   rotate: false
   xy: 1408, 514
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Tokamak
+BuildingIcons/Tectonic Harness
   rotate: false
-  xy: 1084, 82
+  xy: 1624, 730
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Tube Alloys Project
+BuildingIcons/Tensor Processor
   rotate: false
   xy: 1192, 190
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Turrets
-  rotate: false
-  xy: 1300, 298
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Unit Development Center
+BuildingIcons/Tokamak
   rotate: false
   xy: 1516, 514
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+BuildingIcons/Tube Alloys Project
+  rotate: false
+  xy: 1732, 730
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Turrets
+  rotate: false
+  xy: 1192, 82
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Unit Development Center
+  rotate: false
+  xy: 1408, 298
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 BuildingIcons/Utility Fog Generator
   rotate: false
-  xy: 1624, 622
+  xy: 1516, 406
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Waste Reprocessor
   rotate: false
-  xy: 1732, 730
+  xy: 1624, 514
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -636,224 +664,231 @@ UnitIcons/Infiltration Rover
   index: -1
 UnitIcons/LR Drone Mk I
   rotate: false
-  xy: 544, 406
+  xy: 652, 514
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/LR Drone Mk II
   rotate: false
-  xy: 652, 514
+  xy: 760, 622
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Labor Drone
   rotate: false
-  xy: 760, 622
+  xy: 868, 730
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Laser Drill
   rotate: false
-  xy: 328, 82
+  xy: 436, 190
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Laser Sat
   rotate: false
-  xy: 436, 190
+  xy: 544, 298
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Light Crawler
   rotate: false
-  xy: 760, 514
+  xy: 868, 622
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Light Flyer
   rotate: false
-  xy: 868, 622
+  xy: 976, 730
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Light Rotorcraft
   rotate: false
-  xy: 976, 730
+  xy: 436, 82
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Memory Unit
   rotate: false
-  xy: 544, 190
+  xy: 652, 298
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Minigun Drone
   rotate: false
-  xy: 652, 298
+  xy: 868, 514
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Mobile Constructor
   rotate: false
-  xy: 760, 406
+  xy: 976, 622
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Mobile Turret
   rotate: false
-  xy: 868, 514
+  xy: 1084, 730
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Negotiations Unit
   rotate: false
-  xy: 976, 622
+  xy: 544, 82
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Orbital Bombardment Platform
   rotate: false
-  xy: 544, 82
+  xy: 760, 298
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Pistol Drone
   rotate: false
-  xy: 1084, 622
+  xy: 652, 82
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Plasma Cutter Drone
   rotate: false
-  xy: 1192, 730
+  xy: 760, 190
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Predator Drone
   rotate: false
-  xy: 868, 298
+  xy: 1084, 514
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Programming Unit
   rotate: false
-  xy: 1084, 514
+  xy: 1300, 730
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Railgun
   rotate: false
-  xy: 760, 82
+  xy: 1084, 406
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Research Unit
   rotate: false
-  xy: 1084, 406
+  xy: 1408, 730
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/SR Drone Mk I
   rotate: false
-  xy: 1300, 622
+  xy: 1084, 298
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/SR Drone Mk II
   rotate: false
-  xy: 1408, 730
+  xy: 1192, 406
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Scouting Rover
   rotate: false
-  xy: 868, 82
+  xy: 1300, 514
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Single-Stage Missile
   rotate: false
-  xy: 1084, 298
+  xy: 1516, 730
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Stinger Rotorcraft
   rotate: false
-  xy: 1300, 514
+  xy: 1084, 190
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Superpredator Drone
   rotate: false
-  xy: 1408, 622
+  xy: 1192, 298
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Tactical Unit
   rotate: false
-  xy: 1084, 190
+  xy: 1516, 622
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Tectonic Surge
   rotate: false
-  xy: 1300, 406
+  xy: 1084, 82
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Terraformer
   rotate: false
-  xy: 1516, 622
+  xy: 1300, 298
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Thermal Sheathing
   rotate: false
-  xy: 1624, 730
+  xy: 1408, 406
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Tripod
+  rotate: false
+  xy: 1624, 622
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Two-Stage Missile
   rotate: false
-  xy: 1408, 406
+  xy: 1300, 190
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Wildcat Rover
   rotate: false
-  xy: 1192, 82
+  xy: 1732, 622
   size: 100, 100
   orig: 100, 100
   offset: 0, 0

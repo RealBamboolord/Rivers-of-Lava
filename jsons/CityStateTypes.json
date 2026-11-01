@@ -93,11 +93,11 @@
     {
         "name": "Intel",
         "friendBonusUniques": [
-            "[+15]% spy effectiveness [in all cities]"
+           "[-15]% enemy spy effectiveness [in all cities]"
         ],
         "allyBonusUniques": [
-            "[-15]% enemy spy effectiveness [in all cities]",
-            "[+25]% spy effectiveness [in all cities]"
+            "[-25]% enemy spy effectiveness [in all cities]",
+            "[+25]% spy effectiveness [non-[in City-State cities]]"
         ],
         "color": [200, 255, 255]
     }

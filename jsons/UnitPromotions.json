@@ -42,7 +42,7 @@
 	},
 	{
 		"name": "Suppressive Fire",
-		"uniques": ["[+33]% Strength <vs [non-[Air]] units>"],
+		"uniques": ["[+33]% Strength <vs [{non-[Air]} {Non-City}] units>"],
 		"unitTypes": ["Aircraft", "Satellite"]
 	},
 	{
@@ -173,9 +173,7 @@
 	{
 		"name": "Scavenge Parts",
 		"uniques": [
-			"Heals [25] damage if it kills a unit",
-			"Earn [25]% of killed [Wounded] unit's [Strength] as [Parts]",
-			"Earn [25]% of the damage done to [City] units as [Parts]"
+			"Heals [25] damage if it kills a unit"
 		],
 		"unitTypes": ["Armored"]
 	},
@@ -247,7 +245,7 @@
 	{
 		"name": "[Plasma Cutter Drone] ability",
 		"uniques": [
-			"[+25]% Strength <when attacking>"
+			"Before engaging in combat performs an extra ranged attack with [75]% of melee combat strength"
 		]
 	},
 	{
@@ -311,11 +309,23 @@
 		]
 	},
 	{
+		"name": "Silent",
+		"uniques": [
+			"Invisible to non-adjacent units",
+			"Can see invisible [All] units",
+			"May enter foreign tiles without open borders"
+		]
+	},
+	{
 		"name": "Organic",
 		"uniques": [
 			"Uncapturable",
-			"[This Unit] loses the [Disrupted] status <upon gaining the [Disrupted] status>",
-			"[+15]% maintenance costs",
+			"[This Unit] loses the [Disrupted] status <upon gaining the [Disrupted] status>"
+		]
+	},
+	{
+		"name": "Humanity's Rage",
+		"uniques": [
 			"Instantly gain [3] [Morale] <upon defeating a [Military] unit>",
 			"Instantly gain [-1] [Morale] <upon being defeated>"
 		]

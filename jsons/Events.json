@@ -7,7 +7,6 @@
                 "text": "Mitigate it",
                 "uniques": [
                     "Instantly gain [-5] [Gold] <(modified by game speed)>",
-                    "Instantly gain [-5] [Parts] <(modified by game speed)>",
                     "Only available <if [Seismic Dampening System] is constructed>",
                     "Only available <if [Tectonic Harness] is not constructed>"
                 ]
@@ -16,7 +15,6 @@
                 "text": "Endure it",
                 "uniques": [
                     "Instantly gain [-50] [Gold] <(modified by game speed)>",
-                    "Instantly gain [-50] [Parts] <(modified by game speed)>",
                     "Only available <if [Seismic Dampening System] is not constructed>",
                     "Only available <if [Tectonic Harness] is not constructed>"
                 ]
@@ -38,7 +36,6 @@
                 "text": "Mitigate it",
                 "uniques": [
                     "Instantly gain [-10] [Gold] <(modified by game speed)>",
-                    "Instantly gain [-10] [Parts] <(modified by game speed)>",
                     "Only available <if [Seismic Dampening System] is constructed>",
                     "Only available <if [Tectonic Harness] is not constructed>"
                 ]
@@ -48,7 +45,6 @@
                 "uniques": [
                     "Instantly gain [-100] [Gold] <(modified by game speed)>",
                     "Instantly gain [-50] [Science] <(modified by game speed)>",
-                    "Instantly gain [-100] [Parts] <(modified by game speed)>",
                     "Only available <if [Seismic Dampening System] is not constructed>",
                     "Only available <if [Tectonic Harness] is not constructed>"
                 ]
@@ -70,7 +66,6 @@
                 "text": "Mitigate it",
                 "uniques": [
                     "Instantly gain [-15] [Gold] <(modified by game speed)>",
-                    "Instantly gain [-15] [Parts] <(modified by game speed)>",
                     "Only available <if [Seismic Dampening System] is constructed>",
                     "Only available <if [Tectonic Harness] is not constructed>"
                 ]
@@ -82,7 +77,6 @@
                     "Instantly gain [-100] [Science] <(modified by game speed)>",
                     "Instantly gain [-50] [Culture] <(modified by game speed)>",
                     "[-1] population in a random city",
-                    "Instantly gain [-200] [Parts] <(modified by game speed)>",
                     "Only available <if [Seismic Dampening System] is not constructed>",
                     "Only available <if [Tectonic Harness] is not constructed>"
                 ]
@@ -104,7 +98,6 @@
                 "text": "Mitigate it",
                 "uniques": [
                     "Instantly gain [-20] [Gold] <(modified by game speed)>",
-                    "Instantly gain [-20] [Parts] <(modified by game speed)>",
                     "Only available <if [Seismic Dampening System] is constructed>",
                     "Only available <if [Tectonic Harness] is not constructed>"
                 ]
@@ -117,7 +110,6 @@
                     "Instantly gain [-100] [Culture] <(modified by game speed)>",
                     "[-1] population in a random city",
                     "[-1] population in a random city",
-                    "Instantly gain [-400] [Parts] <(modified by game speed)>",
                     "Only available <if [Seismic Dampening System] is not constructed>",
                     "Only available <if [Tectonic Harness] is not constructed>"
                 ]
@@ -133,37 +125,111 @@
         ]
     },
     {
-        "name": "Seek Out Parts",
-        "text": "We have no building materials for our company. We must obtain more material to make progress.",
+        "name": "Free Advanced Unit",
+        "presentation": "None",
         "choices": [
             {
-                "text": "Obtain more material",
-                "uniques": ["Instantly gain [1] [Parts]", "Free [Labor Drone] appears"]
-            },
+                "text": "Free unit",
+                "uniques": ["Instantly gain [1] [Off-Switch]", "Free Great Person"]
+            }
+        ]
+    },
+    // aliens!
+    {
+        "name": "Extraterrestrial Signal",
+        "text": "We have detected a strange signal from a distant star. Could it be a sign of extraterrestrial intelligence?",
+        "choices": [
             {
-                "text": "Dismantle buildings for parts",
+                "text": "We should investigate!",
                 "uniques": [
-                    "Instantly gain [1] [Parts] <for every [[Waste Reprocessor] Buildings]>",
-                    "Sell [Waste Reprocessor] buildings [in all cities]",
-                    "Only available <if [Waste Reprocessor] is constructed>"
-                ]
-            },
-            {
-                "text": "Dismantle more buildings",
-                "uniques": [
-                    "Instantly gain [1] [Parts] <for every [[Parts Recycler] Buildings]>",
-                    "Sell [Parts Recycler] buildings [in all cities]",
-                    "Only available <if [Waste Reprocessor] is not constructed>"
+                    "Set [Extraterrestrial Signal] to [1] <hidden from users>",
+                    "Instantly gain [20] [Alien Countdown] <(modified by game speed)> <hidden from users>"
                 ]
             }
         ]
     },
     {
-        "name": "Free Advanced Unit",
+        "name": "Extraterrestrial Signal Competitor",
+        "text": "One of our competitors has detected a signal from a distant star. They may already be working on making first contact.",
+        "choices": [
+            {
+                "text": "We'd better work on catching up",
+                "uniques": [
+                    "Set [Extraterrestrial Signal] to [1] <hidden from users>",
+                    "Instantly gain [25] [Alien Countdown] <(modified by game speed)> <hidden from users>"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "First Contact",
         "presentation": "None",
         "choices": [
             {
-                "uniques": ["Instantly gain [1] [Off-Switch]", "Free Great Person"]
+                "text": "Friendly",
+                "uniques": [
+                    "Triggers a [Friendly First Contact] event"
+                ]
+            },
+            {
+                "text": "Hostile",
+                "uniques": [
+                    "Instantly gain [1] [Alien Countdown]",
+                    "Triggers a [Hostile First Contact] event"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Friendly First Contact",
+        "text": "The aliens have arrived, and they appear to want to communicate with us.",
+        "choices": [
+            {
+                "text": "Begin attempts to communicate",
+                "uniques": [
+                    "[+5]% Production when constructing [SETI Array] wonders [in all cities] <for [10] turns>",
+                    "Set [First Contact] to [1] <hidden from users>"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Hostile First Contact",
+        "text": "The aliens have arrived, and they are hostile! We're under attack!",
+        "choices": [
+            {
+                "text": "Brace for attack!",
+                "uniques": [
+                    "Set [Alien Invasion] to [1] <hidden from users>",
+                    "Instantly gain [20] [Alien Countdown] <(modified by game speed)> <hidden from users>",
+                    "[2] [Tripod]s rebel"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Alien Attack",
+        "text": "The aliens are continuing their attack, sending hostile units and firing on our factories from orbit!",
+        "choices": [
+            {
+                "text": "Brace for attack!",
+                "uniques": [
+                    "A [Tripod] rebels",
+                    "[-1] population in a random city",
+                    "Instantly gain [20] [Alien Countdown] <(modified by game speed)> <hidden from users>"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Io Defense Array Constructed",
+        "text": "A competing company has built the Io Defense Array! The aliens have been driven away, and our competition is now more armed and dangerous than before.",
+        "choices": [
+            {
+                "text": "We had better be careful",
+                "uniques": [
+                    "Set [Alien Invasion] to [0] <hidden from users>"
+                ]
             }
         ]
     }

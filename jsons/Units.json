@@ -8,18 +8,9 @@
 		"uniques": [
 			"Founds a new city <by consuming this unit>",
 			"Excess Food converted to Production when under construction",
-			"Requires at least [2] population",
-			"Costs [5] [Parts] <(modified by game speed)>"
+			"Requires at least [2] population"
 		],
-		"hurryCostModifier": 20,
 		"civilopediaText": [
-			{
-				"extraImage": "TileSets/FantasyHex/Units/Mobile Constructor",
-				"imageSize": 64
-			},
-			{
-				"Separator": true
-			},
 			{
 				"text": "This unit contains everything necessary to found an autonomous factory."
 			}
@@ -36,17 +27,9 @@
 		"uniques": [
 			"Founds a new city <by consuming this unit>",
 			"Excess Food converted to Production when under construction",
-			"Requires at least [2] population",
-			"Costs [5] [Parts] <(modified by game speed)>"
+			"Requires at least [2] population"
 		],
 		"civilopediaText": [
-			{
-				"extraImage": "TileSets/FantasyHex/Units/Colonizer",
-				"imageSize": 64
-			},
-			{
-				"Separator": true
-			},
 			{
 				"text": "The humans of the Bayesian Commune make it a point to settle the planet faster than the machines can."
 			}
@@ -59,22 +42,13 @@
 		"requiredTech": "Basic Survival",
 		"obsoleteTech": "Deep Extraction",
 		"movement": 2,
-		"hurryCostModifier": 20,
 		"uniques": [
 			"Can build [Land] improvements on tiles",
 			"Can build [Lava] improvements on tiles",
-			"Automation is a primary action",
-			"Costs [2] [Parts] <(modified by game speed)>"
+			"Automation is a primary action"
 		],
 		"cost": 70,
 		"civilopediaText": [
-			{
-				"extraImage": "TileSets/FantasyHex/Units/Labor Drone",
-				"imageSize": 64
-			},
-			{
-				"Separator": true
-			},
 			{
 				"text": "This unit is capable of reshaping terrain and establishing facilities vital to our factories' functioning, but it is incapable of self-defense."
 			}
@@ -89,17 +63,9 @@
 		"upgradesTo": "SR Drone Mk I",
 		"movement": 2,
 		"strength": 5,
-		"hurryCostModifier": 20,
 		"promotions": ["[Anti-Labor Drone] ability"],
 		"cost": 25,
 		"civilopediaText": [
-			{
-				"extraImage": "TileSets/FantasyHex/Units/Anti-Labor Drone",
-				"imageSize": 64
-			},
-			{
-				"Separator": true
-			},
 			{
 				"text": "When labor drones go wrong, they can quickly dismantle your terrain improvements."
 			}
@@ -109,7 +75,6 @@
 		"name": "Terraformer",
 		"unitType": "Civilian",
 		"movement": 4,
-		"hurryCostModifier": 20,
 		"requiredTech": "Deep Extraction",
 		"uniques": [
 			"Can build [Land] improvements on tiles",
@@ -118,18 +83,10 @@
 			"Automation is a primary action",
 			"Can pass through impassable tiles",
 			"Double movement in [Rough terrain]",
-			"Double movement in [Lava]",
-			"Costs [5] [Parts] <(modified by game speed)>"
+			"Double movement in [Lava]"
 		],
 		"cost": 140,
 		"civilopediaText": [
-			{
-				"extraImage": "TileSets/FantasyHex/Units/Terraformer",
-				"imageSize": 64
-			},
-			{
-				"Separator": true
-			},
 			{
 				"text": "These more advanced labor units are especially adept at navigating difficult terrain and quickly building vital improvements."
 			}
@@ -141,7 +98,6 @@
 		"replaces": "Terraformer",
 		"unitType": "Civilian",
 		"movement": 5,
-		"hurryCostModifier": 20,
 		"requiredTech": "Deep Extraction",
 		"uniques": [
 			"Can build [Land] improvements on tiles",
@@ -149,18 +105,10 @@
 			"[-50]% construction time for [All] improvements",
 			"Automation is a primary action",
 			"Can pass through impassable tiles",
-			"Ignores terrain cost",
-			"Costs [5] [Parts] <(modified by game speed)>"
+			"Ignores terrain cost"
 		],
 		"cost": 140,
 		"civilopediaText": [
-			{
-				"extraImage": "TileSets/FantasyHex/Units/Boring Machine",
-				"imageSize": 64
-			},
-			{
-				"Separator": true
-			},
 			{
 				"text": "Ex Aerospace's specialized labor units are the best on the moon at remaking Io's surface."
 			}
@@ -175,19 +123,8 @@
 		"movement": 2,
 		"strength": 5,
 		"cost": 25,
-		"hurryCostModifier": 20,
 		"attackSound": "nonmetalhit",
-		"uniques": [
-			"Costs [2] [Parts] <(modified by game speed)>"
-		],
 		"civilopediaText": [
-			{
-				"extraImage": "TileSets/FantasyHex/Units/Basic Drone",
-				"imageSize": 64
-			},
-			{
-				"Separator": true
-			},
 			{
 				"text": "Lightly armed and not very dangerous, this simple drone is the first military unit we're able to build before rediscovering more advanced technologies."
 			}
@@ -199,24 +136,15 @@
 		"movement": 2,
 		"strength": 3,
 		"cost": 15,
-		"hurryCostModifier": 20,
 		"requiredTech": "Basic Survival",
 		"obsoleteTech": "Iterative Design",
 		"upgradesTo": "Infiltration Rover",
 		"attackSound": "nonmetalhit",
 		"uniques": [
 			"Ignores terrain cost",
-			"Costs [2] [Parts] <(modified by game speed)>",
 			"Withdraws before melee combat <with [50]% chance>"
 		],
 		"civilopediaText": [
-			{
-				"extraImage": "TileSets/FantasyHex/Units/Scouting Rover",
-				"imageSize": 64
-			},
-			{
-				"Separator": true
-			},
 			{
 				"text": "These rovers aren't much for defending themselves or your factories, but they're good for exploring."
 			}
@@ -230,14 +158,12 @@
 		"movement": 2,
 		"strength": 3,
 		"cost": 15,
-		"hurryCostModifier": 20,
 		"requiredTech": "Basic Survival",
 		"obsoleteTech": "Iterative Design",
 		"upgradesTo": "Infiltration Rover",
 		"attackSound": "nonmetalhit",
 		"uniques": [
 			"Ignores terrain cost",
-			"Costs [2] [Parts] <(modified by game speed)>",
 			"Withdraws before melee combat <with [50]% chance>",
 			"Can see invisible [non-[Air]] units",
 			"Invisible to non-adjacent units",
@@ -245,13 +171,6 @@
 			"Can see over obstacles"
 		],
 		"civilopediaText": [
-			{
-				"extraImage": "TileSets/FantasyHex/Units/Wildcat Rover",
-				"imageSize": 64
-			},
-			{
-				"Separator": true
-			},
 			{
 				"text": "Wildcatter rovers are uniquely good at sneaking around and scouting out new terrain to find new claims."
 			}
@@ -266,22 +185,11 @@
 		"strength": 4,
 		"rangedStrength": 5,
 		"cost": 40,
-		"hurryCostModifier": 20,
 		"requiredTech": "Projectiles",
 		"obsoleteTech": "Logistics",
 		"upgradesTo": "LR Drone Mk I",
 		"attackSound": "shot",
-		"uniques": [
-			"Costs [2] [Parts] <(modified by game speed)>"
-		],
 		"civilopediaText": [
-			{
-				"extraImage": "TileSets/FantasyHex/Units/Pistol Drone",
-				"imageSize": 64
-			},
-			{
-				"Separator": true
-			},
 			{
 				"text": "Our first few advances in weaponry allow our drones to strike at a distance."
 			}
@@ -293,22 +201,11 @@
 		"movement": 2,
 		"strength": 8,
 		"cost": 50,
-		"hurryCostModifier": 20,
 		"requiredTech": "Basic Munitions",
 		"obsoleteTech": "Synthetic Compounds",
 		"upgradesTo": "SR Drone Mk II",
 		"attackSound": "metalhit",
-		"uniques": [
-			"Costs [2] [Parts] <(modified by game speed)>"
-		],
 		"civilopediaText": [
-			{
-				"extraImage": "TileSets/FantasyHex/Units/SR Drone Mk I",
-				"imageSize": 64
-			},
-			{
-				"Separator": true
-			},
 			{
 				"text": "A more robust drone than our initial offerings, well suited for defending our territory."
 			}
@@ -323,13 +220,11 @@
 		"range": 3,
 		"interceptRange": 3,
 		"cost": 60,
-		"hurryCostModifier": 20,
 		"requiredTech": "Basic Munitions",
 		//"obsoleteTech": "Synthetic Compounds",
 		"upgradesTo": "Railgun",
 		"attackSound": "artillery",
 		"uniques": [
-			"Costs [3] [Parts] <(modified by game speed)>",
 			"[+200]% Strength <vs cities> <when attacking>",
 			"Must set up to ranged attack"
 		]
@@ -340,15 +235,13 @@
 		"movement": 4,
 		"strength": 12,
 		"cost": 60,
-		"hurryCostModifier": 20,
 		"requiredTech": "Alloys",
 		"upgradesTo": "All-Terrain Crawler",
 		"obsoleteTech": "Distributed Assembly",
 		"uniques": [
 			"No defensive terrain bonus",
 			"Rough terrain penalty",
-			"Consumes [1] [Iron]",
-			"Costs [3] [Parts] <(modified by game speed)>"
+			"Consumes [1] [Iron]"
 		],
 		"attackSound": "tankshot"
 	},
@@ -361,14 +254,10 @@
 		"strength": 6,
 		"rangedStrength": 8,
 		"cost": 50,
-		"hurryCostModifier": 20,
 		"requiredTech": "Logistics",
 		"upgradesTo": "LR Drone Mk II",
 		"obsoleteTech": "Long-Distance Targeting",
-		"attackSound": "shot",
-		"uniques": [
-			"Costs [3] [Parts] <(modified by game speed)>"
-		]
+		"attackSound": "shot"
 	},
 	{
 		"name": "SR Drone Mk II",
@@ -376,14 +265,10 @@
 		"movement": 2,
 		"strength": 10,
 		"cost": 70,
-		"hurryCostModifier": 20,
 		"requiredTech": "Synthetic Compounds",
 		"obsoleteTech": "Crystallography",
 		"upgradesTo": "Predator Drone",
-		"attackSound": "shot",
-		"uniques": [
-			"Costs [3] [Parts] <(modified by game speed)>"
-		]
+		"attackSound": "shot"
 	},
 	{
 		"name": "Light Rotorcraft",
@@ -391,15 +276,13 @@
 		"movement": 4,
 		"strength": 10,
 		"cost": 60,
-		"hurryCostModifier": 20,
 		"requiredTech": "Low-Atmosphere Flight",
 		"attackSound": "shot",
 		"uniques": [
 			"Can move after attacking",
 			"Unable to capture cities",
 			"Consumes [1] [Aluminum]",
-			"May Paradrop to [Terrain] tiles up to [5] tiles away",
-			"Costs [3] [Parts] <(modified by game speed)>"
+			"May Paradrop to [Terrain] tiles up to [5] tiles away"
 		]
 	},
 	{
@@ -411,12 +294,10 @@
 		"range": 5,
 		"interceptRange": 5,
 		"cost": 60,
-		"hurryCostModifier": 20,
 		"requiredTech": "Low-Atmosphere Flight",
 		"attackSound": "shot",
 		"uniques": [
-			"Consumes [1] [Aluminum]",
-			"Costs [3] [Parts] <(modified by game speed)>"
+			"Consumes [1] [Aluminum]"
 		]
 	},
 	{
@@ -428,14 +309,12 @@
 		"interceptRange": 2,
 		"range": 2,
 		"cost": 60,
-		"hurryCostModifier": 20,
 		"requiredTech": "Low-Atmosphere Flight",
 		"attackSound": "machinegun",
 		"uniques": [
 			"Can move after attacking",
 			"Consumes [1] [Aluminum]",
-			"May Paradrop to [Terrain] tiles up to [5] tiles away",
-			"Costs [3] [Parts] <(modified by game speed)>"
+			"May Paradrop to [Terrain] tiles up to [5] tiles away"
 		]
 	},
 	{
@@ -444,11 +323,9 @@
 		"movement": 3,
 		"strength": 10,
 		"cost": 60,
-		"hurryCostModifier": 20,
 		"requiredTech": "Iterative Design",
 		"attackSound": "nonmetalhit",
 		"uniques": [
-			"Costs [3] [Parts] <(modified by game speed)>",
 			"Withdraws before melee combat <with [50]% chance>",
 			"May enter foreign tiles without open borders",
 			"Invisible to non-adjacent units",
@@ -464,15 +341,11 @@
 		"strength": 50,
 		"rangedStrength": 50,
 		"range": 10,
-		"hurryCostModifier": 20,
 		"cost": 60,
 		"requiredTech": "Long-Distance Targeting",
 		"obsoleteTech": "High Orbit",
 		"upgradesTo": "Two-Stage Missile",
-		"attackSound": "missile",
-		"uniques": [
-			"Costs [3] [Parts] <(modified by game speed)>"
-		]
+		"attackSound": "missile"
 	},
 	{
 		"name": "High-Altitude Defender",
@@ -482,12 +355,10 @@
 		"rangedStrength": 40,
 		"range": 3,
 		"interceptRange": 3,
-		"hurryCostModifier": 20,
 		"cost": 60,
 		"requiredTech": "Spaceflight",
 		"attackSound": "missile",
 		"uniques": [
-			"Costs [4] [Parts] <(modified by game speed)>",
 			"Must set up to ranged attack",
 			"[+200]% Strength <vs cities> <when attacking>"
 		],
@@ -501,30 +372,24 @@
 		"rangedStrength": 20,
 		"range": 2,
 		"interceptRange": 2,
-		"hurryCostModifier": 20,
 		"cost": 60,
 		"attackSound": "machinegun",
 		"requiredTech": "Long-Distance Targeting",
 		"obsoleteTech": "Cybernetics",
-		"upgradesTo": "Minigun Drone",
-		"uniques": [
-			"Costs [4] [Parts] <(modified by game speed)>"
-		]
+		"upgradesTo": "Minigun Drone"
 	},
 	{
 		"name": "All-Terrain Crawler",
 		"unitType": "Armored",
 		"movement": 4,
 		"strength": 25,
-		"hurryCostModifier": 20,
 		"cost": 70,
 		"attackSound": "tankshot",
 		"requiredTech": "Distributed Assembly",
 		"obsoleteTech": "Planetary Engineering",
 		"upgradesTo": "Heavy Crawler",
 		"uniques": [
-			"Consumes [1] [Iron]",
-			"Costs [5] [Parts] <(modified by game speed)>"
+			"Consumes [1] [Iron]"
 		]
 	},
 	{
@@ -534,7 +399,6 @@
 		"unitType": "Armored",
 		"movement": 3,
 		"strength": 25,
-		"hurryCostModifier": 20,
 		"cost": 70,
 		"attackSound": "tankshot",
 		"requiredTech": "Distributed Assembly",
@@ -542,7 +406,6 @@
 		"upgradesTo": "Heavy Crawler",
 		"uniques": [
 			"Consumes [1] [Iron]",
-			"Costs [5] [Parts] <(modified by game speed)>",
 			"[+300]% Strength <vs cities> <when attacking>",
 			"Can only attack [City] units",
 			"[+50]% Strength <when defending>"
@@ -554,14 +417,12 @@
 		"unitType": "Melee Drone",
 		"movement": 2,
 		"strength": 30,
-		"hurryCostModifier": 20,
 		"cost": 80,
 		"attackSound": "shot",
 		"requiredTech": "Crystallography",
 		"obsoleteTech": "Mantle Mining",
 		"upgradesTo": "Superpredator Drone",
 		"uniques": [
-			"Costs [4] [Parts] <(modified by game speed)>",
 			"Heals [15] damage if it kills a unit"
 		]	
 	},
@@ -572,7 +433,6 @@
 		"unitType": "Melee Drone",
 		"movement": 2,
 		"strength": 30,
-		"hurryCostModifier": 20,
 		"cost": 80,
 		"attackSound": "shot",
 		"requiredTech": "Crystallography",
@@ -580,7 +440,6 @@
 		"upgradesTo": "Superpredator Drone",
 		"promotions": ["[Plasma Cutter Drone] ability", "Anti-Materiel"],
 		"uniques": [
-			"Costs [4] [Parts] <(modified by game speed)>",
 			"Heals [15] damage if it kills a unit"
 		]	
 	},
@@ -589,15 +448,13 @@
 		"unitType": "Armored",
 		"movement": 4,
 		"strength": 40,
-		"hurryCostModifier": 20,
 		"cost": 60,
 		"requiredTech": "Planetary Engineering",
 		"obsoleteTech": "Geomagnetic Power",
 		"upgradesTo": "Assault Mech",
 		"attackSound": "tankshot",
 		"uniques": [
-			"Consumes [1] [Iron]",
-			"Costs [5] [Parts] <(modified by game speed)>"
+			"Consumes [1] [Iron]"
 		]
 	},
 	{
@@ -608,15 +465,13 @@
 		"rangedStrength": 40,
 		"range": 3,
 		"interceptRange": 3,
-		"hurryCostModifier": 20,
 		"cost": 60,
 		"requiredTech": "High-Temp Superconductors",
 		"attackSound": "artillery",
 		"uniques": [
 			"Must set up to ranged attack",
 			"[+200]% Strength <vs cities> <when attacking>",
-			"Consumes [1] [Iron]",
-			"Costs [5] [Parts] <(modified by game speed)>"
+			"Consumes [1] [Iron]"
 		]
 	},
 
@@ -628,7 +483,6 @@
 		"rangedStrength": 50,
 		"range": 10,
 		"interceptRange": 10,
-		"hurryCostModifier": 20,
 		"cost": 200,
 		"requiredTech": "High Orbit",
 		"obsoleteTech": "Interplanetary Transit",
@@ -637,8 +491,7 @@
 		"uniques": [
 			"[+150]% Strength <vs [Space] units>",
 			"[+150]% Strength <vs [Missile] units>",
-			"Consumes [1] [Aluminum]",
-			"Costs [5] [Parts] <(modified by game speed)>"
+			"Consumes [1] [Aluminum]"
 		]
 	},
 	{
@@ -648,12 +501,10 @@
 		"strength": 100,
 		"rangedStrength": 100,
 		"range": 15,
-		"hurryCostModifier": 20,
 		"cost": 200,
 		"requiredTech": "High Orbit",
 		"attackSound": "missile",
 		"uniques": [
-			"Costs [5] [Parts] <(modified by game speed)>",
 			"Damage taken from interception reduced by [25]%"
 		]
 	},
@@ -672,8 +523,6 @@
 			"Blast radius [2]",
 			"Only available <if [Tube Alloys Project] is constructed>",
 			"Consumes [1] [Actinides]",
-			"Consumes [1] [Parts]",
-			"Costs [50] [Parts] <(modified by game speed)>",
 			"Damage taken from interception reduced by [25]%"
 		]
 	},
@@ -685,15 +534,11 @@
 		"rangedStrength": 40,
 		"range": 2,
 		"interceptRange": 2,
-		"hurryCostModifier": 20,
 		"cost": 100,
 		"attackSound": "machinegun",
 		"requiredTech": "Cybernetics",
 		"obsoleteTech": "Interplanetary Transit",
-		"upgradesTo": "Autocannon Drone",
-		"uniques": [
-			"Costs [5] [Parts] <(modified by game speed)>"
-		]
+		"upgradesTo": "Autocannon Drone"
 	},
 	{
 		"name": "Flare Sat",
@@ -703,15 +548,13 @@
 		"rangedStrength": 75,
 		"range": 10,
 		"interceptRange": 10,
-		"hurryCostModifier": 20,
 		"cost": 300,
 		"requiredTech": "Interplanetary Transit",
 		"attackSound": "jetgun",
 		"uniques": [
 			"[+150]% Strength <vs [Space] units>",
 			"[+150]% Strength <vs [Missile] units>",
-			"Consumes [1] [Helium-3]",
-			"Costs [5] [Parts] <(modified by game speed)>"
+			"Consumes [1] [Helium-3]"
 		]
 	},
 	{
@@ -722,14 +565,12 @@
 		"rangedStrength": 50,
 		"range": 2,
 		"interceptRange": 2,
-		"hurryCostModifier": 20,
 		"cost": 200,
 		"attackSound": "machinegun",
 		"requiredTech": "Interplanetary Transit",
 		"upgradesTo": "Heavy Turret Drone",
 		"obsoleteTech": "Superluminal Motion",
 		"uniques": [
-			"Costs [10] [Parts] <(modified by game speed)>",
 			"[1] additional attacks per turn"
 		]
 	},
@@ -742,7 +583,6 @@
 		"strength": 150,
 		"rangedStrength": 150,
 		"range": 50,
-		"hurryCostModifier": 20,
 		"cost": 1000,
 		"requiredTech": "Breakthrough Propulsion",
 		"attackSound": "nuke",
@@ -758,9 +598,7 @@
 			"Cannot be carried by [All] units",
 			"[+200]% Strength <vs cities> <when attacking>",
 			"Destroys tile improvements when attacking",
-			"Costs [100] [Parts] <(modified by game speed)>",
 			"Consumes [1] [Helium-3]",
-			"Consumes [1] [Parts]",
 			"[This Unit] gets a name from the [Station] group",
 			"Destroys [non-[Capital]] cities instead of capturing"
 		]
@@ -774,7 +612,6 @@
 		"strength": 180,
 		"rangedStrength": 180,
 		"range": 50,
-		"hurryCostModifier": 20,
 		"cost": 1000,
 		"requiredTech": "Breakthrough Propulsion",
 		"attackSound": "nuke",
@@ -790,9 +627,7 @@
 			"Cannot be carried by [All] units",
 			"[+200]% Strength <vs cities> <when attacking>",
 			"Destroys tile improvements when attacking",
-			"Costs [100] [Parts] <(modified by game speed)>",
 			"Consumes [1] [Helium-3]",
-			"Consumes [1] [Parts]",
 			"[This Unit] gets a name from the [Hammer] group",
 			"Destroys [non-[Capital]] cities instead of capturing"
 		]
@@ -802,14 +637,12 @@
 		"unitType": "Melee Drone",
 		"movement": 3,
 		"strength": 50,
-		"hurryCostModifier": 20,
 		"cost": 200,
 		"attackSound": "shot",
 		"requiredTech": "Mantle Mining",
 		"upgradesTo": "Hunter-Killer Drone",
 		"obsoleteTech": "Core Mining",
 		"uniques": [
-			"Costs [10] [Parts] <(modified by game speed)>",
 			"Heals [20] damage if it kills a unit"
 		]	
 	},
@@ -818,12 +651,10 @@
 		"unitType": "Armored",
 		"movement": 5,
 		"strength": 60,
-		"hurryCostModifier": 20,
 		"cost": 200,
 		"attackSound": "tankshot",
 		"requiredTech": "Geomagnetic Power",
 		"uniques": [
-			"Costs [10] [Parts] <(modified by game speed)>",
 			"Consumes [1] [Iron]"
 		]	
 	},
@@ -833,12 +664,10 @@
 		"unitType": "Melee Drone",
 		"movement": 3,
 		"strength": 60,
-		"hurryCostModifier": 20,
 		"cost": 300,
 		"attackSound": "shot",
 		"requiredTech": "Core Mining",
 		"uniques": [
-			"Costs [12] [Parts] <(modified by game speed)>",
 			"Heals [25] damage if it kills a unit"
 		]	
 	},
@@ -850,12 +679,10 @@
 		"rangedStrength": 65,
 		"range": 2,
 		"interceptRange": 2,
-		"hurryCostModifier": 20,
 		"cost": 200,
 		"attackSound": "machinegun",
 		"requiredTech": "Superluminal Motion",
 		"uniques": [
-			"Costs [12] [Parts] <(modified by game speed)>",
 			"[1] additional attacks per turn"
 		],
 		"promotions": ["Interceptor", "ASAT"]
@@ -872,11 +699,9 @@
 		"attackSound": "nuke",
 		"requiredTech": "Tectonic Weapons",
 		"uniques": [
-			"Costs [100] [Parts] <(modified by game speed)>",
 			"Consumes [1] [Antimatter]",
-			"Consumes [1] [Parts]",
 			"Nuclear weapon of Strength [2]",
-			"Blast radius [3]",
+			"Blast radius [2]",
 			"Only available <if [Tube Alloys Project] is constructed>",
 			"Only available <if [Seismic Dampening System] is constructed>",
 			"Cannot be carried by [All] units"
@@ -898,8 +723,7 @@
 			"Uncapturable",
 			"Can be added to [The Core Miner] in the Capital",
 			"Limited to [1] per Civilization",
-			"Only available <when [Scientific] Victory is enabled>",
-			"Costs [100] [Parts] <(modified by game speed)>"
+			"Only available <when [Scientific] Victory is enabled>"
 		]
 	},
 	{
@@ -916,8 +740,7 @@
 			"Uncapturable",
 			"Can be added to [The Core Miner] in the Capital",
 			"Limited to [1] per Civilization",
-			"Only available <when [Scientific] Victory is enabled>",
-			"Costs [100] [Parts] <(modified by game speed)>"
+			"Only available <when [Scientific] Victory is enabled>"
 		]
 	},
 	{
@@ -934,8 +757,7 @@
 			"Uncapturable",
 			"Can be added to [The Core Miner] in the Capital",
 			"Limited to [1] per Civilization",
-			"Only available <when [Scientific] Victory is enabled>",
-			"Costs [100] [Parts] <(modified by game speed)>"
+			"Only available <when [Scientific] Victory is enabled>"
 		]
 	},
 	{
@@ -953,8 +775,7 @@
 			"Uncapturable",
 			"Can be added to [The Core Miner] in the Capital",
 			"Limited to [1] per Civilization",
-			"Only available <when [Scientific] Victory is enabled>",
-			"Costs [100] [Parts] <(modified by game speed)>"
+			"Only available <when [Scientific] Victory is enabled>"
 		]
 	},
 	
@@ -1058,5 +879,29 @@
 			"Uncapturable"
 		],
 		"movement": 4
+	},
+	{
+		"name": "Tripod",
+		"unitType": "Siege",
+		"uniqueTo": "Barbarians",
+		"strength": 15,
+		"rangedStrength": 15,
+		"movement": 4,
+		"range": 2,
+		"uniques": [
+			"Ignores terrain cost",
+			"Can move after attacking",
+			"Unavailable <for [non-[Barbarians]] Civilizations> <hidden from users>",
+			"Unavailable <when number of [[Alien Invasion] resource of [Major] Civilizations] is less than [1]> <hidden from users>",
+			"Uncapturable",
+			"[+2] Strength <for every [[[Era Strength] resource of [Major] Civilizations] / [Remaining [Major] Civilizations]]> <if [Io Defense Array] is not constructed by anybody> <hidden from users>",
+			"[+15]% Strength <for every [[[Era Strength] resource of [Major] Civilizations] / [Remaining [Major] Civilizations]]> <if [Io Defense Array] is not constructed by anybody> <hidden from users>",
+			"[-50]% Strength <if [Io Defense Array] is constructed by anybody>"
+		],
+		"civilopediaText": [
+			{
+				"text": "A fearsome invader from another world."
+			}
+		]
 	}
 ]

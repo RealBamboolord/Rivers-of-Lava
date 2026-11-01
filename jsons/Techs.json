@@ -217,6 +217,12 @@
                         "prerequisites": ["Precision Machining", "Low-Atmosphere Flight"]
                   },
                   {
+                        "name": "Solid State Physics",
+                        "row": 4,
+                        "quote": "",
+                        "prerequisites": ["Precision Machining", "Synthetic Compounds"]
+                  },
+                  {
                         "name": "Distributed Assembly",
                         "row": 5,
                         "quote": "",
@@ -254,7 +260,7 @@
                         "name": "Crystallography",
                         "row": 3,
                         "quote": "",
-                        "prerequisites": ["Distributed Assembly", "Deep Extraction"]
+                        "prerequisites": ["Solid State Physics", "Distributed Assembly", "Deep Extraction"]
                   },
                   {
                         "name": "Fuzzy Logic",
@@ -272,7 +278,7 @@
                         "name": "Metamaterials",
                         "row": 9,
                         "quote": "",
-                        "prerequisites": ["Neural Networks"]
+                        "prerequisites": ["Solid State Physics", "Neural Networks"]
                   }
             ]
       },

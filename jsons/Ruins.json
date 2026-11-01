@@ -17,6 +17,12 @@
         "name": "labor reinforcements",
         "notification": "A [Labor Drone] has been sent to join us!",
         "uniques": ["Free [Labor Drone] found in the ruins"],
+        "color": "#CDDDF4"
+    },
+    {
+        "name": "unit reinforcements",
+        "notification": "A [Basic Drone] has been sent to join us!",
+        "uniques": ["Free [Basic Drone] found in the ruins", "Only available <before the [Expanding era]>"],
         "color": "#228b22"
     },
     {
@@ -52,7 +58,7 @@
     {
         "name": "reveal nearby Rogue robot factories",
         "notification": "We have received intel about Rogue robot activity. Nearby Rogue robot factories are revealed!",
-        "uniques": ["Reveal up to [All] [Barbarian encampment] within a [10] tile radius"],
+        "uniques": ["Reveal up to [All] [Marks a barbarian camp] within a [10] tile radius"],
         "color": "#ff0000"
     },
     {
@@ -60,11 +66,5 @@
         "notification": "We have received data about nearby geography from the supply drop!",
         "uniques": ["From a randomly chosen tile [4] tiles away from the ruins, reveal tiles up to [4] tiles away with [80]% chance"],
         "color": "#dcdcdc"
-    },
-    {
-        "name": "building materials",
-        "notification": "We have found useful building materials in the supply drop!",
-        "uniques": ["Instantly provides [20] [Parts]"],
-        "color": "#2f4f4f"
     }
 ]

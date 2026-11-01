@@ -347,37 +347,44 @@ TechIcons/Smelting
   orig: 100, 100
   offset: 0, 0
   index: -1
-TechIcons/Spaceflight
+TechIcons/Solid State Physics
   rotate: false
   xy: 1084, 190
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TechIcons/Superluminal Motion
+TechIcons/Spaceflight
   rotate: false
   xy: 1192, 298
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TechIcons/Surface Breaking
+TechIcons/Superluminal Motion
   rotate: false
   xy: 1084, 82
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TechIcons/Synthetic Compounds
+TechIcons/Surface Breaking
   rotate: false
   xy: 1192, 190
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TechIcons/Tectonic Weapons
+TechIcons/Synthetic Compounds
   rotate: false
   xy: 1300, 298
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TechIcons/Tectonic Weapons
+  rotate: false
+  xy: 1192, 82
   size: 100, 100
   orig: 100, 100
   offset: 0, 0

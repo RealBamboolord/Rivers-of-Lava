@@ -16,14 +16,17 @@
         "baseUnitBuyCost": 200,
         "embarkDefense": 10,
         "startPercent": 0,
-        "citySound": "cityIndustrial"
+        "citySound": "cityIndustrial",
+        "uniques": [
+            "Provides [1] [Era Strength] <hidden from users>"
+        ]
     },
     {
         "name": "Expanding era",
         "researchAgreementCost": 150,
         "startingSettlerCount": 1,
         "startingSettlerUnit": "Mobile Constructor",
-        "startingWorkerCount": 0,
+        "startingWorkerCount": 1,
         "startingWorkerUnit": "Labor Drone",
         "startingMilitaryUnitCount": 2,
         "startingMilitaryUnit": "SR Drone Mk I",
@@ -32,9 +35,12 @@
         "settlerPopulation": 1,
         "baseUnitBuyCost": 200,
         "embarkDefense": 10,
-        "startPercent": 10,
+        "startPercent": 100,
         "citySound": "cityIndustrial",
-        "iconRGB": [233, 31, 99]
+        "iconRGB": [233, 31, 99],
+        "uniques": [
+            "Provides [2] [Era Strength] <hidden from users>"
+        ]
     },
     {
         "name": "Exploiting era",
@@ -51,10 +57,13 @@
         "settlerBuildings": ["Distributed Processor"],
         "baseUnitBuyCost": 200,
         "embarkDefense": 10,
-        "startPercent": 25,
+        "startPercent": 20,
         "citySound": "cityIndustrial",
         "iconRGB": [157, 39, 176],
-        "uniques": ["Every major Civilization gains a spy once a civilization enters this era"]
+        "uniques": [
+            "Every major Civilization gains a spy once a civilization enters this era",
+            "Provides [3] [Era Strength] <hidden from users>"
+        ]
     },
     {
         "name": "Exterminating era",
@@ -74,14 +83,17 @@
         "startPercent": 37,
         "citySound": "cityIndustrial",
         "iconRGB": [104, 58, 183],
-        "uniques": ["Every major Civilization gains a spy once a civilization enters this era"]
+        "uniques": [
+            "Every major Civilization gains a spy once a civilization enters this era",
+            "Provides [4] [Era Strength] <hidden from users>"
+        ]
     },
     {
         "name": "Experiencing era",
         "researchAgreementCost": 300,
         "startingSettlerCount": 1,
         "startingSettlerUnit": "Mobile Constructor",
-        "startingWorkerCount": 2,
+        "startingWorkerCount": 1,
         "startingWorkerUnit": "Terraformer",
         "startingMilitaryUnitCount": 3,
         "startingMilitaryUnit": "Predator Drone",
@@ -94,14 +106,17 @@
         "startPercent": 50,
         "citySound": "cityIndustrial",
         "iconRGB": [63, 81, 182],
-        "uniques": ["Every major Civilization gains a spy once a civilization enters this era"]
+        "uniques": [
+            "Every major Civilization gains a spy once a civilization enters this era",
+            "Provides [5] [Era Strength] <hidden from users>"
+        ]
     },
     {
         "name": "Exciting era",
         "researchAgreementCost": 400,
         "startingSettlerCount": 1,
         "startingSettlerUnit": "Mobile Constructor",
-        "startingWorkerCount": 2,
+        "startingWorkerCount": 1,
         "startingWorkerUnit": "Terraformer",
         "startingMilitaryUnitCount": 3,
         "startingMilitaryUnit": "Superpredator Drone",
@@ -114,14 +129,17 @@
         "startPercent": 65,
         "citySound": "cityIndustrial",
         "iconRGB": [0, 150, 136],
-        "uniques": ["Every major Civilization gains a spy once a civilization enters this era"]
+        "uniques": [
+            "Every major Civilization gains a spy once a civilization enters this era",
+            "Provides [6] [Era Strength] <hidden from users>"
+        ]
     },
     {
         "name": "Excelling era",
         "researchAgreementCost": 400,
         "startingSettlerCount": 1,
         "startingSettlerUnit": "Mobile Constructor",
-        "startingWorkerCount": 2,
+        "startingWorkerCount": 1,
         "startingWorkerUnit": "Terraformer",
         "startingMilitaryUnitCount": 3,
         "startingMilitaryUnit": "Hunter-Killer Drone",
@@ -134,6 +152,9 @@
         "startPercent": 65,
         "citySound": "cityIndustrial",
         "iconRGB": [76, 176, 81],
-        "uniques": ["Every major Civilization gains a spy once a civilization enters this era"]
+        "uniques": [
+            "Every major Civilization gains a spy once a civilization enters this era",
+            "Provides [7] [Era Strength] <hidden from users>"
+        ]
     }
 ]

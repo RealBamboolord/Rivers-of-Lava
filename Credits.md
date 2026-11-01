@@ -57,6 +57,7 @@ Buildings:
 * Hades Project: [Hades](https://thenounproject.com/icon/hades-4453689/) by Lars Meiertoberens
 * Hardware Simulation Lab: [simulation](https://thenounproject.com/icon/simulation-6094543/) by Dan's
 * Inventory Recorder: [inventory](https://thenounproject.com/icon/inventory-6937494/) by Omah Icon
+* Io Defense Array: [Iron Dome](https://thenounproject.com/icon/iron-dome-7393697/) by Fusion Experience
 * IoNet: [planet io](https://thenounproject.com/icon/planet-io-5539058/) by Numeralia Vita Zein
 * Launchpad: [launchpad](https://thenounproject.com/icon/launchpad-4723197/) by Dániel Z. Aczél
 * Life Support System: [life support](https://thenounproject.com/icon/life-support-2610744/) by Phạm Thanh Lộc
@@ -67,6 +68,7 @@ Buildings:
 * Polymer Synthesizer: [Science](https://thenounproject.com/term/science/1676493/) by Mello
 * Production Analysis Lab: [analysis](https://thenounproject.com/icon/analysis-6600599/) by EX Liberus
 * Project Thor: [Mjolnir](https://thenounproject.com/icon/mjolnir-2069904/) by Avana Vana
+* Quantum Gate Array: [quantum computing](https://thenounproject.com/icon/quantum-computing-8411687/) by ICONGALAXY
 * Quantum-Safe Protocol: [quantum computing](https://thenounproject.com/icon/quantum-computing-6922637/) by diyah farida
 * Regenerator: [furnace](https://thenounproject.com/icon/furnace-113791/) by aLf
 * Reinforced Data Center: [Data Center](https://thenounproject.com/icon/data-center-2301592/) by H Alberto Gongora
@@ -111,6 +113,7 @@ Nations:
 * City-state (LLC): [Corporation](https://thenounproject.com/icon/corporation-11034/) by Stephen Copinger
 * Condor Association: [Condor](https://thenounproject.com/icon/condor-173573/) by Juan Felipe Mejía
 * Constellation Holdings: [Star](https://thenounproject.com/icon/star-1091858/) by nitut786
+* Deseret Capital: [Bee Hive](https://thenounproject.com/icon/bee-hive-7230125/) by erix subyarko
 * Ex Aerospace: [X](https://thenounproject.com/icon/x-2078472/) by rayhan maulana rikzan
 * Hunyuan Co: [chip](https://thenounproject.com/icon/chip-8107313/) by Dwi ridwanto
 * Kosprom: [Gas](https://thenounproject.com/icon/gas-7573689/) by ARISO
@@ -119,6 +122,7 @@ Nations:
 * PAfSA: [africa](https://thenounproject.com/icon/africa-27173/) by Juan Pablo Bravo
 * SinoStar: [chinese symbol](https://thenounproject.com/icon/chinese-symbol-4114717/) by nakals
 * Tampere Ab: [upper right arrow](https://thenounproject.com/icon/upper-right-arrow-4070849/) by Nick Kinling
+* The Others: based on [alien head](https://thenounproject.com/icon/alien-head-5290578/) by hafiudin
 * Tycho Crowdfunding: [Sputnik](https://thenounproject.com/icon/sputnik-3402362/) by Melvin Salas
 * UAPEC: based on [sunrise](https://thenounproject.com/icon/sunrise-7141445/) by Ivanda arief budiarto
 * VATA Group: [Arrow](https://thenounproject.com/icon/arrow-2052627/) by QOLBIN SALIIM
@@ -131,10 +135,15 @@ Policies:
 * Diversification: [diversification](https://thenounproject.com/icon/diversification-6698689/) by Gregor Cresnar
 * Genetic Programming: [DNA](https://thenounproject.com/icon/dna-7944055/) by Dicky Prayudawanto
 * Geochemistry: [ridge](https://thenounproject.com/icon/ridge-5693051/) by Gregor Cresnar
-* Multithreading: based one [Load Balancer](https://thenounproject.com/icon/load-balancer-5418757/) by Meko
+* Multithreading: based on [Load Balancer](https://thenounproject.com/icon/load-balancer-5418757/) by Meko
 * Open Source Code: [open source](https://thenounproject.com/icon/open-source-5342613/) by Meko
+* Planetary Modeling: [Shovel](https://thenounproject.com/icon/shovel-8409269/) by Tithy
 * Polymorphic Code: [Butterfly](https://thenounproject.com/icon/butterfly-7771543/) by NAPISAH
+* Replenishment: [Health](https://thenounproject.com/icon/health-4509841/) by Apay Cions
+* Scaled Production: based on [Arrow](https://thenounproject.com/icon/arrow-3134097/) by Rainbow Designs
+* Secured Stockpiles: [Farm Wheat Bag](https://thenounproject.com/icon/farm-wheat-bag-461852/) by NeueDeutsche
 * Specialization: [focus](https://thenounproject.com/icon/focus-280975/) by Vectors Market
+* Supply Lines: [Truck](https://thenounproject.com/icon/truck-8417043/) by Besticons
 * Virtual Machines [cube](https://thenounproject.com/icon/cube-72558/) by Rohith M S
 
 Promotions:
@@ -156,10 +165,12 @@ Promotions:
 * Sampling: [exploration](https://thenounproject.com/icon/exploration-5615544/) by Blangcon
 * Scavenge Parts: [trash](https://thenounproject.com/icon/trash-7170853/) by Uswa KDT
 * Scorched Earth: [skill magic fireball](https://thenounproject.com/icon/skill-magic-fireball-2360162/) by Maxicons
+* Silent: [Invisible](https://thenounproject.com/icon/invisible-7773572/) by Syaiful Khotam
 * Stealth: [stealth](https://thenounproject.com/icon/stealth-1332258/) by Владимир Козачок
 * Suppressive Fire: [bullets](https://thenounproject.com/icon/bullets-5070213/) by basticon
 
 Resources:
+* Alien Invasion/Extraterrestrial Signal/First Contact: [alien](https://thenounproject.com/icon/alien-8292799/) by Studio Danro
 * Alkali: [alkaline](https://thenounproject.com/icon/alkaline-4105711/) by JuliAya
 * Antimatter: [atom](https://thenounproject.com/icon/atom-7818495/) by diyah farida
 * Amphiboles: [ore](https://thenounproject.com/icon/ore-4845359/) by Amanda Hua
@@ -221,6 +232,7 @@ Techs:
 * Raw Materials: [rock](https://thenounproject.com/icon/rock-2224648/) by tulpahn
 * Reinforcements from Home: [humanitarian aid](https://thenounproject.com/icon/humanitarian-aid-30970/) by Michael Thompson
 * Singularity: [Black Hole](https://thenounproject.com/icon/black-hole-7104155/) by Pandu Bramantyo
+* Solid State Physics: [Solid State Drive](https://thenounproject.com/icon/solid-state-drive-7496832/) by SHAHAREA
 * Superluminal Motion: [Black Hole](https://thenounproject.com/icon/black-hole-2381823/) by Berkah Icon
 * Tectonic Weapons: [Earthquake](https://thenounproject.com/icon/earthquake-7958263/) by Garis Tanam
 
@@ -252,6 +264,7 @@ Units:
 * Superpredator Drone: [Bazooka](https://thenounproject.com/icon/bazooka-6741882/) by Icons Cart
 * Tectonic Surge: [Earthquake](https://thenounproject.com/icon/earthquake-709338/) by Bryn Taylor
 * Terraformer: [Excavator](https://thenounproject.com/icon/excavator-79114/) by Jens Tärning
+* Tripod: [Tripod](https://thenounproject.com/icon/tripod-7618262/) by Rikas Dzihab
 * Wildcat Rover: [rover](https://thenounproject.com/icon/rover-5421042/) by Muh zakaria
 
 Other:
@@ -304,6 +317,11 @@ Units:
 * SR Drone Mk I: [P90 icon](https://game-icons.net/1x1/skoll/p90.html) by Skoll
 * Tactical Unit: [Targeted icon](https://game-icons.net/1x1/sbed/targeted.html) by sbed
 * Thermal Sheathing: [Shieldcomb icon](https://game-icons.net/1x1/lorc/shieldcomb.html) by Lorc
+
+## From Wikimedia Commons:
+
+Buildings:
+* Memristive Memory Bank: based on [File:Memristor-Symbol.svg](https://commons.wikimedia.org/wiki/File:Memristor-Symbol.svg) by MovGP0
 
 # Other art
 

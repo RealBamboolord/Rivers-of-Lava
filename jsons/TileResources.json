@@ -3,7 +3,7 @@
 	{
 		"name": "Oxygen",
 		"resourceType": "Bonus",
-		"terrainsCanBeFoundOn": ["Silicate","Sulfur","Forsterite"],
+		"terrainsCanBeFoundOn": ["Silicate","Sulfur","Forsterite","Basalt","Hydrated rock"],
 		"food": 1,
 		"improvement": "Quarry",
 		"improvementStats": {"production": 1},
@@ -11,6 +11,8 @@
 			"Generated on every [20] tiles <in [{Featureless} {Silicate}] tiles> <in tiles without [Fresh Water]>",
 			"Generated on every [15] tiles <in [{Featureless} {Forsterite}] tiles>",
 			"Generated on every [19] tiles <in [{Featureless} {Sulfur}] tiles>",
+			"Generated on every [20] tiles <in [{Featureless} {Basalt}] tiles>",
+			"Generated on every [15] tiles <in [{Featureless} {Hydrated rock}] tiles>",
 			"City-level resource",
 			"Cannot be traded"
 		],
@@ -83,7 +85,7 @@
 		"terrainsCanBeFoundOn": ["Rubble","Pyroclasts"],
 		"production": 1,
 		"improvement": "Mine",
-		"improvementStats": {"production": 1},
+		"improvementStats": {"food": 1},
 		"uniques": [
 			"Generated on every [8] tiles <in [{Hydrated rock} {Rubble}] tiles>",
 			"Generated on every [12] tiles <in [{Hydrated rock} {Pyroclasts}] tiles>",
@@ -160,8 +162,8 @@
 		"resourceType": "Bonus",
 		"terrainsCanBeFoundOn": ["Lava","Crust"],
 		"production": 1,
-		"improvement": "Lava quarry",
-		"improvementStats": {"gold": 1},
+		"improvedBy": ["Lava quarry"],
+		"improvementStats": {"production": 1},
 		"uniques": [
 			"Generated on every [40] tiles <in [Lava] tiles>"
 		],
@@ -183,9 +185,9 @@
 		"name": "Calcium",
 		"resourceType": "Luxury",
 		"terrainsCanBeFoundOn": ["Sulfur", "Forsterite"],
-		"food": 1,
+		"gold": 1,
 		"improvement": "Quarry",
-		"improvementStats": { "production": 1 },
+		"improvementStats": { "gold": 1 },
 		"uniques": [
 			"Generated near City States with weight [20]",
 			"Generated with weight [30] <in [Forsterite] Regions> <in tiles without [Hill]>",
@@ -207,10 +209,10 @@
 	{
 		"name": "Sodium",
 		"resourceType": "Luxury",
-		"terrainsCanBeFoundOn": ["Rubble","Forsterite"],
-		"food": 1,
+		"terrainsCanBeFoundOn": ["Rubble","Forsterite","Hydrated rock"],
+		"gold": 1,
 		"improvement": "Mine",
-		"improvementStats": {"production": 1},
+		"improvementStats": {"gold": 1},
 		"uniques": [
 			"Generated with weight [25] <in [Forsterite] Regions> <in tiles without [Hill]>",
 			"Generated with weight [15] <in [Rubble] Regions> <in tiles without [Hill]>",
@@ -234,10 +236,10 @@
 		"name": "Alkali",
 		"resourceType": "Luxury",
 		"terrainsCanBeFoundOn": ["Lava", "Crust"],
-		"food": 1,
+		"gold": 1,
 		"revealedBy": "Geophysics",
 		"improvement": "Crust platform",
-		"improvementStats": {"production": 1, "food": 1},
+		"improvementStats": {"gold": 1},
 		"uniques": [
 			"Generated on every [20] tiles <in [Lava] tiles>",
 			"Generated near City States with weight [30]"
@@ -259,10 +261,10 @@
 		"name": "Potassium",
 		"resourceType": "Luxury",
 		"terrainsCanBeFoundOn": ["Lava", "Crust"],
-		"food": 1,
+		"gold": 1,
 		"revealedBy": "Geophysics",
 		"improvement": "Crust platform",
-		"improvementStats": {"production": 1, "food": 1},
+		"improvementStats": {"gold": 1},
 		"uniques": [
 			"Generated on every [20] tiles <in [Lava] tiles>",
 			"Generated near City States with weight [20]"
@@ -284,7 +286,7 @@
 		"name": "Rare Earths",
 		"resourceType": "Luxury",
 		"terrainsCanBeFoundOn": ["Basalt","Sulfur","Hill","Rubble","Pyroclasts"],
-		"production": 1,
+		"gold": 1,
 		"improvement": "Mine",
 		"improvementStats": {"gold": 1},
 		"uniques": ["Generated with weight [25] <in [Sulfur] Regions>",
@@ -311,7 +313,7 @@
 		"name": "Platinides",
 		"resourceType": "Luxury",
 		"terrainsCanBeFoundOn": ["Hill","Rubble","Pyroclasts","Forsterite","Silicate"],
-		"production": 1,
+		"gold": 1,
 		"improvement": "Mine",
 		"improvementStats": {"gold": 1},
 		"uniques": ["Generated with weight [25] <in [Forsterite] Regions>",
@@ -342,7 +344,7 @@
 		"name": "Silicon",
 		"resourceType": "Luxury",
 		"terrainsCanBeFoundOn": ["Hill","Rubble","Pyroclasts","Silicate","Forsterite"],
-		"production": 1,
+		"gold": 1,
 		"improvement": "Mine",
 		"improvementStats": {"gold": 1},
 		"uniques": ["Generated with weight [15] <in [Forsterite] Regions>",
@@ -370,7 +372,7 @@
 		"name": "Xenoliths",
 		"resourceType": "Luxury",
 		"terrainsCanBeFoundOn": ["Pyroclasts","Rubble","Hill"],
-		"production": 1,
+		"gold": 1,
 		"improvement": "Mine",
 		"improvementStats": {"gold": 1},
 		"uniques": ["Generated with weight [5] <in [Forsterite] Regions>",
@@ -397,7 +399,7 @@
         "name": "Obsidian",
         "resourceType": "Luxury",
         "terrainsCanBeFoundOn": ["Forsterite","Sulfur","Basalt","Silicate","Pyroclasts","Rubble"],
-        "production": 1,
+        "gold": 1,
         "improvement": "Quarry",
         "improvementStats": {"gold": 1},
         "uniques": [
@@ -425,10 +427,10 @@
 		"name": "Titanium",
 		"resourceType": "Luxury",
 		"terrainsCanBeFoundOn": ["Lava", "Crust"],
-		"production": 1,
+		"gold": 1,
 		"revealedBy": "Geophysics",
 		"improvement": "Crust platform",
-		"improvementStats": {"gold": 1, "production": 1},
+		"improvementStats": {"gold": 1},
 		"uniques": [
 			"Generated on every [50] tiles <in [Lava] tiles>",
 			"Generated near City States with weight [20]"],
@@ -449,10 +451,10 @@
 		"name": "Magnesium",
 		"resourceType": "Luxury",
 		"terrainsCanBeFoundOn": ["Lava", "Crust"],
-		"production": 1,
+		"gold": 1,
 		"revealedBy": "Geophysics",
 		"improvement": "Crust platform",
-		"improvementStats": {"gold": 1, "production": 1},
+		"improvementStats": {"gold": 1},
 		"uniques": [
 			"Generated on every [40] tiles <in [Lava] tiles>",
 			"Generated near City States with weight [30]"],
@@ -473,7 +475,7 @@
 		"name": "Phosphorus",
 		"resourceType": "Luxury",
         "terrainsCanBeFoundOn": ["Sulfur","Basalt","Silicate","Pyroclasts","Rubble"],
-        "production": 1,
+        "gold": 1,
         "improvement": "Quarry",
         "improvementStats": {"gold": 1},
         "uniques": [
@@ -500,7 +502,7 @@
 		"name": "Manganese",
 		"resourceType": "Luxury",
 		"terrainsCanBeFoundOn": ["Sulfur","Forsterite","Hydrated rock","Pyroclasts","Rubble","Hill"],
-		"production": 1,
+		"gold": 1,
 		"improvement": "Mine",
 		"improvementStats": {"gold": 1},
 		"uniques": [
@@ -529,9 +531,9 @@
 		"resourceType": "Luxury",
 		"terrainsCanBeFoundOn": ["Lava", "Crust"],
 		"revealedBy": "Geophysics",
-		"production": 1,
+		"gold": 1,
 		"improvement": "Crust platform",
-		"improvementStats": {"gold": 1, "production": 1},
+		"improvementStats": {"gold": 1},
 		"uniques": [
 			"Generated on every [45] tiles <in [Lava] tiles>",
 			"Generated near City States with weight [25]"],
@@ -601,20 +603,6 @@
 		"civilopediaText": [
 			{
 				"text": "Electrical energy flowing at a high rate is necessary to run just about everything our factories do."
-			}
-		]
-	},
-	{
-		"name": "Parts",
-		"resourceType": "Strategic",
-		"uniques": [
-			"Stockpiled",
-			"Doesn't generate naturally",
-			"Excluded from map editor"
-		],
-		"civilopediaText": [
-			{
-				"text": "Basic units of material, refined into building blocks for buildings and machines of all types."
 			}
 		]
 	},
@@ -777,7 +765,7 @@
 		],
 		"civilopediaText": [
 			{
-				"text": "Dense, aerodynamic projectiles, lifted in orbit and dropped at high velocity, creating impacts with the force of nuclear detonation without producing fallout."
+				"text": "Dense, aerodynamic projectiles, lifted into orbit and dropped at high velocity, creating impacts with the force of nuclear detonation without producing fallout."
 			},
 			{
 				"text": "Space Station units rely on these rods for ammunition.", "link":"Unit/Orbital Bombardment Platform"
@@ -864,6 +852,56 @@
 			"Excluded from map editor",
 			"Will not be displayed in Civilopedia",
 			"Stockpiled"
+		]
+	},
+	// variable markers for alien events
+	{
+		"name": "Extraterrestrial Signal",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Doesn't generate naturally",
+			"Excluded from map editor",
+			"Will not be displayed in Civilopedia",
+			"Stockpiled"
+		]
+	},
+	{
+		"name": "Alien Countdown",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Doesn't generate naturally",
+			"Excluded from map editor",
+			"Will not be displayed in Civilopedia",
+			"Stockpiled"
+		]
+	},
+	{
+		"name": "First Contact",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Doesn't generate naturally",
+			"Excluded from map editor",
+			"Will not be displayed in Civilopedia",
+			"Stockpiled"
+		]
+	},
+	{
+		"name": "Alien Invasion",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Doesn't generate naturally",
+			"Excluded from map editor",
+			"Will not be displayed in Civilopedia",
+			"Stockpiled"
+		]
+	},
+	{
+		"name": "Era Strength",
+		"resourceType": "Bonus",
+		"uniques": [
+			"Doesn't generate naturally",
+			"Excluded from map editor",
+			"Will not be displayed in Civilopedia"
 		]
 	}
 ]

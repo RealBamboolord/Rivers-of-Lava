@@ -4,65 +4,72 @@ size: 2048, 128
 format: RGBA8888
 filter: MipMapLinearLinear, Linear
 repeat: none
-PolicyBranchIcons/Cooperation
+PolicyBranchIcons/Construction
   rotate: false
   xy: 294, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyBranchIcons/Coordination
+PolicyBranchIcons/Cooperation
   rotate: false
   xy: 352, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
+PolicyBranchIcons/Coordination
+  rotate: false
+  xy: 352, 4
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
 PolicyBranchIcons/Distribution
   rotate: false
-  xy: 468, 62
+  xy: 468, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyBranchIcons/Dominion
   rotate: false
-  xy: 526, 62
+  xy: 526, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyBranchIcons/Exploration
   rotate: false
-  xy: 584, 4
+  xy: 642, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyBranchIcons/Foundation
   rotate: false
-  xy: 642, 4
+  xy: 700, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyBranchIcons/Militarism
   rotate: false
-  xy: 874, 4
+  xy: 932, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyBranchIcons/Programming
   rotate: false
-  xy: 1164, 62
+  xy: 1222, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyBranchIcons/Research
   rotate: false
-  xy: 1222, 4
+  xy: 1338, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
@@ -153,252 +160,280 @@ PolicyIcons/Fallback
   index: -1
 PolicyIcons/Corporate Raiders
   rotate: false
-  xy: 352, 4
+  xy: 410, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Decentralization
   rotate: false
-  xy: 410, 62
+  xy: 410, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Development
   rotate: false
-  xy: 410, 4
+  xy: 468, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Diversification
   rotate: false
-  xy: 468, 4
+  xy: 526, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Entrenchment
   rotate: false
-  xy: 526, 4
+  xy: 584, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Ergonomics
   rotate: false
-  xy: 584, 62
+  xy: 584, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Field Research
   rotate: false
-  xy: 642, 62
+  xy: 642, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Genetic Programming
   rotate: false
-  xy: 700, 62
+  xy: 700, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Geochemistry
   rotate: false
-  xy: 700, 4
+  xy: 758, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Hardened Circuits
   rotate: false
-  xy: 758, 62
+  xy: 758, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Home Defense
   rotate: false
-  xy: 758, 4
+  xy: 816, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Interdependence
   rotate: false
-  xy: 816, 62
+  xy: 816, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Investment
   rotate: false
-  xy: 816, 4
+  xy: 874, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Land Development
   rotate: false
-  xy: 874, 62
+  xy: 874, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Multithreading
   rotate: false
-  xy: 932, 62
+  xy: 932, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Mutual Benefit
   rotate: false
-  xy: 932, 4
+  xy: 990, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Non-Aggression Axiom
   rotate: false
-  xy: 990, 62
+  xy: 990, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Open Source Code
   rotate: false
-  xy: 990, 4
+  xy: 1048, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 PolicyIcons/Peer Review
   rotate: false
-  xy: 1048, 62
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
-PolicyIcons/Polymorphic Code
-  rotate: false
   xy: 1048, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyIcons/Post-Scarcity
+PolicyIcons/Planetary Modeling
   rotate: false
   xy: 1106, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyIcons/Productivity
+PolicyIcons/Polymorphic Code
   rotate: false
   xy: 1106, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyIcons/Reciprocity
+PolicyIcons/Post-Scarcity
+  rotate: false
+  xy: 1164, 62
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+PolicyIcons/Productivity
   rotate: false
   xy: 1164, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyIcons/Reinforcement
+PolicyIcons/Reciprocity
   rotate: false
-  xy: 1222, 62
+  xy: 1222, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyIcons/Retrofitting
+PolicyIcons/Reinforcement
   rotate: false
   xy: 1280, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyIcons/Salt the Earth
+PolicyIcons/Replenishment
   rotate: false
   xy: 1280, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyIcons/Self-Description
-  rotate: false
-  xy: 1338, 62
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
-PolicyIcons/Self-Sufficiency
+PolicyIcons/Retrofitting
   rotate: false
   xy: 1338, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyIcons/Specialization
+PolicyIcons/Salt the Earth
   rotate: false
   xy: 1396, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyIcons/Subjugation
+PolicyIcons/Scaled Production
   rotate: false
   xy: 1396, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyIcons/Supply Lines
+PolicyIcons/Secured Stockpiles
   rotate: false
   xy: 1454, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyIcons/Swarm Management
+PolicyIcons/Self-Description
   rotate: false
   xy: 1454, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyIcons/Tactical Leadership
+PolicyIcons/Self-Sufficiency
   rotate: false
   xy: 1512, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyIcons/Trailblazing
+PolicyIcons/Specialization
   rotate: false
   xy: 1512, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyIcons/Virtual Machines
+PolicyIcons/Subjugation
   rotate: false
   xy: 1570, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyIcons/Wartime Production
+PolicyIcons/Supply Lines
   rotate: false
   xy: 1570, 4
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+PolicyIcons/Swarm Management
+  rotate: false
+  xy: 1628, 62
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+PolicyIcons/Tactical Leadership
+  rotate: false
+  xy: 1628, 4
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+PolicyIcons/Trailblazing
+  rotate: false
+  xy: 1686, 62
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+PolicyIcons/Virtual Machines
+  rotate: false
+  xy: 1686, 4
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+PolicyIcons/Wartime Production
+  rotate: false
+  xy: 1744, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0

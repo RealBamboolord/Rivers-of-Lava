@@ -1,9 +1,9 @@
 [	
 	{
 		"name": "Heat sink",
+		"turnsToBuild": 7,
 		"terrainsCanBeBuiltOn": ["Forsterite","Basalt","Silicate","Sulfur","Hydrated rock","Crust"],
 		"production": 1,
-		"turnsToBuild": 7,
 		"uniques": [
 			"Pillaging this improvement yields approximately [+10 Gold]",
 			"Provides [1] [Power]",
@@ -11,8 +11,7 @@
 			"[+1 Gold] <after discovering [Heat Shields]>",
 			"Provides [1] [Weight]",
 			"Unbuildable <in [resource] tiles>",
-			"[-1 Production, -1 Food] <in [resource] tiles>",
-			"Costs [2] [Parts] <(modified by game speed)>"
+			"[-1 Production, -1 Food, -1 Gold] <in [resource] tiles>"
 		],
 		"shortcutKey": "H",
 		"civilopediaText": [
@@ -31,15 +30,15 @@
 	{
 		"name": "Mine",
 		"terrainsCanBeBuiltOn": ["Hill"],
+		"turnsToBuild": 7,
 		"techRequired": "Ore Mining",
 		"production": 1,
-		"turnsToBuild": 7,
 		"uniques": [
 			"Pillaging this improvement yields approximately [+10 Gold]",
 			"[+1 Production] <after discovering [Planetary Engineering]>",
 			"Provides [1] [Weight]",
-			"Provides [1] [Parts]",
-			"Provides [1] [Power] <in [Fresh Water] tiles>"
+			"Provides [1] [Power] <in [Fresh Water] tiles>",
+			"Can only be built to improve a resource <in [resource] tiles>"
 		],
 		"shortcutKey": "M",
 		"civilopediaText": [
@@ -57,16 +56,14 @@
 	},
 	{
 		"name": "Quarry",
-		"turnsToBuild": 8,
+		"turnsToBuild": 7,
 		"techRequired": "Surface Breaking",
 		"uniques": [
 			"Can only be built to improve a resource",
 			"Pillaging this improvement yields approximately [+10 Gold]",
 			"[+1 Production] <after discovering [Planetary Engineering]>",
 			"Provides [1] [Weight]",
-			"Provides [1] [Parts]",
 			"Provides [1] [Power] <in [Fresh Water] tiles>",
-			"Provides [1] [Oxygen] <in [Oxygen] tiles> <in cities with a [Advanced Pressurizer]> <hidden from users>",
 			"Cannot be built on [Lava] tiles",
 			"Cannot be built on [Crust] tiles"
 		],
@@ -94,7 +91,6 @@
 			"Pillaging this improvement yields approximately [+10 Gold]",
 			"[+1 Production] <after discovering [Planetary Engineering]>",
 			"Provides [1] [Weight]",
-			"Provides [1] [Parts]",
 			"Provides [1] [Power]",
 			"Turn this tile into a [Crust] tile"
 		],
@@ -115,17 +111,16 @@
 	{
 		"name": "Flow tap",
 		"techRequired": "Raw Materials",
-		"turnsToBuild": 7,
 		"production": 3,
 		"food": 1,
 		"terrainsCanBeBuiltOn": ["Forsterite","Basalt","Silicate","Sulfur","Hydrated rock"],
+		"turnsToBuild": 7,
 		"uniques": [
 			"Pillaging this improvement yields approximately [+10 Gold]",
 			"[+1 Gold] <after discovering [Heat Shields]>",
 			"[+1 Production, +1 Gold] <after discovering [Planetary Engineering]>",
 			"Provides [1] [Power]",
 			"Provides [1] [Weight]",
-			"Provides [1] [Parts]",
 			"Must be next to [River]",
 			"Unbuildable <in [resource] tiles>"
 		],
@@ -145,14 +140,13 @@
 	},
 	{
 		"name": "Crust platform",
-		"turnsToBuild": 8,
 		"techRequired": "Deep Extraction",
+		"turnsToBuild": 7,
 		"uniques": [
 			"Can only be built to improve a resource",
 			"Pillaging this improvement yields approximately [+10 Gold]",
 			"Provides [1] [Weight]",
 			"Provides [1] [Power]",
-			"Provides [1] [Parts]",
 			"Turn this tile into a [Crust] tile"
 		],
 		"shortcutKey": "P",
@@ -171,16 +165,15 @@
 	},
 	{
 		"name": "Magma extractor",
-		"turnsToBuild": 8,
 		"techRequired": "Raw Materials",
 		"production": 3,
+		"turnsToBuild": 7,
 		"terrainsCanBeBuiltOn": ["Vent"],
 		"uniques": [
 			"Pillaging this improvement yields approximately [+20 Gold]",
 			"[+1 Production, +1 Gold] <after discovering [Planetary Engineering]>",
 			"Provides [2] [Power]",
-			"Provides [1] [Weight]",
-			"Provides [1] [Parts]"
+			"Provides [1] [Weight]"
 		],
 		"shortcutKey": "M",
 		"civilopediaText": [
@@ -198,17 +191,15 @@
 	},
 	{
 		"name": "Fissure cap",
-		"turnsToBuild": 8,
 		"techRequired": "Heat Shields",
 		"production": 3,
 		"terrainsCanBeBuiltOn": ["Fissure"],
+		"turnsToBuild": 8,
 		"uniques": [
 			"Pillaging this improvement yields approximately [+20 Gold]",
 			"[+1 Production, +1 Gold] <after discovering [Planetary Engineering]>",
 			"Provides [2] [Power]",
-			"Provides [1] [Weight]",
-			"Provides [1] [Parts]",
-			"Costs [2] [Parts] <(modified by game speed)>"
+			"Provides [1] [Weight]"
 		],
 		"shortcutKey": "C",
 		"civilopediaText": [
@@ -226,14 +217,12 @@
 	},
 	{
 		"name": "Core extractor",
-		"turnsToBuild": 8,
 		"techRequired": "Deep Extraction",
 		"terrainsCanBeBuiltOn": ["Forsterite","Basalt","Silicate","Sulfur","Hydrated rock","Borehole"],
+		"turnsToBuild": 8,
 		"uniques": [
 			"Provides [2] [Power]",
 			"Provides [1] [Weight]",
-			"Provides [1] [Parts]",
-			"Costs [2] [Parts] <(modified by game speed)>",
 			"Turn this tile into a [Borehole] tile",
 			"[+2 Gold, +2 Production, +1 Food] <in tiles not adjacent to [Borehole] tiles>",
 			"[+1 Gold, +1 Production, +1 Food] <in [Borehole] tiles> <in tiles not adjacent to [Borehole] tiles>",
@@ -260,17 +249,15 @@
 	},
 	{
 		"name": "Plume converter",
-		"turnsToBuild": 8,
 		"techRequired": "Geophysics",
 		"science": 4,
 		"production": 2,
 		"gold": 1,
 		"terrainsCanBeBuiltOn": ["Mantle plume"],
+		"turnsToBuild": 8,
 		"uniques": [
 			"Provides [2] [Power]",
 			"Provides [1] [Weight]",
-			"Provides [1] [Parts]",
-			"Costs [2] [Parts] <(modified by game speed)>",
 			"Pillaging this improvement yields approximately [+20 Gold]"
 		],
 		"shortcutKey": "C",
@@ -291,14 +278,12 @@
 	{
 		"name": "Cauldron facility",
 		"uniqueTo": "Vision Bank",
-		"turnsToBuild": 8,
 		"terrainsCanBeBuiltOn": ["Lava","Crust"],
+		"turnsToBuild": 8,
 		"techRequired": "Deep Extraction",
 		"uniques": [
 			"Provides [2] [Power]",
-			"Provides [1] [Parts]",
 			"Provides [1] [Weight]",
-			"Costs [2] [Parts] <(modified by game speed)>",
 			"Turn this tile into a [Crust] tile",
 			"[+2 Gold, +2 Production, +2 Food] <in tiles not adjacent to [Cauldron facility] tiles>",
 			"Unavailable <in [resource] tiles>",
@@ -324,14 +309,13 @@
 		"name": "Air harvester",
 		"uniqueTo": "Human",
 		"terrainsCanBeBuiltOn": ["Land"],
+		"turnsToBuild": 6,
 		"food": 1,
 		"gold": 1,
-		"turnsToBuild": 6,
 		"uniques": [
 			"Pillaging this improvement yields approximately [+10 Gold]",
 			"Provides [1] [Power]",
 			"Provides [1] [Oxygen]",
-			"Provides [1] [Oxygen] <in this city> <in cities with a [Advanced Pressurizer]> <hidden from users>",
 			"[+1 Production] from [Fresh Water] tiles",
 			"[+1 Gold] <after discovering [Heat Shields]>",
 			"Provides [1] [Weight]",
@@ -339,8 +323,7 @@
 			"Unbuildable <in [Strategic resource] tiles>",
 			"Unbuildable <in [Luxury resource] tiles>",
 			"Unavailable <in tiles adjacent to [Air harvester] tiles>",
-			"Cannot be built on [Lava] tiles",
-			"Costs [2] [Parts] <(modified by game speed)>"
+			"Cannot be built on [Lava] tiles"
 		],
 		"shortcutKey": "A",
 		"civilopediaText": [
@@ -360,14 +343,13 @@
 		"name": "Wildcat well",
 		"uniqueTo": "Wildcatters",
 		"terrainsCanBeBuiltOn": ["Land","Vent"],
+		"turnsToBuild": 6,
 		"techRequired": "Raw Materials",
 		"food": 1,
 		"production": 1,
-		"turnsToBuild": 6,
 		"uniques": [
 			"Pillaging this improvement yields approximately [+10 Gold]",
 			"Provides [1] [Power]",
-			"Provides [1] [Parts]",
 			"[+1 Production] from [Fresh Water] tiles",
 			"[+1 Production] <in [Vent] tiles>",
 			"[+1 Gold] <after discovering [Heat Shields]>",
@@ -396,8 +378,8 @@
 	{
 		"name": "Trench",
 		"terrainsCanBeBuiltOn": ["Land"],
+		"turnsToBuild": 2,
 		"techRequired": "Surface Breaking",
-		"turnsToBuild": 4,
 		"uniques": [
 			"Can be built outside your borders",
 			"Does not need removal of [Rubble]",
@@ -423,13 +405,12 @@
 	{
 		"name": "Fort",
 		"terrainsCanBeBuiltOn": ["Land"],
-		"techRequired": "Alloys",
 		"turnsToBuild": 6,
+		"techRequired": "Alloys",
 		"uniques": [
 			"Can be built outside your borders",
 			"Gives a defensive bonus of [75]%",
-			"Provides [1] [Weight]",
-			"Costs [2] [Parts] <(modified by game speed)>"
+			"Provides [1] [Weight]"
 		],
 		"shortcutKey": "F",
 		"civilopediaText": [
@@ -449,14 +430,12 @@
 	{
 		"name": "Road",
 		"terrainsCanBeBuiltOn": ["Land"],
+		"turnsToBuild": 2,
 		"techRequired": "Infrastructure",
-		"turnsToBuild": 4,
 		"uniques": [
 			"Can be built outside your borders",
 			"Costs [1] [Gold] per turn",
-			"Unavailable <in [Not buildable] tiles>",
-			"Provides [1] [Weight]",
-			"Costs [2] [Parts] <(modified by game speed)>"
+			"Unavailable <in [Not buildable] tiles>"
 		],
 		"shortcutKey": "R",
 		"civilopediaText": [
@@ -468,14 +447,12 @@
 	{
 		"name": "Railroad",
 		"terrainsCanBeBuiltOn": ["Land"],
-		"techRequired": "Planetary Engineering",
 		"turnsToBuild": 4,
+		"techRequired": "Planetary Engineering",
 		"uniques": [
 			"Can be built outside your borders",
 			"Costs [2] [Gold] per turn",
-			"Unavailable <in [Not buildable] tiles>",
-			"Provides [1] [Weight]",
-			"Costs [3] [Parts] <(modified by game speed)>"
+			"Unavailable <in [Not buildable] tiles>"
 		],
 		"shortcutKey": "R",
 		"civilopediaText": [
@@ -488,37 +465,63 @@
 	{
 		"name": "Tunnel",
 		"terrainsCanBeBuiltOn": ["Mountain"],
-		"techRequired": "Deep Extraction",
 		"turnsToBuild": 0,
+		"techRequired": "Deep Extraction",
 		"uniques": [
 			"Can be built outside your borders",
 			"Turn this tile into a [Mountain Tunnel] tile",
 			"[+2 Production] <in [Mountain] tiles>",
-			"Excluded from map editor",
-			"Instantly gain [1] [Parts]"
+			"Excluded from map editor"
 		],
-		"shortcutKey": "T"
+		"shortcutKey": "T",
+		"civilopediaText": [
+			{
+				"extraImage": "TileSets/FantasyHex/Tiles/Mountain Tunnel",
+				"imageSize": 64
+			},
+			{
+				"Separator": true
+			},
+            {
+				"text":"Impassable mountains can be transformed into useful passageways if we can dig deeply enough."
+			}
+        ]
 	},
 	{
 		"name": "Create Crust",
 		"terrainsCanBeBuiltOn": ["Lava"],
+		"turnsToBuild": 1,
 		"techRequired": "Geophysics",
-		"turnsToBuild": 2,
 		"uniques": [
 			"Can be built outside your borders",
 			"Turn this tile into a [Crust] tile",
-			"[+1 Food] <in [Lava] tiles>",
+			"[+1 Food, +1 Production] <in [Lava] tiles>",
 			"Excluded from map editor",
 			"Can only be built on [Lava] tiles"
 		],
-		"shortcutKey": "C"
+		"shortcutKey": "C",
+		"civilopediaText": [
+			{
+				"extraImage": "TileSets/FantasyHex/Tiles/Crust",
+				"imageSize": 64
+			},
+			{
+				"Separator": true
+			},
+            {
+				"text":"By cooling and hardening lava on the surface, we can expand areas available for construction."
+			}
+        ]
 	},
 	// remove
 	{
 		"name": "Remove Rubble",
-		"turnsToBuild": 4,
 		"techRequired": "Ore Mining",
-		"uniques": ["Can be built outside your borders", "Excluded from map editor", "Instantly gain [1] [Parts]"],
+		"turnsToBuild": 4,
+		"uniques": [
+			"Can be built outside your borders",
+			"Excluded from map editor"
+		],
 		"shortcutKey": "X",
 		"civilopediaText": [
 			{
@@ -528,9 +531,12 @@
 	},
 	{
 		"name": "Remove Pyroclasts",
-		"turnsToBuild": 4,
 		"techRequired": "Surface Breaking",
-		"uniques": ["Can be built outside your borders", "Excluded from map editor", "Instantly gain [1] [Parts]"],
+		"turnsToBuild": 4,
+		"uniques": [
+			"Can be built outside your borders",
+			"Excluded from map editor"
+		],
 		"shortcutKey": "X",
 		"civilopediaText": [
 			{
@@ -541,25 +547,31 @@
 	{
 		"name": "Remove Fallout",
 		"turnsToBuild": 2,
-		"uniques": ["Can be built outside your borders", "Excluded from map editor"],
+		"uniques": [
+			"Can be built outside your borders",
+			"Excluded from map editor"
+		],
 		"shortcutKey": "X"
 	},
 	{
 		"name": "Remove Borehole",
-		"turnsToBuild": 1,
 		"techRequired": "Deep Extraction",
-		"uniques": ["Can be built outside your borders", "Excluded from map editor"],
+		"turnsToBuild": 0,
+		"uniques": [
+			"Can be built outside your borders",
+			"Excluded from map editor"
+		],
 		"shortcutKey": "X"
 	},
 	// These are unique and have unique in-game checks related to them
 	{
 		"name": "Remove Road",
-		"turnsToBuild": 2,
+		"turnsToBuild": 0,
 		"uniques": ["Can be built outside your borders", "Excluded from map editor"]
 	},
 	{
 		"name": "Remove Railroad",
-		"turnsToBuild": 2,
+		"turnsToBuild": 0,
 		"uniques": ["Can be built outside your borders", "Excluded from map editor"]
 	},
 	{
@@ -580,9 +592,9 @@
 			"Pillaging this improvement yields approximately [+10 Gold, +10 Science]",
 			"Provides [1] [Weight]",
 			"Provides [1] [Power]",
-			"Provides [1] [Parts]",
 			"Will not be replaced by automated units",
 			"Improves [any] resource in this tile",
+			"Cannot be built on [Lava] tiles",
 			"Unbuildable <for [City-State] Civilizations> <hidden from users>"
 		],
 		"civilopediaText": [
@@ -610,6 +622,7 @@
 			"Provides [1] [Power]",
 			"Will not be replaced by automated units",
 			"Improves [any] resource in this tile",
+			"Cannot be built on [Lava] tiles",
 			"Unbuildable <for [City-State] Civilizations> <hidden from users>"
 		],
 		"civilopediaText": [
@@ -637,6 +650,7 @@
 			"Provides [1] [Power]",
 			"Will not be replaced by automated units",
 			"Improves [any] resource in this tile",
+			"Cannot be built on [Lava] tiles",
 			"Unbuildable <for [City-State] Civilizations> <hidden from users>"
 		],
 		"civilopediaText": [
@@ -664,6 +678,7 @@
 			"Provides [1] [Power]",
 			"Will not be replaced by automated units",
 			"Improves [any] resource in this tile",
+			"Cannot be built on [Lava] tiles",
 			"Unbuildable <for [City-State] Civilizations> <hidden from users>"
 		],
 		"civilopediaText": [
@@ -693,6 +708,7 @@
 			"Provides [1] [Power]",
 			"Will not be replaced by automated units",
 			"Improves [any] resource in this tile",
+			"Cannot be built on [Lava] tiles",
 			"Unbuildable <for [City-State] Civilizations> <hidden from users>"
 		],
 		"civilopediaText": [
@@ -713,7 +729,10 @@
         "name": "Repair",
         "terrainsCanBeBuiltOn": ["Land"],
         "turnsToBuild": 2,
-        "uniques": ["Unbuildable", "Excluded from map editor"],
+        "uniques": [
+			"Unbuildable",
+			"Excluded from map editor"
+		],
         "shortcutKey": "E",
         "civilopediaText": [{"text":"Repairs a pillaged Improvement or Route"}]
     },
@@ -762,7 +781,6 @@
 			"Ensures a minimum tile yield of [+2 Food, +1 Production, +1 Culture]",
 			"Excluded from map editor",
 			"Provides [1] [Weight]",
-			"Provides [1] [Parts]",
 			"Provides [2] [Power]",
 			"Improves [any] resource in this tile"
 		],
@@ -780,17 +798,18 @@
 		]
 	},
 	{
-		"name": "Barbarian encampment",
+		"name": "Rogue robot factory",
 		"terrainsCanBeBuiltOn": ["Land"],
 		"uniques": [
 			"Unpillagable",
 			"Unbuildable",
 			"Excluded from map editor",
+			"Marks a barbarian camp",
 			"Gives a defensive bonus of [25]% <on [Deity] difficulty>"
 		],
 		"civilopediaText": [
 			{
-				"extraImage": "TileSets/FantasyHex/Tiles/Barbarian encampment",
+				"extraImage": "TileSets/FantasyHex/Tiles/Rogue robot factory",
 				"imageSize": 64
 			},
 			{

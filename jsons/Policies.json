@@ -437,7 +437,8 @@
         "era": "Exploiting era",
         "uniques": [
             "[+15]% [Science] <while the empire is happy>",
-            "Only available <before adopting [Programming]>"
+            "Only available <before adopting [Programming]>",
+            "Only available <before adopting [Construction]>"
         ],
         "policies": [
             {
@@ -499,7 +500,8 @@
         "era": "Exploiting era",
         "uniques": [
             "[+15]% Production when constructing [Culture] buildings [in all cities]",
-            "Only available <before adopting [Research]>"
+            "Only available <before adopting [Research]>",
+            "Only available <before adopting [Construction]>"
         ],
         "policies": [
             {
@@ -552,6 +554,76 @@
                 "uniques": [
                     "[-10]% Culture cost of adopting new Policies",
                     "Production to [Culture] conversion in cities changed by [+25]%"
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Construction",
+        "era": "Exploiting era",
+        /*"priorities": {
+            "Neutral": 10,
+            "Cultural": 5,
+            "Diplomatic": 10,
+            "Domination": 5,
+            "Scientific": 5
+        },*/
+        "uniques": [
+            "[+25]% [Gold] [in all cities]",
+            "Only available <before adopting [Research]>",
+            "Only available <before adopting [Programming]>"
+        ],
+        "policies": [
+            {
+                "name": "Replenishment",
+                "uniques": [
+                    "[+10]% [Food] [in all cities]",
+					"Provides [2] [Oxygen] <in [All] cities> <for [Human] Civilizations>"
+                ],
+                "row": 1,
+                "column": 1
+            },
+            {
+                "name": "Secured Stockpiles",
+                "uniques": [
+                    "[+1 Gold, +1 Science, +1 Culture, +1 Happiness] from all [Food] buildings"
+                ],
+                "row": 1,
+                "column": 3
+            },
+            {
+                "name": "Supply Lines",
+                "uniques": [
+                    "[+10] HP when healing <for [All] units>"
+                ],
+                "row": 1,
+                "column": 5
+            },
+            {
+                "name": "Planetary Modeling",
+                "requires": ["Secured Stockpiles"],
+                "uniques": [
+                    "[+2 Production] [in all cities]",
+                    "[+1 Production] from every [{improved} {resource}]"
+                ],
+                "row": 2,
+                "column": 3
+            },
+            {
+                "name": "Scaled Production",
+                "requires": ["Planetary Modeling"],
+                "uniques": [
+                    "[+1 Production] per [2] population [in all cities]",
+                    "[+100]% Yield from every [Great Improvement]"
+                ],
+                "row": 3,
+                "column": 3
+            },
+            {
+                "name": "Construction Complete",
+                "uniques": [
+                    "[+2 Food, +2 Production, +2 Gold] [in all cities]",
+                    "[-10]% Unhappiness from [Population] [in all cities]"
                 ]
             }
         ]
