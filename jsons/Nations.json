@@ -2322,8 +2322,8 @@
 	},
 	// electronics companies
 	{
-		"name": "Invidie", // Nvidia
-		"adjective": ["Invidie"],
+		"name": "Invidia", // Nvidia
+		"adjective": ["Invidia"],
 		"cityStateType": "Assembly",
 
 		"declaringWar": "We envy what you've got, so we're taking it.",
