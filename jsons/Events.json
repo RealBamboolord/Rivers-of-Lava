@@ -209,13 +209,13 @@
     },
     {
         "name": "Alien Attack",
-        "text": "The aliens are continuing their attack, sending hostile units and firing on our factories from orbit!",
+        "text": "The aliens are continuing their attack, sending hostile units!",
         "choices": [
             {
                 "text": "Brace for attack!",
                 "uniques": [
                     "A [Tripod] rebels",
-                    "[-1] population in a random city",
+                    "A [Drop Bomb] rebels",
                     "Instantly gain [20] [Alien Countdown] <(modified by game speed)> <hidden from users>"
                 ]
             }
@@ -228,7 +228,7 @@
             {
                 "text": "We had better be careful",
                 "uniques": [
-                    "Set [Alien Invasion] to [0] <hidden from users>"
+                    "Set [Alien Defeat] to [1] <hidden from users>"
                 ]
             }
         ]

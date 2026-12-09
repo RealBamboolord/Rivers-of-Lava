@@ -1,7 +1,7 @@
 [
     {
         "name": "programming update",
-        "notification": "We have received new code from the supply drop! (+[cultureAmount] code)",
+        "notification": "We have received new code from the supply drop! (+[cultureAmount] Code)",
         "uniques": ["Gain [20] [Culture] <(modified by game speed)>"],
         "color": "#cf8ff7"
     },
@@ -45,7 +45,7 @@
     },
     {
         "name": "additional data",
-        "notification": "We have received an installment of [goldAmount] Data from the supply drop!",
+        "notification": "We have received an installment of [goldAmount] Tokens from the supply drop!",
         "uniques": ["Gain [50]-[100] [Gold]"],
         "color": "#ffeb7f"
     },
@@ -66,5 +66,22 @@
         "notification": "We have received data about nearby geography from the supply drop!",
         "uniques": ["From a randomly chosen tile [4] tiles away from the ruins, reveal tiles up to [4] tiles away with [80]% chance"],
         "color": "#dcdcdc"
+    },
+    {
+        "name": "receive useful scripts",
+        "notification": "We have received scripts that we can use to build valuable apps! (+[faithAmount] Scripts)",
+        "uniques": [
+            "Gain enough Faith for a Pantheon", "Only available <before founding a Pantheon>"
+        ],
+		"color": "#C8CAF7"
+    },
+    {
+        "name": "prep for app installation",
+        "notification": "We have received a massive installment of useful scripts, preparing us to build our own apps! (+[faithAmount] Scripts)",
+        "uniques": [
+            "Gain enough Faith for [33]% of a Great Prophet", "Unavailable <after generating a Great Prophet>",
+            "Only available <after founding a Pantheon>"
+        ],
+		"color": "#B8BAE0"
     }
 ]

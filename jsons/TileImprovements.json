@@ -350,6 +350,7 @@
 		"uniques": [
 			"Pillaging this improvement yields approximately [+10 Gold]",
 			"Provides [1] [Power]",
+			"Provides [1] [Power] <in [Vent] tiles>",
 			"[+1 Production] from [Fresh Water] tiles",
 			"[+1 Production] <in [Vent] tiles>",
 			"[+1 Gold] <after discovering [Heat Shields]>",
@@ -371,6 +372,37 @@
 			},
 			{
 				"text": "A wildcatter specialty, these experimental wells can find resources just about anywhere."
+			}
+		]
+	},
+	{
+		"name": "Control tower",
+		"uniqueTo": "The Others",
+		"terrainsCanBeBuiltOn": ["Land"],
+		"turnsToBuild": 7,
+		"techRequired": "Precision Machining",
+		"uniques": [
+			"Provides [1] [Weight]",
+			"Cannot be built on [Lava] tiles",
+			"Can be built just outside your borders",
+			"Gives a defensive bonus of [75]%",
+			"[+1] Sight",
+			"Comment [[+1] Range]",
+			"Comment [Ranged attacks may be performed over obstacles]",
+			"Comment [[+1] Air Interception Range]",
+			"Comment [[-1] Movement for adjacent enemy units]"
+		],
+		"shortcutKey": "O",
+		"civilopediaText": [
+			{
+				"extraImage": "TileSets/FantasyHex/Tiles/Control tower",
+				"imageSize": 64
+			},
+			{
+				"Separator": true
+			},
+			{
+				"text": "A strange structure that enhances the sight of its user but inhibits movement around it."
 			}
 		]
 	},
@@ -724,6 +756,34 @@
 			}
 		]
 	},
+	{
+		"name": "App store",
+		"terrainsCanBeBuiltOn": ["Land"],
+		"faith": 6,
+		"uniques": [
+			"Great Improvement",
+			"Removes removable features when built",
+			"Pillaging this improvement yields approximately [+10 Faith, +10 Gold]",
+			"Provides [1] [Weight]",
+			"Provides [1] [Power]",
+			"Will not be replaced by automated units",
+			"Improves [any] resource in this tile",
+			"Cannot be built on [Lava] tiles",
+			"Unbuildable <for [City-State] Civilizations> <hidden from users>"
+		],
+		"civilopediaText": [
+			{
+				"extraImage": "TileSets/FantasyHex/Tiles/App store",
+				"imageSize": 64
+			},
+			{
+				"Separator": true
+			},
+			{
+				"text": "An ideal structure for generating and distributing new features for your units."
+			}
+		]
+	},
 	// Purely for turnsToBuild and civilopediaText. Unbuildable so it doesn't show in ImprovementPicker
 	{
         "name": "Repair",
@@ -781,8 +841,11 @@
 			"Ensures a minimum tile yield of [+2 Food, +1 Production, +1 Culture]",
 			"Excluded from map editor",
 			"Provides [1] [Weight]",
-			"Provides [2] [Power]",
-			"Improves [any] resource in this tile"
+			"Provides [3] [Power]",
+			"Improves [any] resource in this tile",
+			"Provides [-1] [Oxygen] <for every [[Population] in [in this city] Cities]> <for [Human] Civilizations>",
+			"Gap <in cities with a [Gap Generator]> <hidden from users>",
+			"Battle Command factory <in cities with a [Battle Command] religion> <hidden from users>"
 		],
 		"civilopediaText": [
 			{

@@ -452,9 +452,13 @@
                   {
                         "name": "Singularity",
                         "row": 5,
-                        "quote": "",
+                        "quote": "There's no limit to how far our tech can advance.",
                         "prerequisites": ["Superluminal Motion", "Tectonic Weapons", "Hypercomputing", "Programmable Matter"],
-                        "uniques": ["Can be continually researched", "Instantly gain [1] [Tech Level]"]
+                        "uniques": [
+                              "Can be continually researched",
+                              "Instantly gain [1] [Tech Level]",
+                              "Triggers the following global alert: [They have achieved scientific mastery!] <if no other Civilization has researched this> <hidden from users>"
+                        ]
                   }
             ]
       }

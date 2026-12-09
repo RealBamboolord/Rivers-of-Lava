@@ -85,7 +85,9 @@
         "iconRGB": [104, 58, 183],
         "uniques": [
             "Every major Civilization gains a spy once a civilization enters this era",
-            "Provides [4] [Era Strength] <hidden from users>"
+            "Provides [4] [Era Strength] <hidden from users>",
+            "May not generate great prophet equivalents naturally <after enhancing a religion>",
+            "May buy [Installation Unit] units for [200] [Faith] [in all cities in which the majority religion is a major religion] at an increasing price ([100]) <after enhancing a religion>"
         ]
     },
     {
@@ -108,7 +110,10 @@
         "iconRGB": [63, 81, 182],
         "uniques": [
             "Every major Civilization gains a spy once a civilization enters this era",
-            "Provides [5] [Era Strength] <hidden from users>"
+            "Provides [5] [Era Strength] <hidden from users>",
+            "May not generate great prophet equivalents naturally <after enhancing a religion>",
+            "May buy [Installation Unit] units for [200] [Faith] [in all cities in which the majority religion is a major religion] at an increasing price ([100]) <after enhancing a religion>",
+            "May buy [Great Person] units for [1000] [Faith] [in all cities in which the majority religion is an enhanced religion] at an increasing price ([500])"
         ]
     },
     {
@@ -131,7 +136,10 @@
         "iconRGB": [0, 150, 136],
         "uniques": [
             "Every major Civilization gains a spy once a civilization enters this era",
-            "Provides [6] [Era Strength] <hidden from users>"
+            "Provides [6] [Era Strength] <hidden from users>",
+            "May not generate great prophet equivalents naturally <after enhancing a religion>",
+            "May buy [Installation Unit] units for [200] [Faith] [in all cities in which the majority religion is a major religion] at an increasing price ([100]) <after enhancing a religion>",
+            "May buy [Great Person] units for [1000] [Faith] [in all cities in which the majority religion is an enhanced religion] at an increasing price ([500])"
         ]
     },
     {
@@ -154,7 +162,10 @@
         "iconRGB": [76, 176, 81],
         "uniques": [
             "Every major Civilization gains a spy once a civilization enters this era",
-            "Provides [7] [Era Strength] <hidden from users>"
+            "Provides [7] [Era Strength] <hidden from users>",
+            "May not generate great prophet equivalents naturally <after enhancing a religion>",
+            "May buy [Installation Unit] units for [200] [Faith] [in all cities in which the majority religion is a major religion] at an increasing price ([100]) <after enhancing a religion>",
+            "May buy [Great Person] units for [1000] [Faith] [in all cities in which the majority religion is an enhanced religion] at an increasing price ([500])"
         ]
     }
 ]

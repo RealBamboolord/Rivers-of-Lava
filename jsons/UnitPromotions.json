@@ -12,6 +12,34 @@
         "column": 0
     },
 
+	// scouting promotions
+	{
+		"name": "Early Warning System",
+		"uniques": ["[+1] Sight"],
+		"unitTypes": ["Scouting"]
+	},
+	{
+		"name": "Mobility",
+		"uniques": ["[+1] Movement"],
+		"unitTypes": ["Scouting"]
+	},
+	{
+		"name": "Self-Reliance",
+		"uniques": [
+			"[+5] HP when healing <in [Foreign Land] tiles>",
+			"[+25]% Strength <when defending>"
+		],
+		"unitTypes": ["Scouting"]
+	},
+	{
+		"name": "Black Box Recording",
+		"uniques": [
+			"Earn [25]% of killed [Military] unit's [Strength] as [Science]",
+			"Gain [15]-[30] [Science] <(modified by game speed)> <upon being defeated>"
+		],
+		"unitTypes": ["Scouting"]
+	},
+
 	// missile promotions
 	{
 		"name": "Target Lock",
@@ -33,6 +61,17 @@
 		"uniques": ["[-100]% maintenance costs"],
 		"unitTypes": ["Missile"]
     },
+	// electronic promotions
+	{
+		"name": "System Own",
+		"uniques": ["May capture killed [All] units <with [25]% chance>"],
+		"unitTypes": ["Electronic"]
+	},
+	{
+		"name": "Firewall Pierce",
+		"uniques": ["[+25]% Strength <when attacking>"],
+		"unitTypes": ["Electronic"]
+	},
 
 	// air promotions
 	{
@@ -245,13 +284,23 @@
 	{
 		"name": "[Plasma Cutter Drone] ability",
 		"uniques": [
-			"Before engaging in combat performs an extra ranged attack with [75]% of melee combat strength"
+			"Before engaging in combat performs an extra ranged attack with [50]% of melee combat strength"
 		]
 	},
 	{
 		"name": "[Breacher] ability",
 		"uniques": [
 			"[+15]% Strength bonus for [Military] units within [2] tiles <vs cities> <in tiles adjacent to [City center] tiles>"
+		]
+	},
+	{
+		"name": "[Wildcat Rover] ability",
+		"uniques": [
+			"Reveal up to [all] [resource] within a [5] tile radius <upon entering a [Terrain] tile>",
+			"Can see invisible [non-[Air]] units",
+			"Invisible to non-adjacent units",
+			"May enter foreign tiles without open borders",
+			"Can see over obstacles"
 		]
 	},
 
@@ -358,6 +407,21 @@
 		"uniques": [
 			"Uncapturable",
 			"May capture killed [Military] units <with [25]% chance>"
+		]
+	},
+	// religious promotions
+	{
+		"name": "System Purge",
+		"uniques": [
+			"Can remove other religions from cities <[1] additional time(s)>",
+			"[+1] Movement"
+		]
+	},
+	{
+		"name": "Super Spread",
+		"uniques": [
+			"Can Spread Religion <[1] additional time(s)>",
+			"[+1] Movement"
 		]
 	},
 

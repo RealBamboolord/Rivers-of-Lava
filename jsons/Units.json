@@ -115,6 +115,29 @@
 		]
 	},
 	{
+		"name": "Zealot",
+		"unitType": "Melee Drone",
+		"uniqueTo": "The Bayesian Commune",
+		"requiredTech": "Basic Survival",
+		"movement": 2,
+		"strength": 4,
+		"cost": 25,
+		"attackSound": "nonmetalhit",
+		"uniques": [
+			"Self-destructs when attacking",
+			"[+200]% Strength <when attacking>",
+			"[+25]% production cost <for every [Era number]>",
+			"[+20]% Strength <for every [Era number]>",
+			"[+3] Strength <for every [Era number]>",
+			"[+1] Movement <starting from the [Exciting era]>"
+		],
+		"civilopediaText": [
+			{
+				"text": "These fierce humans are happy to die for the cause of humanity."
+			}
+		]
+	},
+	{
 		"name": "Basic Drone",
 		"unitType": "Melee Drone",
 		"requiredTech": "Basic Survival",
@@ -164,12 +187,9 @@
 		"attackSound": "nonmetalhit",
 		"uniques": [
 			"Ignores terrain cost",
-			"Withdraws before melee combat <with [50]% chance>",
-			"Can see invisible [non-[Air]] units",
-			"Invisible to non-adjacent units",
-			"May enter foreign tiles without open borders",
-			"Can see over obstacles"
+			"Withdraws before melee combat <with [50]% chance>"
 		],
+		"promotions": ["[Wildcat Rover] ability"],
 		"civilopediaText": [
 			{
 				"text": "Wildcatter rovers are uniquely good at sneaking around and scouting out new terrain to find new claims."
@@ -300,6 +320,7 @@
 			"Consumes [1] [Aluminum]"
 		]
 	},
+	// unit to add here: Fos Technologies Sentinel
 	{
 		"name": "Stinger Rotorcraft",
 		"unitType": "Ranged Hover",
@@ -347,6 +368,7 @@
 		"upgradesTo": "Two-Stage Missile",
 		"attackSound": "missile"
 	},
+	// unit to add here: Fos Technologies Coyote
 	{
 		"name": "High-Altitude Defender",
 		"unitType": "Siege",
@@ -377,6 +399,25 @@
 		"requiredTech": "Long-Distance Targeting",
 		"obsoleteTech": "Cybernetics",
 		"upgradesTo": "Minigun Drone"
+	},
+	{
+		"name": "System Hack",
+		"unitType": "Electronic",
+		"uniqueTo": "NanoSoft",
+		"movement": 2,
+		"strength": 30,
+		"rangedStrength": 30,
+		"range": 50,
+		"cost": 100,
+		"attackSound": "electric",
+		"uniques": [
+			"[Target Unit] gains the [Disrupted] status for [5] turn(s) <upon damaging a [non-[Air]] unit>",
+			"Cannot be carried by [All] units",
+			"Can only attack [Friendly] tiles",
+			"Can move immediately once bought",
+			"Limited to [5] per Civilization"
+		],
+		"requiredTech": "Solid State Physics"
 	},
 	{
 		"name": "All-Terrain Crawler",
@@ -654,6 +695,8 @@
 		"cost": 200,
 		"attackSound": "tankshot",
 		"requiredTech": "Geomagnetic Power",
+		"upgradesTo": "Next-Generation Mech",
+		"obsoleteTech": "Hypercomputing",
 		"uniques": [
 			"Consumes [1] [Iron]"
 		]	
@@ -687,6 +730,19 @@
 		],
 		"promotions": ["Interceptor", "ASAT"]
 	},
+	{
+		"name": "Next-Generation Mech",
+		"unitType": "Armored",
+		"movement": 5,
+		"strength": 80,
+		"cost": 500,
+		"attackSound": "gdrAttack",
+		"requiredTech": "Hypercomputing",
+		"uniques": [
+			"Consumes [1] [Iron]",
+			"Can move after attacking"
+		]	
+	},
 
 	{
 		"name": "Tectonic Surge",
@@ -706,6 +762,54 @@
 			"Only available <if [Seismic Dampening System] is constructed>",
 			"Cannot be carried by [All] units"
 		]
+	},
+
+	{
+		"name": "Seismic Superstrike",
+		"unitType": "Quake",
+		"movement": 2,
+		"strength": 500,
+		"rangedStrength": 500,
+		"range": 100,
+		"cost": 10000,
+		"attackSound": "nuke",
+		"requiredTech": "Tectonic Weapons",
+		"uniques": [
+			"Limited to [1] per Civilization",
+			"Nuclear weapon of Strength [3]",
+			"Blast radius [3]",
+			"Only available <if [Tube Alloys Project] is constructed>",
+			"Only available <if [Seismic Dampening System] is constructed>",
+			"Cannot be carried by [All] units"
+		]
+	},
+
+	{
+		"name": "Mobile Upgrader",
+		"unitType": "Civilian",
+		"uniques": [
+            "Can Spread Religion <for [4] movement> <[2] times> <after which this unit is consumed>",
+            "May enter foreign tiles without open borders, but loses [200] religious strength each turn it ends there",
+			"Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+			"[-1] Sight",
+			"Unbuildable",
+			"Religious Unit"
+		],
+		"movement": 4,
+		"religiousStrength": 1000
+	},
+	{
+		"name": "Antivirus",
+		"unitType": "Civilian",
+		"uniques": [
+			"Prevents spreading of religion to the city it is next to",
+			"Can remove other religions from cities <in [Friendly] tiles> <once> <after which this unit is consumed>",
+            "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+			"[+1] Sight",
+			"Unbuildable",
+			"Religious Unit"
+		],
+		"movement": 3
 	},
 
 	{
@@ -787,6 +891,7 @@
 			"Can instantly construct a [Server] improvement <by consuming this unit>",
 			"Empire enters a [8]-turn Golden Age <for [City-State] Civilizations> <by consuming this unit> <hidden from users>",
 			"Great Person - [Culture]",
+			"Is part of Great Person group [Advanced Unit]",
 			"Unbuildable",
 			"Uncapturable"
 		],
@@ -800,6 +905,7 @@
 			"Can instantly construct a [Field lab] improvement <by consuming this unit>",
 			"Empire enters a [8]-turn Golden Age <for [City-State] Civilizations> <by consuming this unit> <hidden from users>",
 			"Great Person - [Science]",
+			"Is part of Great Person group [Advanced Unit]",
 			"Unbuildable",
 			"Uncapturable"
 		],
@@ -813,6 +919,7 @@
 			"Empire enters a [8]-turn Golden Age <for [City-State] Civilizations> <by consuming this unit> <hidden from users>",
 			"Can instantly construct a [Cloud drive] improvement <by consuming this unit>",
 			"Great Person - [Gold]",
+			"Is part of Great Person group [Advanced Unit]",
 			"Unbuildable",
 			"Uncapturable"
 		],
@@ -829,10 +936,28 @@
 			"May enter foreign tiles without open borders",
 			"Can instantly construct a [Cloud drive] improvement <by consuming this unit>",
 			"Great Person - [Gold]",
+			"Is part of Great Person group [Advanced Unit]",
 			"Unbuildable",
 			"Uncapturable"
 		],
 		"movement": 3
+	},
+	{
+		"name": "Acquisition Unit",
+		"uniqueTo": "Byeol Se Gae",
+		"replaces": "Memory Unit",
+		"unitType": "Civilian",
+		"uniques": [
+			"Can undertake a trade mission with City-State, giving a large sum of gold and [30] Influence",
+			"[This Unit] takes over the City-State owning the tile it's standing on <by consuming this unit>",
+			"Empire enters a [8]-turn Golden Age <for [City-State] Civilizations> <by consuming this unit> <hidden from users>",
+			"Can instantly construct a [Cloud drive] improvement <by consuming this unit>",
+			"Great Person - [Gold]",
+			"Is part of Great Person group [Advanced Unit]",
+			"Unbuildable",
+			"Uncapturable"
+		],
+		"movement": 2
 	},
 	{
 		"name": "Construction Unit",
@@ -842,6 +967,7 @@
 			"Can instantly construct a [Machine shop] improvement <by consuming this unit>",
 			"Empire enters a [8]-turn Golden Age <for [City-State] Civilizations> <by consuming this unit> <hidden from users>",
 			"Great Person - [Production]",
+			"Is part of Great Person group [Advanced Unit]",
 			"Unbuildable",
 			"Uncapturable"
 		],
@@ -856,6 +982,7 @@
 			"Can instantly construct a [Citadel] improvement <by consuming this unit>",
 			"Can be earned through combat",
 			"Great Person - [War]",
+			"Is part of Great Person group [Tactical]",
 			"Unbuildable",
 			"Uncapturable"
 		],
@@ -875,10 +1002,32 @@
 			"Can instantly construct a [Citadel] improvement <by consuming this unit>",
 			"Can be earned through combat",
 			"Great Person - [War]",
+			"Is part of Great Person group [Tactical]",
 			"Unbuildable",
 			"Uncapturable"
 		],
 		"movement": 4
+	},
+	{
+		"name": "Installation Unit",
+		"unitType": "Civilian",
+		"uniques": [
+            "Can instantly construct a [App store] improvement <by consuming this unit> <if it hasn't used other actions yet>",
+            "Can Spread Religion <for [2] movement> <[4] times> <after which this unit is consumed>",
+			"Removes other religions when spreading religion",
+            "May found a religion <by consuming this unit> <if it hasn't used other actions yet>",
+            "May enhance a religion <by consuming this unit> <if it hasn't used other actions yet>",
+            "Is part of Great Person group [Installation]",
+			"May enter foreign tiles without open borders",
+			"[-1] Sight",
+			"Great Person - [Faith]",
+			"Unbuildable",
+			"Religious Unit",
+			"Takes your religion over the one in their birth city",
+			"Empire enters a [8]-turn Golden Age <for [City-State] Civilizations> <by consuming this unit> <hidden from users>"
+		],
+		"movement": 2,
+		"religiousStrength": 1000
 	},
 	{
 		"name": "Tripod",
@@ -891,9 +1040,6 @@
 		"uniques": [
 			"Ignores terrain cost",
 			"Can move after attacking",
-			"Unavailable <for [non-[Barbarians]] Civilizations> <hidden from users>",
-			"Unavailable <when number of [[Alien Invasion] resource of [Major] Civilizations] is less than [1]> <hidden from users>",
-			"Uncapturable",
 			"[+2] Strength <for every [[[Era Strength] resource of [Major] Civilizations] / [Remaining [Major] Civilizations]]> <if [Io Defense Array] is not constructed by anybody> <hidden from users>",
 			"[+15]% Strength <for every [[[Era Strength] resource of [Major] Civilizations] / [Remaining [Major] Civilizations]]> <if [Io Defense Array] is not constructed by anybody> <hidden from users>",
 			"[-50]% Strength <if [Io Defense Array] is constructed by anybody>"
@@ -901,6 +1047,29 @@
 		"civilopediaText": [
 			{
 				"text": "A fearsome invader from another world."
+			}
+		]
+	},
+	{
+		"name": "Drop Bomb",
+		"unitType": "Siege",
+		"uniqueTo": "Barbarians",
+		"strength": 150,
+		"rangedStrength": 150,
+		"movement": 2,
+		"range": 2,
+		"uniques": [
+			"Nuclear weapon of Strength [1]",
+			"Self-destructs when attacking",
+			"[-90]% Strength <when defending>",
+			"Blast radius [1]",
+			"[+1] Strength <for every [[[Era Strength] resource of [Major] Civilizations] / [Remaining [Major] Civilizations]]> <if [Io Defense Array] is not constructed by anybody> <hidden from users>",
+			"[+5]% Strength <for every [[[Era Strength] resource of [Major] Civilizations] / [Remaining [Major] Civilizations]]> <if [Io Defense Array] is not constructed by anybody> <hidden from users>",
+			"[-50]% Strength <if [Io Defense Array] is constructed by anybody>"
+		],
+		"civilopediaText": [
+			{
+				"text": "A deadly bomb dropped from orbit, ready to inflict massive damage."
 			}
 		]
 	}

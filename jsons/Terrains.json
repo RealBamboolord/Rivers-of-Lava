@@ -440,8 +440,7 @@
 		"name": "Loki",
 		"type": "NaturalWonder",
 		"gold": 6,
-		"science": 3,
-		"production": 1,
+		"science": 2,
 		"occursOn": ["Forsterite", "Silicate", "Hydrated rock"],
 		"uniques": [
 			"Fresh water",
@@ -465,7 +464,7 @@
 		"type": "NaturalWonder",
 		"science": 3,
 		"production": 3,
-		"gold": 3,
+		"food": 3,
 		"occursOn": ["Sulfur"],
 		"uniques": [
 			"Fresh water",
@@ -487,8 +486,7 @@
 		"name": "Masubi",
 		"type": "NaturalWonder",
 		"science": 6,
-		"production": 1,
-		"gold": 1,
+		"gold": 2,
 		"occursOn": ["Basalt","Sulfur","Forsterite"],
 		"uniques": [
 			"Fresh water",
@@ -512,7 +510,7 @@
 		"type": "NaturalWonder",
 		"science": 3,
 		"gold": 3,
-		"production": 1,
+		"culture": 3,
 		"occursOn": ["Silicate","Basalt","Forsterite","Mountain"],
 		"uniques": [
 			"Fresh water",
@@ -558,8 +556,8 @@
 		"name": "Ra",
 		"type": "NaturalWonder",
 		"gold": 7,
-		"production": 1,
-		"science": 1,
+		"culture": 1,
+		"faith": 1,
 		"occursOn": ["Basalt","Mountain"],
 		"uniques": [
 			"Fresh water",
@@ -580,7 +578,7 @@
 		"name": "Zamama",
 		"type": "NaturalWonder",
 		"production": 1,
-		"science": 1,
+		"happiness": 1,
 		"gold": 5,
 		"occursOn": ["Basalt","Sulfur"],
 		"uniques": [
@@ -604,7 +602,7 @@
 	{
 		"name": "Boosaule",
 		"type": "NaturalWonder",
-		"production": 6,
+		"culture": 6,
 		"gold": 1,
 		"science": 1,
 		"occursOn": ["Sulfur","Basalt"],
@@ -627,6 +625,7 @@
 		"type": "NaturalWonder",
 		"gold": 2,
 		"culture": 4,
+		"science": 2,
 		"occursOn": ["Silicate","Basalt"],
 		"uniques": [
 			"Fresh water",
@@ -667,7 +666,7 @@
 		"type": "NaturalWonder",
 		"food": 4,
 		"gold": 2,
-		"happiness": 2,
+		"happiness": 3,
 		"occursOn": ["Mountain", "Basalt", "Silicate", "Forsterite", "Hydrated rock"],
 		"uniques": [
 			"Must be adjacent to [0] [Lava] tiles",
@@ -682,6 +681,31 @@
 		"civilopediaText": [
 			{
 				"text": "Named after a humble naiad, this towering peak is surrounded by a huge debris apron."
+			}
+		]
+	},
+	{
+		"name": "Sobo",
+		"type": "NaturalWonder",
+		"faith": 2,
+		"culture": 2,
+		"happiness": 2,
+		"occursOn": ["Silicate", "Sulfur"],
+		"uniques": [
+			"Must be adjacent to [0] [Lava] tiles",
+			"Must be adjacent to [0] [Basalt] tiles",
+			"Must be adjacent to [0] [Forsterite] tiles",
+			"Must be adjacent to [0] [Fissure] tiles",
+			"Must be adjacent to [3] to [6] [Silicate] tiles",
+			"Fresh water"
+		],
+		"turnsInto": "Mountain",
+		"impassable": true,
+		"unbuildable": true,
+		"weight": 10,
+		"civilopediaText": [
+			{
+				"text": "The Vodou loa of thunder was chosen for the title for this fluctus."
 			}
 		]
 	}

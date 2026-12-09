@@ -29,7 +29,9 @@ Buildings:
 * 3D Printer: [3D Printer](https://thenounproject.com/icon/3d-printer-4466089/) by Peter Lakenbrink
 * Advanced Pressurizer: [pressure](https://thenounproject.com/icon/pressure-6622325/) by Radiographique
 * Advanced Tactical Simulator: [Virtual Reality](https://thenounproject.com/icon/virtual-reality-18309/) by Ali Riza Saçan
+* Agent Platform: [agent](https://thenounproject.com/icon/agent-7085621/) by icelloid
 * Antimatter Reactor: [particle accelerator machine](https://thenounproject.com/icon/particle-accelerator-machine-7971418/) by Agan24
+* App Lab: [classroom](https://thenounproject.com/icon/classroom-8105955/) by Mas Dhimas
 * Assimilation Protocol: [chip mind](https://thenounproject.com/icon/chip-mind-2975171/) by Grafix Point
 * Atmosphere Scrubber: [air conditioning](https://thenounproject.com/icon/air-conditioning-3798713/) by cataicon
 * Autosampler: [Robotics](https://thenounproject.com/icon/robotics-4548550/) by Wuppdidu
@@ -40,8 +42,9 @@ Buildings:
 * Bunker: [Bunker](https://thenounproject.com/icon/bunker-1189654/) by usubaliev
 * Central Processing Unit: [database](https://thenounproject.com/icon/database-6489393/) by redemption_art
 * Chemical Refinery: [gas plant](https://thenounproject.com/icon/gas-plant-1970746/) by ProSymbols
-* Chips Factory: [weld](https://thenounproject.com/icon/weld-5591151/) by Ardiansyah
+* Circuit Hardening Facility: [Shield](https://thenounproject.com/icon/shield-7484446/) by Athok
 * Combustion Cylinder 1-6: [Piston](https://thenounproject.com/icon/piston-7662374/) by Maz Wan
+* Compatibility Layer: [Layers](https://thenounproject.com/icon/layers-5135223/) by Ricons
 * Cyclotron: [press machine](https://thenounproject.com/icon/press-machine-4417467/) by Andre Buand
 * Databank: [Hard Drive](https://thenounproject.com/icon/hard-drive-1014814/) by b farias
 * Decarbonizer: [carbon capture](https://thenounproject.com/icon/carbon-capture-7458892/) by Gendis Studio
@@ -51,6 +54,8 @@ Buildings:
 * Encrypted Channel: [cryptography](https://thenounproject.com/icon/cryptography-4957917/) by M. Oki Orlando
 * Extraction Centrifuge: based on [centrifuge](https://thenounproject.com/icon/centrifuge-6063329/) by okta
 * Field-Repair Nanosystem: [nanotechnology](https://thenounproject.com/icon/nanotechnology-6922682/) by diyah farida
+* Force Field: [Magnetic Field](https://thenounproject.com/icon/magnetic-field-5746440/) by Iconbunny
+* Gap Generator: [Tuning Fork](https://thenounproject.com/icon/tuning-fork-8437862/) by Muhammad Nur Auliady Pamungkas
 * Gas Harvester: [Gas Tank](https://thenounproject.com/icon/gas-tank-6333595/) by Arya Icons
 * General Replicator: [nanotechnology](https://thenounproject.com/icon/nanotechnology-6597385/) fahrud
 * Graphene Synthesizer: [Graphene](https://thenounproject.com/icon/graphene-4914973/) by parkjisun
@@ -61,6 +66,7 @@ Buildings:
 * IoNet: [planet io](https://thenounproject.com/icon/planet-io-5539058/) by Numeralia Vita Zein
 * Launchpad: [launchpad](https://thenounproject.com/icon/launchpad-4723197/) by Dániel Z. Aczél
 * Life Support System: [life support](https://thenounproject.com/icon/life-support-2610744/) by Phạm Thanh Lộc
+* Lockdown Algorithm: [encryption](https://thenounproject.com/icon/encryption-8513778/) by Ahmad Roaayala
 * Parallel Processor: [Parallel](https://thenounproject.com/icon/parallel-7464747/) by Elzicon
 * Parts Recycler: [Reuse](https://thenounproject.com/icon/reuse-6040357/) by afian roc
 * Pilot Plant: [assembly](https://thenounproject.com/icon/assembly-8190056/) by Wehape
@@ -70,14 +76,17 @@ Buildings:
 * Project Thor: [Mjolnir](https://thenounproject.com/icon/mjolnir-2069904/) by Avana Vana
 * Quantum Gate Array: [quantum computing](https://thenounproject.com/icon/quantum-computing-8411687/) by ICONGALAXY
 * Quantum-Safe Protocol: [quantum computing](https://thenounproject.com/icon/quantum-computing-6922637/) by diyah farida
+* Rapid Feebdack Loop: [feedback](https://thenounproject.com/icon/feedback-8379072/) by Soon Deok, CHOI
 * Regenerator: [furnace](https://thenounproject.com/icon/furnace-113791/) by aLf
 * Reinforced Data Center: [Data Center](https://thenounproject.com/icon/data-center-2301592/) by H Alberto Gongora
 * Resupply Chain: based on [Box](https://thenounproject.com/icon/box-7398092/) by INA and [Health](https://thenounproject.com/icon/health-7323095/) by Sebastiaan van Veen
+* Sandbox: [sandboxing](https://thenounproject.com/icon/sandboxing-7509395/) by M. Oki Orlando
 * Seismic Dampening System: [Earthquake](https://thenounproject.com/icon/earthquake-4978226/) by Jake Park
 * Space Elevator: based on [Space Needle](https://thenounproject.com/icon/space-needle-78926/) by Jakob Wells and [twinkle](https://thenounproject.com/icon/twinkle-5353669/) by murmur
 * Synchrotron: [accelerator](https://thenounproject.com/icon/accelerator-6472787/) by Tim R
 * Tectonic Harness: [Earthquake](https://thenounproject.com/icon/earthquake-5491249/) by M. Oki Orlando
 * Tensor Processor: [Tensor](https://thenounproject.com/icon/tensor-7742233/) by Rab
+* Terminal: [terminal](https://thenounproject.com/icon/terminal-7603874/) by Styfico
 * Tokamak: [torus](https://thenounproject.com/icon/torus-5738177/) by Flowicon
 * Tube Alloys Project: [tubes](https://thenounproject.com/icon/tubes-5089785/) by Alex Burte
 * Utility Fog Generator: [nano technology](https://thenounproject.com/icon/nano-technology-7001878/) by Blackonion
@@ -85,15 +94,20 @@ Buildings:
 
 City-states:
 * Assembly: [Robotic arm](https://thenounproject.com/icon/robotic-arm-6436946/) by Danil Polshin
+* Consulting: [Speech Bubble](https://thenounproject.com/icon/speech-bubble-7967330/) by Muhammad Nur Auliady Pamungkas
 * Intel: [Eye](https://thenounproject.com/icon/eye-8116580/) by Kawalan Icon
 * Optimization: [Arrow](https://thenounproject.com/icon/arrow-2683591/) by Muhajir ila Robbi
 * Resupply: [open box](https://thenounproject.com/icon/open-box-7412066/) by okta
+* Technological: [Test Tube](https://thenounproject.com/icon/test-tube-7600118/) by BnB Studio
+* Vibe: [vibration](https://thenounproject.com/icon/vibration-2603554/) by ghufronagustian
 
 Improvements:
 * Air harvester: [oxygen](https://thenounproject.com/icon/oxygen-7700786/) by bloodline mitha
+* App store: [App](https://thenounproject.com/icon/app-8157431/) by iconsphere
 * Barbarian encampment (rogue robot factory): [Chatbot](https://thenounproject.com/icon/chatbot-7105504/) by Danil Polshin
 * Cauldron facility: [dome](https://thenounproject.com/icon/dome-4026652/) by Zaenal Abidin
 * Cloud drive: [cloud server](https://thenounproject.com/icon/cloud-server-4713582/) by Puspito
+* Control tower: [Tower](https://thenounproject.com/icon/tower-7245912/) by Muhammad Nur Auliady Pamungkas
 * Core extractor: based on [drill](https://thenounproject.com/icon/drill-6714374/) by Soni Sokell
 * Create Crust: [Hot Surface](https://thenounproject.com/icon/hot-surface-2847706/) by Brad
 * Crust platform: [oil well](https://thenounproject.com/icon/oil-well-2052341/) by Vectors Market
@@ -115,14 +129,18 @@ Nations:
 * Constellation Holdings: [Star](https://thenounproject.com/icon/star-1091858/) by nitut786
 * Deseret Capital: [Bee Hive](https://thenounproject.com/icon/bee-hive-7230125/) by erix subyarko
 * Ex Aerospace: [X](https://thenounproject.com/icon/x-2078472/) by rayhan maulana rikzan
+* Fos Technologies: [loading](https://thenounproject.com/icon/loading-7205262/) by MCROIS
 * Hunyuan Co: [chip](https://thenounproject.com/icon/chip-8107313/) by Dwi ridwanto
 * Kosprom: [Gas](https://thenounproject.com/icon/gas-7573689/) by ARISO
 * Nile Inc: [arrow smile](https://thenounproject.com/icon/arrow-smile-827273/) by Emir Palavan
+* NanoSoft: [windows](https://thenounproject.com/icon/windows-8362359/) by Saiful Rizal
 * North Wind AI: [Wind](https://thenounproject.com/icon/wind-7390661/) by SUBAIDA
+* OpenMind Foundation: [knowledge](https://thenounproject.com/icon/knowledge-2475416/) by Erik Arndt
 * PAfSA: [africa](https://thenounproject.com/icon/africa-27173/) by Juan Pablo Bravo
 * SinoStar: [chinese symbol](https://thenounproject.com/icon/chinese-symbol-4114717/) by nakals
 * Tampere Ab: [upper right arrow](https://thenounproject.com/icon/upper-right-arrow-4070849/) by Nick Kinling
 * The Others: based on [alien head](https://thenounproject.com/icon/alien-head-5290578/) by hafiudin
+* TS Manufacturing: [weld](https://thenounproject.com/icon/weld-5591151/) by Ardiansyah
 * Tycho Crowdfunding: [Sputnik](https://thenounproject.com/icon/sputnik-3402362/) by Melvin Salas
 * UAPEC: based on [sunrise](https://thenounproject.com/icon/sunrise-7141445/) by Ivanda arief budiarto
 * VATA Group: [Arrow](https://thenounproject.com/icon/arrow-2052627/) by QOLBIN SALIIM
@@ -131,10 +149,15 @@ Nations:
 * Wildcatters: [Paw Print](https://thenounproject.com/icon/paw-print-1689/) by Marco Micheli
 
 Policies:
+* Beta Testing: [beta](https://thenounproject.com/icon/beta-7988735/) by Leonardo Henrique Martini
 * Code Optimization: [Plus](https://thenounproject.com/icon/plus-7562777/) by YOSHA
 * Diversification: [diversification](https://thenounproject.com/icon/diversification-6698689/) by Gregor Cresnar
 * Genetic Programming: [DNA](https://thenounproject.com/icon/dna-7944055/) by Dicky Prayudawanto
 * Geochemistry: [ridge](https://thenounproject.com/icon/ridge-5693051/) by Gregor Cresnar
+* Innovation: [Lightbulb On](https://thenounproject.com/icon/lightbulb-on-3922417/) by Royyan Wijaya
+* Inspiration: [Star](https://thenounproject.com/icon/star-7618220/) by Rikas Dzihab
+* Intuitive Interfaces: [select](https://thenounproject.com/icon/select-6222427/) by Mike Zuidgeest
+* Killer Apps: [Happy](https://thenounproject.com/icon/happy-8463200/) by Lewen Design
 * Multithreading: based on [Load Balancer](https://thenounproject.com/icon/load-balancer-5418757/) by Meko
 * Open Source Code: [open source](https://thenounproject.com/icon/open-source-5342613/) by Meko
 * Planetary Modeling: [Shovel](https://thenounproject.com/icon/shovel-8409269/) by Tithy
@@ -150,9 +173,11 @@ Promotions:
 * Active Protection System: [support barrier](https://thenounproject.com/icon/support-barrier-2360299/) by Maxicons
 * Anti-Materiel: [Broken Shield](https://thenounproject.com/icon/broken-shield-4110956/) by Robert Bjurshagen
 * ASAT: [Star](https://thenounproject.com/icon/star-158844/) by Nicole Hammonds
+* Black Box Recording: [Box](https://thenounproject.com/icon/box-8188900/) by Rockicon
 * Conquer Terrain: [velocity](https://thenounproject.com/icon/velocity-6359533/) by Arkinasi
 * Continuous Update: [update](https://thenounproject.com/icon/update-2827705/) by zahrotul fuadah
 * Disrupted: [glitch](https://thenounproject.com/icon/glitch-5101000/) by Gregor Cresnar
+* Early Warning System: [Radar](https://thenounproject.com/icon/radar-5589719/) by Monika Gamaro
 * EMP: [pulse](https://thenounproject.com/icon/pulse-5603298/) by Unicons Font
 * Evasive Maneuvers: [avoid](https://thenounproject.com/icon/avoid-1668589/) by luca fruzza
 * Field Repairs: [Wrench](https://thenounproject.com/icon/wrench-6511529/) by Iqbal Widianto
@@ -160,17 +185,38 @@ Promotions:
 * High Flight: [up](https://thenounproject.com/icon/up-7260091/) by Kosong Tujuh
 * Interceptor: [Iron Dome](https://thenounproject.com/icon/iron-dome-6377155/) by simpleperfect
 * Lava Skipper: [Volcano](https://thenounproject.com/icon/volcano-5215832/) by UNKNOWN
+* Mobility: [Arrow](https://thenounproject.com/icon/arrow-3134197/) by Rainbow Designs
 * Rad Shielding: [nuclear protection](https://thenounproject.com/icon/nuclear-protection-4486779/) by Delwar Hossain
 * Reloading: [hourglass](https://thenounproject.com/icon/hourglass-142268/) by I Create Stuff
 * Sampling: [exploration](https://thenounproject.com/icon/exploration-5615544/) by Blangcon
 * Scavenge Parts: [trash](https://thenounproject.com/icon/trash-7170853/) by Uswa KDT
 * Scorched Earth: [skill magic fireball](https://thenounproject.com/icon/skill-magic-fireball-2360162/) by Maxicons
+* Self-Reliance: [tools](https://thenounproject.com/icon/tools-5579338/) by Neil
 * Silent: [Invisible](https://thenounproject.com/icon/invisible-7773572/) by Syaiful Khotam
 * Stealth: [stealth](https://thenounproject.com/icon/stealth-1332258/) by Владимир Козачок
 * Suppressive Fire: [bullets](https://thenounproject.com/icon/bullets-5070213/) by basticon
+* System Purge: [Bug](https://thenounproject.com/icon/bug-8475952/) by Dwi ridwanto
+
+Religions:
+* Beliefs: [Puzzle](https://thenounproject.com/icon/puzzle-3398297/) by Suresh Savani
+* Boa: [Snake](https://thenounproject.com/icon/snake-8191367/) by Bondan siswanto
+* Daemon: [Devil](https://thenounproject.com/icon/devil-7735704/) by Fajriah Robiatul Adawiah
+* Doors: [Door](https://thenounproject.com/icon/door-8451275/) by Lewen Design
+* Enhancer: [like](https://thenounproject.com/icon/like-449318/) by Mint Shirt
+* Epic: based on [abnormal defense decreased](https://thenounproject.com/icon/abnormal-defense-decreased-2359986/) by Maxicons
+* Follower: [Running](https://thenounproject.com/icon/running-7585384/) by Stevanus
+* Founder: [cubes](https://thenounproject.com/icon/cubes-8139757/) by Dwi Budiyanto
+* Pantheon: [Gear](https://thenounproject.com/icon/gear-8381225/) by Astima
+* Pear: [Pear](https://thenounproject.com/icon/pear-8150864/) by BnB Studio
+* Piston: [Piston](https://thenounproject.com/icon/piston-8156873/) by Fourup Corporate
+* Religions: [Apps](https://thenounproject.com/icon/apps-8063737/) by Eagle Eye
+* Remove Heresy: [malware](https://thenounproject.com/icon/malware-8435204/) by Dwi ridwanto
+* Rossum: [Robotics](https://thenounproject.com/icon/robotics-5937284/) by Yasa Design Studio
+* Scratch: [Cat](https://thenounproject.com/icon/cat-7064236/) by Md Ahasan Habib
+* Sonnet: [Scroll](https://thenounproject.com/icon/scroll-7387719/) by ramacae
 
 Resources:
-* Alien Invasion/Extraterrestrial Signal/First Contact: [alien](https://thenounproject.com/icon/alien-8292799/) by Studio Danro
+* Alien Defeat/Alien Invasion/Extraterrestrial Signal/First Contact: [alien](https://thenounproject.com/icon/alien-8292799/) by Studio Danro
 * Alkali: [alkaline](https://thenounproject.com/icon/alkaline-4105711/) by JuliAya
 * Antimatter: [atom](https://thenounproject.com/icon/atom-7818495/) by diyah farida
 * Amphiboles: [ore](https://thenounproject.com/icon/ore-4845359/) by Amanda Hua
@@ -237,31 +283,37 @@ Techs:
 * Tectonic Weapons: [Earthquake](https://thenounproject.com/icon/earthquake-7958263/) by Garis Tanam
 
 Units:
+* Acquisition Unit: [acquisition](https://thenounproject.com/icon/acquisition-5193113/) by Iqbal Widianto
 * Alcubierre Drive: [perspective](https://thenounproject.com/icon/perspective-5174755/) by Pandu Bramantyo
 * All-Terrain Crawler: based on [Tank](https://thenounproject.com/icon/tank-7224186/) by Iconcheese
 * Anti-Labor Drone: [Wrench](https://thenounproject.com/icon/wrench-2908/) by P.J. Onori
+* Antivirus: [Antivirus](https://thenounproject.com/icon/antivirus-8379658/) by Kasanah
 * Autocannon Drone: [CANON](https://thenounproject.com/icon/canon-4782886/) by ratacon studio
 * Breacher: [Tank](https://thenounproject.com/icon/tank-7284083/) by Taewon Kang
 * Colonizer: [Moon Rover](https://thenounproject.com/icon/moon-rover-3133595/) by The Icon Z
 * Flare Sat: [space station](https://thenounproject.com/icon/space-station-5198511/) by M. Oki Orlando
-* Heavy Turret Drone: [turret chain gun](https://thenounproject.com/icon/turret-chain-gun-6197727/) by Juicy Fish
+* Heavy Turret Drone: [Machine Gun](https://thenounproject.com/icon/machine-gun-4880601/) by VectorsLab
 * High-Altitude Defender: [missile defense](https://thenounproject.com/icon/missile-defense-4727948/) by Eliricon
 * Hunter-Killer Drone: [Bazooka](https://thenounproject.com/icon/bazooka-4069128/) by iconixar
 * Infiltration Rover: [Mars Rover](https://thenounproject.com/icon/mars-rover-3907771/) by Minh Do
+* Installation Unit: [Plug](https://thenounproject.com/icon/plug-491404/) by Creative Stall
 * Light Flyer: [Drone](https://thenounproject.com/icon/drone-377514/) by afrolabs
 * LR Drone Mk II: [Flamer](https://thenounproject.com/icon/flamer-119326/) by Robert Bjurshagen
 * Memory Unit: [Cassette](https://thenounproject.com/icon/cassette-6711533/) by Wahyu Adam
 * Mobile Constructor: [assembly](https://thenounproject.com/icon/assembly-3934103/) by Manglayang studio
 * Mobile Turret: [Artillery](https://thenounproject.com/icon/artillery-7224197/) by iconcheese
+* Mobile Upgrader: [upgrade](https://thenounproject.com/icon/upgrade-7898106/) by Logisstudio
 * Negotiations Unit: [Handshake](https://thenounproject.com/icon/handshake-2645886/) by emkamal kamaluddin
 * Plasma Cutter Drone: [Flame](https://thenounproject.com/icon/flame-7442025/) by Michael Appleford
 * Predator Drone: [Chainsaw](https://thenounproject.com/icon/chainsaw-7244490/) by 
 * Programming Unit: [File](https://thenounproject.com/icon/file-1167437/) by Astonish
 * Railgun: [Tank](https://thenounproject.com/icon/tank-1162891/) by Lluisa Iborra
 * Scouting Rover: [rover](https://thenounproject.com/icon/rover-4026902/) by Zaenal Abidin
+* Seismic Superstrike: [Earthquake](https://thenounproject.com/icon/earthquake-8506968/) by wahab marhaban
 * SR Drone Mk II: [Boltpistol](https://thenounproject.com/icon/boltpistol-119315/) by Robert Bjurshagen
 * Stinger Rotorcraft: [Drone](https://thenounproject.com/icon/drone-7621596/) by Ervan Febriyantor
 * Superpredator Drone: [Bazooka](https://thenounproject.com/icon/bazooka-6741882/) by Icons Cart
+* System Hack: [hacker](https://thenounproject.com/icon/hacker-8398643/) by Mol Media
 * Tectonic Surge: [Earthquake](https://thenounproject.com/icon/earthquake-709338/) by Bryn Taylor
 * Terraformer: [Excavator](https://thenounproject.com/icon/excavator-79114/) by Jens Tärning
 * Tripod: [Tripod](https://thenounproject.com/icon/tripod-7618262/) by Rikas Dzihab
@@ -284,8 +336,7 @@ Units:
 ## From Game-icons.net:
 
 Buildings:
-* Blast Furnace: [Melting metal icon](https://game-icons.net/1x1/delapouite/melting-metal.html) by Delapouite
-* Combustion Plant: [Power generator icon](https://game-icons.net/1x1/delapouite/power-generator.html) by Delapouite
+* Backup Plant: [Power generator icon](https://game-icons.net/1x1/delapouite/power-generator.html) by Delapouite
 * Deep Learning Processor: [RAM icon](https://game-icons.net/1x1/lorc/ram.html) by Lorc
 * Magnetic Tap: [Energy tank icon](https://game-icons.net/1x1/delapouite/energy-tank.html) by Delapouite
 * Turrets: [Sentry gun icon](https://game-icons.net/1x1/lorc/sentry-gun.html) by Lorc
@@ -303,15 +354,18 @@ Techs:
 * High Orbit: [Orbital icon](https://game-icons.net/1x1/lorc/orbital.html) by Lorc
 * Interplanetary Transit: [Eclipse icon](https://game-icons.net/1x1/lorc/eclipse.html) by Lorc
 * Molecular Machines: [Nano bot icon](https://game-icons.net/1x1/delapouite/nano-bot.html) by Delapouite
+* Smelting: [Melting metal icon](https://game-icons.net/1x1/delapouite/melting-metal.html) by Delapouite
 
 Units:
 * Assault Mech: [Missile mech icon](https://game-icons.net/1x1/lorc/missile-mech.html) by Lorc
 * Autonomous Control Unit: [CPU icon](https://game-icons.net/1x1/delapouite/cpu.html) by Delapouite
 * Basic Drone: [Vintage robot icon](https://game-icons.net/1x1/lorc/vintage-robot.html) by Lorc
 * Boring Machine: [Drill icon](https://game-icons.net/1x1/lorc/drill.html) by Lorc
+* Drop Bomb: [Teller mine icon](https://game-icons.net/1x1/skoll/teller-mine.html) by Skoll
 * Hammer of Dawn: [Defense satellite icon](https://game-icons.net/1x1/delapouite/defense-satellite.html) by Delapouite
 * Light Crawler: [Tank tread icon](https://game-icons.net/1x1/skoll/tank-tread.html) by Skoll
 * Light Rotorcraft: [Delivery drone icon](https://game-icons.net/1x1/delapouite/delivery-drone.html) by Delapouite
+* Next-Generation Mech: [Battle Mech icon](https://game-icons.net/1x1/delapouite/battle-mech.html) by Delapouite
 * Pistol Drone: [Bolter gun icon](https://game-icons.net/1x1/lorc/bolter-gun.html) by Lorc
 * Research Unit: [Microscope icon](https://game-icons.net/1x1/lord-berandas/microscope.html) by Lord Berandas
 * SR Drone Mk I: [P90 icon](https://game-icons.net/1x1/skoll/p90.html) by Skoll
@@ -328,3 +382,10 @@ Buildings:
 Borders taken from [Thin Bubbly Borders](https://github.com/Ouaz/Thin-Bubbly-Borders) by Ouaz
 
 Preview image: [Lava flow](https://www.timmchapman.com/photo/lava-flow/) by Timm Chapman
+
+# Sounds
+
+## From Freesound:
+
+Attack sounds:
+* electric: [Quiz Show Buzzer 1 (8-bit)](https://freesound.org/people/JapanYoshiTheGamer/sounds/423220/) by JapanYoshiTheGamer

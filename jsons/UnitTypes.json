@@ -151,5 +151,14 @@
             "Cannot be intercepted",
             "Cannot intercept [Air] units"
         ]
+    },
+    {
+        "name": "Electronic",
+        "movementType": "Air",
+        "uniques": [
+            "Self-destructs when attacking",
+            "Cannot be intercepted",
+            "Cannot intercept [Air] units"
+        ]
     }
 ]

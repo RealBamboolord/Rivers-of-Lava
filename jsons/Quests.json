@@ -8,12 +8,13 @@
         "Hostile": 0.2,
         "Resupply": 1.2,
         "Optimization": 1.5,
-        "Assembly": 1.2
+        "Assembly": 1.2,
+        "Consulting": 1.5
     }
   },
   {
     "name": "Clear Barbarian Camp",
-    "description": "We feel threatened by a Rogue robot factory near our city. Please take care of it.",
+    "description": "We feel threatened by a Rogue robot factory near our own factory. Please take care of it.",
     "type": "Global",
     "influence": 50,
     "minimumCivs": 1,
@@ -23,7 +24,9 @@
           "Optimization": 3,
           "Munitions": 9,
           "Assembly": 3,
-          "Intel": 3
+          "Intel": 3,
+          "Vibe": 3,
+          "Consulting": 3
       }
   },
   {
@@ -32,7 +35,8 @@
       "weightForCityStateType": {
           "Resupply": 2,
           "Optimization": 3,
-          "Assembly": 2
+          "Assembly": 2,
+          "Consulting": 1.5
       }
   },
   {
@@ -40,7 +44,8 @@
     "description": "We recommend you to start building [wonder] to show everyone your company's strength.",
       "weightForCityStateType": {
           "Software": 3,
-          "Assembly": 2
+          "Assembly": 2,
+          "Consulting": 1.2
       }
   },
   {
@@ -49,7 +54,8 @@
       "weightForCityStateType": {
           "Software": 3,
           "Assembly": 1.5,
-          "Intel": 1.5
+          "Intel": 1.5,
+          "Consulting": 1.5
       }
   },
   {
@@ -83,7 +89,7 @@
   },
   {
     "name": "Give Gold",
-    "description": "We are suffering great poverty after being robbed by [civName], and unless we receive a transfer of Data, it's only a matter of time before we collapse.",
+    "description": "We are suffering great poverty after being robbed by [civName], and unless we receive a transfer of Tokens, it's only a matter of time before we collapse.",
     "influence": 20,
     "duration": 30,
       "weightForCityStateType": {
@@ -92,7 +98,9 @@
           "Optimization": 3.5,
           "Munitions": 2,
           "Assembly": 3,
-          "Intel": 3
+          "Intel": 3,
+          "Vibe": 3,
+          "Consulting": 3.5
       }
   },
   {
@@ -106,7 +114,9 @@
           "Optimization": 3,
           "Munitions": 2,
           "Assembly": 3,
-          "Intel": 3
+          "Intel": 3,
+          "Vibe": 3,
+          "Consulting": 3
       }
   },
   {
@@ -121,7 +131,9 @@
           "Optimization": 0.5,
           "Munitions": 0.5,
           "Assembly": 0.5,
-          "Intel": 0.5
+          "Intel": 0.5,
+          "Vibe": 1.5,
+          "Consulting": 0.5
       }
   },
   {
@@ -133,14 +145,15 @@
   },
   {
     "name": "Invest",
-    "description": "We are looking for investors in an exciting new business venture. Any Data donation done now will yield [50]% extra Influence.",
+    "description": "We are looking for investors in an exciting new business venture. Any Tokens donation done now will yield [50]% extra Influence.",
     "type": "Global",
     "influence": 0,
     "duration": 30,
     "minimumCivs": 2,
       "weightForCityStateType": {
           "Optimization": 1.5,
-          "Assembly": 1.2
+          "Assembly": 1.2,
+          "Consulting": 1.5
       }
   },
   {
@@ -163,7 +176,26 @@
           "Optimization": 1.5,
           "Munitions": 1.5,
           "Assembly": 2,
-          "Intel": 1.5
+          "Intel": 1.5,
+          "Vibe": 2.5,
+          "Consulting": 1.5
+      }
+  },
+  {
+    "name": "Spread Religion",
+    "description": "We are curious about your [religionName] app and would like your help installing it.",
+      "weightForCityStateType": {
+          "Vibe": 3
+      }
+  },
+  {
+    "name": "Contest Faith",
+    "description": "The company that generates the highest quality of Scripts will gain a reward.",
+    "type": "Global",
+    "duration": 30,
+    "minimumCivs": 3,
+      "weightForCityStateType": {
+          "Vibe": 2
       }
   }
   /*

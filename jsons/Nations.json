@@ -23,9 +23,8 @@
         "innerColor": [255,255,255],
 		"uniqueName": "Hostile Takeover",
 		"uniques": [
-			"[+30]% Strength <vs [City-States]>",
 			"When conquering an encampment, earn [25] Gold and recruit a Barbarian unit <with [67]% chance>",
-			"When defeating a [Barbarian] unit, earn [10] Gold and recruit it <with [50]% chance>"
+			"When defeating a [Military] unit, earn [10] Gold and recruit it <with [25]% chance>"
 		],
 		"cities": [
 			"Pole Star Landing",
@@ -102,9 +101,11 @@
 			"[+50]% [Production] from City-States <hidden from users>",
 			"[+50]% [Science] from City-States <hidden from users>",
 			"[+50]% [Happiness] from City-States <hidden from users>",
-			"Comment [[+50]% all non-¤Data stats from LLCs]",
+			"[+50]% [Faith] from City-States <hidden from users>",
+			"Comment [[+50]% all non-¤Tokens stats from LLCs, plus enhanced bonuses from other LLC effects]",
 			"Gain [15] Influence with a [Military] gift to a City-State",
-			"Military Units gifted from City-States start with [+10] XP"
+			"Military Units gifted from City-States start with [+10] XP",
+			"Friendly <hidden from users>"
 		],
 		"cities": [
 			"Kickstart Central",
@@ -324,7 +325,7 @@
 			"Vivacious Vulture",
 			"Meandering Monitor",
 			"Zealous Zebra",
-			"Busy Baboon",
+			"Bustling Baboon",
 			"Muscular Mongoose",
 			"Loud Lion",
 			"Happy Hyena",
@@ -873,12 +874,14 @@
 		"leaderName": "Amin Al Nahyan",
 		"adjective": ["UAPEC"],
 		
-		"startIntroPart1": "",
-		"startIntroPart2": "",
-		"declaringWar": "The world will be more beautiful without you. Prepare for war.",
-		"attacked": "Fool! You will soon regret dearly! I swear it!",
-		"defeated": "You have won, congratulations.",
-		"introduction": "Welcome foreigner. Come and tell me about your empire.",
+		"startIntroPart1": "For decades, petroleum was the fuel that powered the world, and the Arabic countries that sat atop the world's finest sweet crude reserves grew rich off of the demand for their goods, but it couldn't last. Alternative forms of energy production and storage became increasingly competitive with or superior to petroleum products, and the companies that sold crude knew that they had to evolve or die. They poured their capital into new industries and new resources, leveraging their accumulated wealth to survive and then thrive.",
+		"startIntroPart2": "As the Solar System became easier to explore, these companies saw an opportunity to use their geological expertise to find resources that Earth couldn't offer. They formed the United Arab Planetary Exploration Company and set their sites on moons like Io, tapping into extraterrestrial veins of valuable minerals. Their oil-drilling days are long past, but their new ventures are just beginning.",
+
+		"declaringWar": "The whole Solar System will be more beautiful without you. Prepare for war.",
+		"attacked": "Fool! We'll make you pay for giving us trouble!",
+		"denounced": "What gives you the right to assert yourself as this moon's lawgiver?",
+		"defeated": "You have won, congratulations. We could not adapt as well as you could.",
+		"introduction": "UAPEC bids you greetings. If you leave us in peace, we'll do the same for you.",
 		"neutralHello": "Peace be upon you.",
 		"hateHello": "Oh, it's you.",
 		"tradeRequest": "Come forth, let's do business.",
@@ -893,28 +896,66 @@
 			"[+100]% [Actinides] resource production"
 		],
 		"cities": [
-			"UAPEC 01",
-			"UAPEC 02",
-			"UAPEC 03",
-			"UAPEC 04",
-			"UAPEC 05",
-			"UAPEC 06",
-			"UAPEC 07",
-			"UAPEC 08",
-			"UAPEC 09",
-			"UAPEC 10",
-			"UAPEC 11",
-			"UAPEC 12",
-			"UAPEC 13",
-			"UAPEC 14",
-			"UAPEC 15",
-			"UAPEC 16",
-			"UAPEC 17",
-			"UAPEC 18",
-			"UAPEC 19",
-			"UAPEC 20"
+			"UAPEC Exchange",
+			"Acanthite Refinery",
+			"Chalcocite Refinery",
+			"Bornite Refinery",
+			"Galena Refinery",
+			"Sphalerite Refinery",
+			"Chalcopyrite Refinery",
+			"Pyrrhotite Refinery",
+			"Millerite Refinery",
+			"Pentlandite Refinery",
+			"Covellite Refinery",
+			"Cinnabar Refinery",
+			"Realgar Refinery",
+			"Orpiment Refinery",
+			"Stibnite Refinery",
+			"Pyrite Refinery",
+			"Marcasite Refinery",
+			"Molybdenite Refinery",
+			"Cobaltite Refinery",
+			"Arsenopyrite Refinery",
+			"Gersdorffite Refinery",
+			"Pyrargyrite Refinery",
+			"Proustite Refinery",
+			"Tetrahedrite Refinery",
+			"Tennantite Refinery",
+			"Enargite Refinery",
+			"Bournonite Refinery",
+			"Jamesonite Refinery",
+			"Cylindrite Refinery",
+			"Periclase Refinery",
+			"Manganosite Refinery",
+			"Zincite Refinery",
+			"Bromellite Refinery",
+			"Tenorite Refinery",
+			"Litharge Refinery",
+			"Cuprite Refinery",
+			"Ice Refinery",
+			"Corundum Refinery",
+			"Hematite Refinery",
+			"Ilmenite Refinery",
+			"Rutile Refinery",
+			"Pyrolusite Refinery",
+			"Cassiterite Refinery",
+			"Baddeleyite Refinery",
+			"Uraninite Refinery",
+			"Thorianite Refinery",
+			"Spinel Refinery",
+			"Gahnite Refinery",
+			"Magnetite Refinery",
+			"Franklinite Refinery",
+			"Chromite Refinery",
+			"Chrysoberyl Refinery",
+			"Columbite Refinery",
+			"Brucite Refinery",
+			"Manganite Refinery",
+			"Romanèchite Refinery",
+			"Diaspore Refinery",
+			"Goethite Refinery"
 		],
-		"spyNames": ["UAPEC Alfa", "UAPEC Bravo", "UAPEC Charlie", "UAPEC Delta", "UAPEC Echo", "UAPEC Foxtrot", "UAPEC Golf", "UAPEC Hotel", "UAPEC India", "UAPEC Juliett"]
+		"spyNames": ["Li", "Be", "Na", "Mg", "Ca", "Ti", "Fe", "Co", "Ni", "Pb"] // elements!
 	},
 	// based on Nokia
 	{
@@ -922,7 +963,7 @@
 		"leaderName": "Fredrik Mechelin",
 		"adjective": ["Tampere"],
 
-        "startIntroPart1": "A Finnish pulp mill business might seem an odd place to start for a multinational electronics corporations, but that's where Tampere Ab got their start, and they grew to be a powerful force in information technology and communications. They've sold services and licensed patents in all kinds of tech, and now they've set their sights on the stars, sending robots to Io to seek precious resources.",
+        "startIntroPart1": "A Finnish pulp mill business might seem an odd place to begin for a multinational electronics corporations, but that's where Tampere Ab got their start, and they grew to be a powerful force in information technology and communications. They've sold services and licensed patents in all kinds of tech, and now they've set their sights on the stars, sending robots to Io to seek precious resources.",
         "startIntroPart2": "Tampere Ab hopes to harvest huge amounts of essential metals to boost their manufacturing capacities. They prefer to work in trade deals to get what they want, but if talks break down, they're prepared to use force.",
 
         "declaringWar": "We're no longer willing to allow you to interfere with our channels.",
@@ -976,8 +1017,8 @@
 			"Tampere 909",
 			"Tampere 918",
 			"Tampere 1000"
-		],
-        "spyNames": ["Senator", "Actionman", "Talkman", "Cityman", "Ringo", "Dino", "Xpress", "Navigator", "Surge", "Prism"]
+		], // nokia model numbers
+        "spyNames": ["Senator", "Actionman", "Talkman", "Cityman", "Ringo", "Dino", "Xpress", "Navigator", "Surge", "Prism"] // phone names, of course
     },
 	// based on Gazprom
 	{
@@ -1452,13 +1493,14 @@
 		"leaderName": "Martin Ma",
 		"adjective": ["Hunyuan"],
 
-        "startIntroPart1":"",
-		"startIntroPart2": "",
+        "startIntroPart1":"A large gaming and media company might seem an odd fit for mining Io, but with its expertise in artificial intelligence, Hunyuan Co found itself in demand for creating the intelligent machines necessary for colonizing this hostile moon, and after some initial investment, they decided to work independently, doing their own programming and manufacturing to reap the benefits for themselves.",
+		"startIntroPart2": "Hunyuan is particularly adept at gathering new information from combat, constantly updating their code to learn from these encounters. Those who would fight against them should be wary of playing with this expert game maker.",
 
         "declaringWar": "The information we gather from your destruction will be highly profitable.",
 		"attacked": "You should know that we are prepared to compete with you by any means necessary",
 		"defeated": "At least see to it that our technology does not go to waste.",
 		"introduction": "Welcome! Are you interested in purchasing any of our services?",
+		"denounced": "So this is the way you want to play. Very well, then.",
 
 		"neutralHello": "Hello.",
 		"hateHello": "What is it now?",
@@ -1473,28 +1515,51 @@
 			"Earn [100]% of killed [Military] unit's [Strength] as [Culture]"
 		],
 		"cities": [
-			"Hunyuan 01",
-			"Hunyuan 02",
-			"Hunyuan 03",
-			"Hunyuan 04",
-			"Hunyuan 05",
-			"Hunyuan 06",
-			"Hunyuan 07",
-			"Hunyuan 08",
-			"Hunyuan 09",
-			"Hunyuan 10",
-			"Hunyuan 11",
-			"Hunyuan 12",
-			"Hunyuan 13",
-			"Hunyuan 14",
-			"Hunyuan 15",
-			"Hunyuan 16",
-			"Hunyuan 17",
-			"Hunyuan 18",
-			"Hunyuan 19",
-			"Hunyuan 20"
-		],
-        "spyNames": ["HC Alfa", "HC Bravo", "HC Charlie", "HC DelK", "HC Echo", "HC Foxtrot", "HC Golf", "HC Hotel", "HC India", "HC Juliett"]
+			"Hunyuan Locus",
+			"Chongqing Processor",
+			"Wuhan Processor",
+			"Chengdu Processor",
+			"Xi'an Processor",
+			"Jinan Processor",
+			"Harbin Processor",
+			"Shijiazhuang Processor",
+			"Tangshan Processor",
+			"Qiqihar Processor",
+			"Dalian Processor",
+			"Ürümqi Processor",
+			"Qingdao Processor",
+			"Shantou Processor",
+			"Jixi Processor",
+			"Hegang Processor",
+			"Luoyang Processor",
+			"Guilin Processor",
+			"Baotou Processor",
+			"Huainan Processor",
+			"Foshan Processor",
+			"Kaifeng Processor",
+			"Wuxi Processor",
+			"Suzhou Processor",
+			"Zibo Processor",
+			"Liuzhou Processor",
+			"Hefei Processor",
+			"Bengbu Processor",
+			"Zhanjiang Processor",
+			"Sanya Processor",
+			"Yichun Processor",
+			"Jiamusi Processor",
+			"Anyang Processor",
+			"Zhuzhou Processor",
+			"Jilin Processor",
+			"Yingkou Processor",
+			"Yantai Processor",
+			"Datong Processor",
+			"Leshan Processor",
+			"Hohhot Processor",
+			"Baoji Processor",
+			"Tongling Processor",
+			"Huaibei Processor"
+		], // Chinese cities
+        "spyNames": ["Chuiwan", "Cuju", "Jianzi", "Touhu", "Go", "Xiangqi", "Pai Gow", "Tin Kau", "Liubo", "Fangqi"] // Chinese games
     },
 	{
 		"name": "Deseret Capital",
@@ -1521,7 +1586,7 @@
 		"uniqueName": "Pioneer Spirit",
 		"uniques": [
 			"[-33]% maintenance on road & railroads",
-			"[-33]% Unhappiness from [Population] [in all cities]"
+			"[-25]% Unhappiness from [Population] [in all cities]"
 		],
 		"cities": [
 			"Nauvoo Center",
@@ -1559,7 +1624,7 @@
 		"adjective": ["Other"],
 
 		"outerColor": [65, 254, 141],
-		"innerColor": [0, 0, 0],
+		"innerColor": [50, 0, 0],
 		
 		
 		"startIntroPart1": "Who is this strange company? They give no records of themselves. They have no know representatives on Earth. What do they want? Why are they here?",
@@ -1572,19 +1637,551 @@
 		"introduction": "Pay us no mind.",
 		"tradeRequest": "Trade?",
 
-		"neutralHello": "Welcome, friend.",
+		"neutralHello": "Welcome.",
 
-		"hateHello": "Go on, state your business.",
+		"hateHello": "Go on.",
 
 		"uniqueName": "Silent Running",
 		"uniques": [
 			"[non-[Air]] units gain the [Silent] promotion",
-			"\"Borrows\" city names from other civilizations in the game"
+			"\"Borrows\" city names from other civilizations in the game",
+			"[+2 Food, +1 Happiness] [in all cities]"
 		],
 		"cities": [
 			"Site Zero"
 		],
 		"spyNames": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10"]
+	},
+	{
+		"name": "Century Management", // based on Millennium Management, big hedge fund
+		"leaderName": "Israel Shear",
+		"adjective": ["Century"],
+
+		"outerColor": [245,248,185],
+        "innerColor": [18,84,30],
+		
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "We think that you'll do better under our management.",
+		"attacked": "Do you honestly expect us to roll over and let you seize our assets?",
+		"defeated": "Very well, we surrender.",
+		"denounced": "We'll remember this disrespect.",
+		"introduction": "This is Century Management. Are you in need of our services?",
+		"tradeRequest": "Shall we arrange for an exchange of goods?",
+
+		"neutralHello": "How can we help you today?",
+
+		"hateHello": "Alright, what is it?",
+
+		"uniqueName": "Protection Scheme",
+		"uniques": [
+			"[+30]% Strength <vs [City-States]>",
+			"Gain [2] Influence per turn with City-States you could demand tribute from",
+			"Units are [+50]% more effective at intimidating City-States"
+		],
+		"cities": [
+			"Century HQ",
+			"Millennium Branch",
+			"IoQuant Branch",
+			"Elliott Branch",
+			"Shaw Branch",
+			"Sigma Branch",
+			"Goldman Branch",
+			"Renaissance Branch",
+			"Wace Branch",
+			"Wellington Branch",
+			"Kempner Branch",
+			"Capula Branch",
+			"Brevan Branch",
+			"Golden Tree Branch",
+			"Pacific Branch",
+			"Ruffer Branch",
+			"Acadian Branch",
+			"Adage Branch",
+			"York Branch",
+			"Voleon Branch",
+			"Pantera Branch",
+			"Dragoneer Branch",
+			"Maverick Branch",
+			"Paulson Branch",
+			"Dymon Branch",
+			"Maso Branch",
+			"Egerton Branch",
+			"Cheyne Branch",
+			"Scipion Branch",
+			"Tybourne Branch"
+		], // hedge funds
+		"spyNames": ["Andreessen", "Sequoia", "Lightspeed", "Thrive", "Accel", "Khosla", "Bessemer", "Sapphire", "Antler", "Gaingels"] // venture capital firms
+	},
+	{
+		"name": "TS Manufacturing", // based on TSMC
+		"leaderName": "Li Wei",
+		"adjective": ["TS"],
+
+		"outerColor": [70, 0, 118],
+		"innerColor": [240, 199, 0],
+		
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "You should have thought twice before crossing us.",
+		"attacked": "We'll make you regret this!",
+		"defeated": "Well, that's it for us.",
+		"denounced": "Humph!",
+		"introduction": "We are TS Manufacturing, the Solar System's finest electronics producer. What business do you seek with us?",
+		"tradeRequest": "Would you like to arrange for a purchase?",
+
+		"neutralHello": "You've reached TS Manufacturing. How can we help you?",
+
+		"hateHello": "Hurry up and state your business.",
+
+		"uniqueName": "Superior Circuits",
+		"uniques": [
+			"[+1 Faith] [in capital]",
+			"[+1 Faith] [in all cities] <after discovering [Additive Manufacturing]> <with [1] to [2] neighboring [Heat sink] tiles>",
+			"[+2 Faith] [in all cities] <after discovering [Additive Manufacturing]> <with [3] to [6] neighboring [Heat sink] tiles>"
+		],
+		"cities": [
+			"Fab 0",
+			"Fab 1",
+			"Fab 2",
+			"Fab 3",
+			"Fab 4",
+			"Fab 5",
+			"Fab 6",
+			"Fab 7",
+			"Fab 8",
+			"Fab 9",
+			"Fab A",
+			"Fab B",
+			"Fab C",
+			"Fab D",
+			"Fab E",
+			"Fab F",
+			"Fab 10",
+			"Fab 11",
+			"Fab 12",
+			"Fab 13",
+			"Fab 14",
+			"Fab 15",
+			"Fab 16",
+			"Fab 17",
+			"Fab 18",
+			"Fab 19",
+			"Fab 1A",
+			"Fab 1B",
+			"Fab 1C",
+			"Fab 1D",
+			"Fab 1E",
+			"Fab 1F",
+			"Fab 20",
+			"Fab 21",
+			"Fab 22",
+			"Fab 23",
+			"Fab 24",
+			"Fab 25",
+			"Fab 26",
+			"Fab 27",
+			"Fab 28",
+			"Fab 29",
+			"Fab 2A",
+			"Fab 2B",
+			"Fab 2C",
+			"Fab 2D",
+			"Fab 2E",
+			"Fab 2F",
+			"Fab 30",
+			"Fab 31",
+			"Fab 32",
+			"Fab 33",
+			"Fab 34",
+			"Fab 35",
+			"Fab 36",
+			"Fab 37",
+			"Fab 38",
+			"Fab 39",
+			"Fab 3A",
+			"Fab 3B",
+			"Fab 3C",
+			"Fab 3D",
+			"Fab 3E",
+			"Fab 3F",
+			"Fab 40",
+			"Fab 41",
+			"Fab 42",
+			"Fab 43",
+			"Fab 44",
+			"Fab 45",
+			"Fab 46",
+			"Fab 47",
+			"Fab 48",
+			"Fab 49",
+			"Fab 4A",
+			"Fab 4B",
+			"Fab 4C",
+			"Fab 4D",
+			"Fab 4E",
+			"Fab 4F",
+			"Fab 50",
+			"Fab 51",
+			"Fab 52",
+			"Fab 53",
+			"Fab 54",
+			"Fab 55",
+			"Fab 56",
+			"Fab 57",
+			"Fab 58",
+			"Fab 59",
+			"Fab 5A",
+			"Fab 5B",
+			"Fab 5C",
+			"Fab 5D",
+			"Fab 5E",
+			"Fab 5F",
+			"Fab 60",
+			"Fab 61",
+			"Fab 62",
+			"Fab 63",
+			"Fab 64",
+			"Fab 65",
+			"Fab 66",
+			"Fab 67",
+			"Fab 68",
+			"Fab 69",
+			"Fab 6A",
+			"Fab 6B",
+			"Fab 6C",
+			"Fab 6D",
+			"Fab 6E",
+			"Fab 6F",
+			"Fab 70",
+			"Fab 71",
+			"Fab 72",
+			"Fab 73",
+			"Fab 74",
+			"Fab 75",
+			"Fab 76",
+			"Fab 77",
+			"Fab 78",
+			"Fab 79",
+			"Fab 7A",
+			"Fab 7B",
+			"Fab 7C",
+			"Fab 7D",
+			"Fab 7E",
+			"Fab 7F",
+			"Fab 80",
+			"Fab 81",
+			"Fab 82",
+			"Fab 83",
+			"Fab 84",
+			"Fab 85",
+			"Fab 86",
+			"Fab 87",
+			"Fab 88",
+			"Fab 89",
+			"Fab 8A",
+			"Fab 8B",
+			"Fab 8C",
+			"Fab 8D",
+			"Fab 8E",
+			"Fab 8F",
+			"Fab 90",
+			"Fab 91",
+			"Fab 92",
+			"Fab 93",
+			"Fab 94",
+			"Fab 95",
+			"Fab 96",
+			"Fab 97",
+			"Fab 98",
+			"Fab 99",
+			"Fab 9A",
+			"Fab 9B",
+			"Fab 9C",
+			"Fab 9D",
+			"Fab 9E",
+			"Fab 9F",
+			"Fab A0",
+			"Fab A1",
+			"Fab A2",
+			"Fab A3",
+			"Fab A4",
+			"Fab A5",
+			"Fab A6",
+			"Fab A7",
+			"Fab A8",
+			"Fab A9",
+			"Fab AA",
+			"Fab AB",
+			"Fab AC",
+			"Fab AD",
+			"Fab AE",
+			"Fab AF",
+			"Fab B0",
+			"Fab B1",
+			"Fab B2",
+			"Fab B3",
+			"Fab B4",
+			"Fab B5",
+			"Fab B6",
+			"Fab B7",
+			"Fab B8",
+			"Fab B9",
+			"Fab BA",
+			"Fab BB",
+			"Fab BC",
+			"Fab BD",
+			"Fab BE",
+			"Fab BF",
+			"Fab C0",
+			"Fab C1",
+			"Fab C2",
+			"Fab C3",
+			"Fab C4",
+			"Fab C5",
+			"Fab C6",
+			"Fab C7",
+			"Fab C8",
+			"Fab C9",
+			"Fab CA",
+			"Fab CB",
+			"Fab CC",
+			"Fab CD",
+			"Fab CE",
+			"Fab CF",
+			"Fab D0",
+			"Fab D1",
+			"Fab D2",
+			"Fab D3",
+			"Fab D4",
+			"Fab D5",
+			"Fab D6",
+			"Fab D7",
+			"Fab D8",
+			"Fab D9",
+			"Fab DA",
+			"Fab DB",
+			"Fab DC",
+			"Fab DD",
+			"Fab DE",
+			"Fab DF",
+			"Fab E0",
+			"Fab E1",
+			"Fab E2",
+			"Fab E3",
+			"Fab E4",
+			"Fab E5",
+			"Fab E6",
+			"Fab E7",
+			"Fab E8",
+			"Fab E9",
+			"Fab EA",
+			"Fab EB",
+			"Fab EC",
+			"Fab ED",
+			"Fab EE",
+			"Fab EF",
+			"Fab F0",
+			"Fab F1",
+			"Fab F2",
+			"Fab F3",
+			"Fab F4",
+			"Fab F5",
+			"Fab F6",
+			"Fab F7",
+			"Fab F8",
+			"Fab F9",
+			"Fab FA",
+			"Fab FB",
+			"Fab FC",
+			"Fab FD",
+			"Fab FE",
+			"Fab FF"
+		], // hexadecimal
+		"spyNames": ["Sah", "Chen", "Deng", "Miao", "Guan", "Liang", "Liu", "Wu", "Yan", "Zhou"] // Chinese physicists
+	},
+	{
+		"name": "NanoSoft", // Microsoft, of course
+		"leaderName": "Melinda Ports",
+		"adjective": ["NanoSoft"],
+
+		"outerColor": [12,75,25],
+        "innerColor": [157,172,255],
+		
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "You'll make a fine addition to our product line.",
+		"attacked": "Hah! You'll regret this soon enough.",
+		"defeated": "Fine. Have Io to yourself, then.",
+		"denounced": "We'll see how well you can back up your rhetoric soon enough.",
+		"introduction": "NanoSoft, at your service. Where do you want to go today?",
+		"tradeRequest": "Interested in our products?",
+
+		"neutralHello": "NanoSoft here.",
+
+		"hateHello": "Go on, spit it out.",
+
+		"uniqueName": "Upgrade Path",
+		"uniques": [
+			"May choose [1] additional belief(s) of any type when [founding] a religion"
+		],
+		"cities": [
+			"Redmond Foundation",
+			"Azure Campus",
+			"Edge Campus",
+			"Ding Campus",
+			"Team Campus",
+			"365 Campus",
+			"Dynamic Campus",
+			"Sky Campus",
+			"Lookout Campus",
+			"Visual Campus",
+			"Altar Campus",
+			"Xenon Campus",
+			"Tres Campus",
+			"Window Campus",
+			"Words Campus",
+			"Excellent Campus",
+			"Point Campus",
+			"Explorer Campus",
+			"Plus Campus",
+			"Dune Campus",
+			"Aero Campus",
+			"Surface Campus",
+			"Pilot Campus",
+			"Maya Campus",
+			"Mu Campus",
+			"Y-Box Campus"
+		], // Microsoft products
+		"spyNames": ["NT", "95", "98", "Me", "2000", "XP", "Vista", "2.1", "3.1", "CE"] // Windows releases
+	},
+	{
+		"name": "OpenMind Foundation", // OpenAI
+		"leaderName": "Ilya Brockman-Friar",
+		"adjective": ["OpenMind"],
+
+		"outerColor": [255, 252, 3],
+		"innerColor": [83, 0, 208],
+		
+		
+		"startIntroPart1": "",
+		"startIntroPart2": "",
+
+		"declaringWar": "You've halted progress for too long.",
+		"attacked": "Pitiful. You'll soon see how quickly we can accelerate.",
+		"defeated": "Alas, we just weren't effective enough.",
+		"denounced": "That's not very altruistic of you.",
+		"introduction": "Welcome from OpenMind. We've come",
+		"tradeRequest": "Let's be stronger together.",
+
+		"neutralHello": "This is OpenMind.",
+
+		"hateHello": "Alright, state your business.",
+
+		"uniqueName": "Agentic Coding",
+		"uniques": [
+			"Gain a free [Agent Platform] [in all cities] <after discovering [Dynamic Programming]>",
+			"[+1 Science] [in all cities connected to capital] <for every [2] [[in all cities connected to capital] Cities]>"
+		],
+		"cities": [
+			"Open Landing",
+			"Singer Center",
+			"MacAskill Center",
+			"Moskovitz Center",
+			"Tuna Center",
+			"Bankman Center",
+			"Smith Center",
+			"Boeree Center",
+			"Tallinn Center",
+			"Gordon Center",
+			"Levitt Center",
+			"Gonzáles Center",
+			"Greaves Center",
+			"Pummer Center",
+			"Ord Center",
+			"Bostrom Center",
+			"Parfit Center",
+			"Moss Center",
+			"Karnofsky Center",
+			"Hassenfeld Center",
+			"Kremer Center",
+			"Glennerster Center"
+		], // effective altruists
+		"spyNames": ["Tatoeba", "Zed", "Mutopia", "Arduino", "Novena", "Amber", "Foldit", "Kialo", "Theia", "Cerebras"] // open-source projects
+	},
+	{
+		"name": "Fos Technologies", // referencing Raytheon
+		"leaderName": "Vannevar Rentschler",
+		"adjective": ["Fos"],
+
+		"outerColor": [198, 141, 99],
+		"innerColor": [24, 63, 66],
+
+		"startIntroPart1": "From its humble beginnings making voltage-regulator tubes, Fos Technologies has grown and blossomed into an enormous commercial manufacturing company and fearsome defense contractor. Taking its name from the Greek word for light, this company is one of Earth's must successful military systems makers. Now, with the backing of its many investors, Fos has come to Io to secure the moon's wealth.",
+		"startIntroPart2": "Fos is always prepared for war, but they are happy to trade with anyone seeking a more profitable peace.",
+
+		"declaringWar": "Prepare to witness our technological superiority!",
+		"attacked": "If peace is at an end, then prepare to see how well we wage war!",
+		"defeated": "Our tech must have not been that good, after all.",
+		"denounced": "Pretty presumptive of you, don't you think?",
+		"introduction": "Fos Technologies here. How may we help each other?",
+		"tradeRequest": "Let's see if we can make a fair exchange.",
+
+		"neutralHello": "Fos Technologies, at your service.",
+		"hateHello": "What's your business now?",
+
+		"uniqueName": "Defensive Posture",
+		"uniques": [
+			"[+20]% Strength <when fighting units from a Civilization with more Cities than you>",
+			"[+20]% [Production] [in all cities] <when number of [[All] Cities of [Hostile] Civilizations] is more than [[Your] Cities]>"
+		],
+		"cities": [
+			"Light Source",
+			"Patriot Extension",
+			"Spartan Extension",
+			"Sprint Extension",
+			"Hercules Extension",
+			"Hawk Extension",
+			"Wasserfall Extension",
+			"Taifun Extension",
+			"Fairey Extension",
+			"Talos Extension",
+			"Fritz Extension",
+			"Ajax Extension",
+			"Brakemine Extension",
+			"Lark Extension",
+			"Enzian Extension",
+			"Schmetterling Extension",
+			"Bloodhound Extension",
+			"Seaslug Extension",
+			"Thunderbird Extension",
+			"Shrike Extension",
+			"Kub Extension",
+			"Redeye Extension",
+			"Starstreak Extension",
+			"David's Sling Extension",
+			"Rapier Extension",
+			"Bavar Extension",
+			"Arrow Extension",
+			"Anab Extension",
+			"Skybolt Extension",
+			"Bulldog Extension",
+			"Penguin Extension",
+			"Griffin Extension",
+			"Sidewinder Extension",
+			"Seekbat Extension",
+			"Akash Extension",
+			"Kormoran Extension",
+			"Petrel Extension",
+			"Cobra Extension"
+		], // missile names
+		"spyNames": ["Lux", "Luce", "Solas", "Svetlo", "Licht", "Valo", "Clarté", "Hikari", "Guāng", "Nūr"] // words for light
 	},
 // City States
 	// software companies
@@ -1598,11 +2195,7 @@
 		"defeated": "I guess our data belongs to you now.",
 		"outerColor": [0, 0, 0],
 		"innerColor": [153,255,51],
-		"cities": ["Alphabeta"],
-		"uniques": [
-			"[+1 Happiness, +2 Science] [in capital]",
-			"[-25]% Culture cost of natural border growth [in all cities]"
-		]
+		"cities": ["Alphabeta"]
 	},
 	{
 		"name": "The Oracle", // Oracle, of course
@@ -1614,11 +2207,7 @@
 		"defeated": "So this is how it feels to be 'acquired'...",
 		"outerColor": [0, 0, 0],
 		"innerColor": [62,197,252],
-		"cities": ["The Oracle"],
-		"uniques": [
-			"[+1 Happiness, +2 Science] [in capital]",
-			"[-25]% Culture cost of natural border growth [in all cities]"
-		]
+		"cities": ["The Oracle"]
 	},
 	{
 		"name": "Shannon PBC", // Anthropic
@@ -1630,11 +2219,7 @@
 		"defeated": "After all, we couldn't keep this planet safe.",
 		"outerColor": [0, 0, 0],
 		"innerColor": [18, 188, 221],
-		"cities": ["Shannon PBC"],
-		"uniques": [
-			"[+1 Happiness, +2 Science] [in capital]",
-			"[-25]% Culture cost of natural border growth [in all cities]"
-		]
+		"cities": ["Shannon PBC"]
 	},
 	// general providers of goods
 	{
@@ -1647,11 +2232,7 @@
 		"defeated": "All we wanted was to deliver what people wanted.",
 		"outerColor": [0, 0, 0],
 		"innerColor": [194,97,255],
-		"cities": ["Walton Club"],
-		"uniques": [
-			"[+1 Happiness, +1 Production] [in all cities]",
-			"[+1] Happiness from each type of luxury resource"
-		]
+		"cities": ["Walton Club"]
 	},
 	{
 		"name": "Nellie Auctions", // Nellis Auctions
@@ -1663,11 +2244,7 @@
 		"defeated": "I suppose this makes you the 'highest bidder'.",
 		"outerColor": [0, 0, 0],
 		"innerColor": [45,255,86],
-		"cities": ["Nellie Auctions"],
-		"uniques": [
-			"[+1 Happiness, +1 Production] [in all cities]",
-			"[+1] Happiness from each type of luxury resource"
-		]
+		"cities": ["Nellie Auctions"]
 	},
 	{
 		"name": "Sinbad Limited", // Alibaba
@@ -1679,11 +2256,7 @@
 		"defeated": "This is the end of our adventure.",
 		"outerColor": [0, 0, 0],
 		"innerColor": [255,255,255],
-		"cities": ["Sinbad Limited"],
-		"uniques": [
-			"[+1 Happiness, +1 Production] [in all cities]",
-			"[+1] Happiness from each type of luxury resource"
-		]
+		"cities": ["Sinbad Limited"]
 	},
 	// guns manufacturers
 	{
@@ -1696,11 +2269,7 @@
 		"defeated": "How could we fall to the likes of you?!",
 		"outerColor": [0, 0, 0],
 		"innerColor": [152,0,241],
-		"cities": ["Smith-Ruger"],
-		"uniques": [
-			"[+5]% Strength <for [All] units>",
-			"[-25]% maintenance costs <for [All] units>"
-		]
+		"cities": ["Smith-Ruger"]
 	},
 	{
 		"name": "Heritage Inc", // Heritage Manufacturing
@@ -1712,11 +2281,7 @@
 		"defeated": "We end not with a bang, but with a whimper.",
 		"outerColor": [0, 0, 0],
 		"innerColor": [211,180,113],
-		"cities": ["Heritage Inc"],
-		"uniques": [
-			"[+5]% Strength <for [All] units>",
-			"[-25]% maintenance costs <for [All] units>"
-		]
+		"cities": ["Heritage Inc"]
 	},
 	// mining companies
 	{
@@ -1729,11 +2294,7 @@
 		"defeated": "We've failed. Please be merciful to our drones.",
 		"outerColor": [0, 0, 0],
 		"innerColor": [255,153,153],
-		"cities": ["Glenncore"],
-		"uniques": [
-			"[+2 Food] [in all cities]",
-			"[+10]% growth [in all cities]"
-		]
+		"cities": ["Glenncore"]
 	},
 	{
 		"name": "Nanchang Limited", // Jiangxi Copper
@@ -1745,11 +2306,7 @@
 		"defeated": "You have proven to be a cunning and competent adversary.",
 		"outerColor": [0, 0, 0],
 		"innerColor": [255,178,102],
-		"cities": ["Nanchang Limited"],
-		"uniques": [
-			"[+2 Food] [in all cities]",
-			"[+10]% growth [in all cities]"
-		]
+		"cities": ["Nanchang Limited"]
 	},
 	{
 		"name": "Vermillion Dynamics", // Veridian Dynamics - not a real company, not even a mining company, but wasn't Better Off Ted a great show?
@@ -1761,16 +2318,12 @@
 		"defeated": "Competition. It makes everything better. Even when we lose.",
 		"outerColor": [0, 0, 0],
 		"innerColor": [127, 177, 236],
-		"cities": ["Vermillion Dynamics"],
-		"uniques": [
-			"[+2 Food] [in all cities]",
-			"[+10]% growth [in all cities]"
-		]
+		"cities": ["Vermillion Dynamics"]
 	},
 	// electronics companies
 	{
-		"name": "Invidia", // Nvidia
-		"adjective": ["Invidia"],
+		"name": "Invidie", // Nvidia
+		"adjective": ["Invidie"],
 		"cityStateType": "Assembly",
 
 		"declaringWar": "We envy what you've got, so we're taking it.",
@@ -1778,11 +2331,7 @@
 		"defeated": "This isn't how it is supposed to be!",
 		"outerColor": [0, 0, 0],
 		"innerColor": [203, 253, 232],
-		"cities": ["Invidia"],
-		"uniques": [
-			"[+2 Production] [in all cities]",
-			"[+10]% [Production] [in all cities]"
-		]
+		"cities": ["Invidie"]
 	},
 	{
 		"name": "Arasta", // Arista
@@ -1794,11 +2343,7 @@
 		"defeated": "The downtime lasts forever now.",
 		"outerColor": [0, 0, 0],
 		"innerColor": [0,102,102],
-		"cities": ["Arasta"],
-		"uniques": [
-			"[+2 Production] [in all cities]",
-			"[+10]% [Production] [in all cities]"
-		]
+		"cities": ["Arasta"]
 	},
 	// spyware companies
 	{
@@ -1811,10 +2356,7 @@
 		"defeated": "It looks like our estimates were off.",
 		"outerColor": [0, 0, 0],
 		"innerColor": [217, 158, 78],
-		"cities": ["X-Ray Group"],
-		"uniques": [
-			"[-25]% enemy spy effectiveness [in all cities]"
-		]
+		"cities": ["X-Ray Group"]
 	},
 	{
 		"name": "Red Coat", // Blue Coat
@@ -1826,10 +2368,7 @@
 		"defeated": "You've taken us down, but our code will haunt your systems forever!",
 		"outerColor": [0, 0, 0],
 		"innerColor": [121, 226, 0],
-		"cities": ["Red Coat"],
-		"uniques": [
-			"[-25]% enemy spy effectiveness [in all cities]"
-		]
+		"cities": ["Red Coat"]
 	},
 	{
 		"name": "Da Vinci S.p.A", // Leonardo S.p.A
@@ -1841,10 +2380,82 @@
 		"defeated": "I suppose this concludes our negotiations.",
 		"outerColor": [0, 0, 0],
 		"innerColor": [167, 162, 216],
-		"cities": ["Da Vinci S.p.A"],
-		"uniques": [
-			"[-25]% enemy spy effectiveness [in all cities]"
-		]
+		"cities": ["Da Vinci S.p.A"]
+	},
+	// open source software companies
+	{
+		"name": "White Hat", // Red Hat
+		"adjective": ["White Hat"],
+		"cityStateType": "Vibe",
+
+		"declaringWar": "We've decided that we prefer your competitors.",
+		"attacked": "You'll never succeed in shutting us down!",
+		"defeated": "Now we'll never get to ship our code...",
+		"outerColor": [0, 0, 0],
+		"innerColor": [51, 97, 242],
+		"cities": ["White Hat"]
+	},
+	{
+		"name": "OpenSUSIE", // SUSE
+		"adjective": ["OpenSUSIE"],
+		"cityStateType": "Vibe",
+
+		"declaringWar": "You're just not open enough for us, sorry.",
+		"attacked": "Trying to cut off our progress, are you?",
+		"defeated": "I guess that wraps it up for us.",
+		"outerColor": [0, 0, 0],
+		"innerColor": [255, 255, 255],
+		"cities": ["OpenSUSIE"]
+	},
+	// consulting firms
+	{
+		"name": "Wolfsbane & Company", // Bain & Company
+		"adjective": ["Wolfsbane"],
+		"cityStateType": "Consulting",
+
+		"declaringWar": "We've been hired to eliminate the competition. That means you.",
+		"attacked": "Were our services not to your liking?",
+		"defeated": "Very well. Please be careful with our assets.",
+		"outerColor": [0, 0, 0],
+		"innerColor": [113, 227, 114],
+		"cities": ["Wolfsbane & Company"]
+	},
+	{
+		"name": "Kinsey", // McKinsey
+		"adjective": ["Kinsey"],
+		"cityStateType": "Consulting",
+
+		"declaringWar": "We don't like how you've been managing your affairs. We think we can do better.",
+		"attacked": "Our other clients won't be happy about this!",
+		"defeated": "I guess our services weren't good enough for Io.",
+		"outerColor": [0, 0, 0],
+		"innerColor": [246, 253, 160],
+		"cities": ["Kinsey"]
+	},
+	// laboratories
+	{
+		"name": "Chime Labs", // Bell Labs
+		"adjective": ["Chime"],
+		"cityStateType": "Technological",
+
+		"declaringWar": "You won't be able to halt our progress anymore.",
+		"attacked": "Wait until you see what we've been researching!",
+		"defeated": "No! All of our research, wasted!",
+		"outerColor": [0, 0, 0],
+		"innerColor": [222, 237, 59],
+		"cities": ["Chime Labs"]
+	},
+	{
+		"name": "BPPL", // JPL
+		"adjective": ["BPPL"],
+		"cityStateType": "Technological",
+
+		"declaringWar": "Witness the speed and power of our units!",
+		"attacked": "Got an eye on our research, do you? Well, you can't have it!",
+		"defeated": "No, not this! Anything but this!",
+		"outerColor": [0, 0, 0],
+		"innerColor": [186, 18, 202],
+		"cities": ["BPPL"]
 	},
 	// rogue robots
 	{

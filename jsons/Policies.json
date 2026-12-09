@@ -182,12 +182,75 @@
 			}
 		]
 	},
+    {
+		"name": "Scripting",
+		"era": "Exploring era",
+		"uniques": [
+			"[+33]% Production when constructing [Faith] buildings [in all cities]",
+            "[+1 Faith] [in capital]"
+		],
+		"policies": [
+			{
+                "name": "Beta Testing",
+                "uniques": [
+                    "[+1 Faith] from every [Terminal]"
+                    // plus whatever comes next
+                ],
+                "row": 1,
+                "column": 1
+            },
+			{
+                "name": "Innovation",
+                "uniques": ["[-25]% Faith cost of generating Great Prophet equivalents"],
+                "row": 1,
+                "column": 3
+            },
+			{
+				"name": "Inspiration",
+				"uniques": [
+                    "[+1 Culture, +1 Science] from every [Terminal]"
+                    // more buildings here
+                ],		
+				"row": 1,
+				"column": 5
+			},
+			{
+				"name": "Killer Apps",
+				"uniques": [
+					"[+25]% Natural religion spread [in cities following our religion]",
+                    "Religion naturally spreads to cities [+1] tiles away"
+				],
+				"requires": ["Beta Testing"],
+				"row": 2,
+				"column": 1
+			},
+			{
+				"name": "Intuitive Interfaces",
+				"uniques": [
+                    "Gain a free [Pantheon] belief",
+                    "Gain a free [Pantheon] belief <upon founding a Pantheon>",
+                    "[+1 Happiness] from every [Terminal]"
+                ],
+				"requires": ["Inspiration"],
+				"row": 2,
+				"column": 5
+			},
+			{
+				"name": "Scripting Complete",
+				"uniques": [
+                    "[Faith] cost of purchasing items in cities [-20]%",
+                    "[+3 Gold, +3 Culture] from every [App store]"
+				]
+			}
+		]
+	},
 	{
 		"name": "Militarism",
 		"era": "Exploring era",
 		"uniques": [
 			"[+33]% Production when constructing [Tactical Simulator] buildings [in all cities]",
             "[+33]% Production when constructing [Advanced Tactical Simulator] buildings [in all cities]",
+            "[+33]% Production when constructing [Utility Fog Generator] buildings [in all cities]",
 			"[-33]% maintenance costs <for [All] units>"
 		],
 		"policies": [
@@ -214,7 +277,8 @@
 				"uniques": [
 					"[-33]% Gold cost of upgrading <for [Military] units>",
 					"[+1 Happiness, +1 Culture] from every [Tactical Simulator]",
-					"[+1 Happiness, +1 Culture] from every [Advanced Tactical Simulator]"
+					"[+1 Happiness, +1 Culture] from every [Advanced Tactical Simulator]",
+                    "[+1 Happiness, +1 Culture] from every [Utility Fog Generator]"
 				],
 				"requires": ["Reinforcement","Combat Expertise"],
 				"row": 2,
@@ -509,7 +573,8 @@
                 "uniques": [
                     "[+1 Happiness, +1 Science] from every [Distributed Processor]",
                     "[+1 Happiness, +1 Science] from every [Deep Learning Processor]",
-                    "[+1 Happiness, +1 Science] from every [Tensor Processor]"
+                    "[+1 Happiness, +1 Science] from every [Tensor Processor]",
+                    "[+1 Happiness, +1 Science] from every [Quantum Gate Array]"
                 ],
                 "row": 1,
                 "column": 2
@@ -543,7 +608,8 @@
                     "Free Social Policy",
                     "[+1 Culture] from every [Distributed Processor]",
                     "[+1 Culture] from every [Deep Learning Processor]",
-                    "[+1 Culture] from every [Tensor Processor]"
+                    "[+1 Culture] from every [Tensor Processor]",
+                    "[+1 Culture] from every [Quantum Gate Array]"
                 ],
                 "requires": ["Genetic Programming", "Virtual Machines"],
                 "row": 3,
@@ -561,13 +627,6 @@
     {
         "name": "Construction",
         "era": "Exploiting era",
-        /*"priorities": {
-            "Neutral": 10,
-            "Cultural": 5,
-            "Diplomatic": 10,
-            "Domination": 5,
-            "Scientific": 5
-        },*/
         "uniques": [
             "[+25]% [Gold] [in all cities]",
             "Only available <before adopting [Research]>",

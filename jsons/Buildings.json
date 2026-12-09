@@ -33,7 +33,7 @@
             "Empire enters golden age",
             "[+200]% weight to this choice for AI decisions",
             "Only available <with [Alien Invasion]> <hidden from users>",
-            "Set [Alien Invasion] to [0] <hidden from users>"
+            "Set [Alien Defeat] to [1] <hidden from users>"
         ],
         "quote": "We have defeated the extraterrestrial invaders and saved Io!",
         "civilopediaText": [
@@ -105,6 +105,21 @@
         "requiredTech": "Infrastructure"
     },
     {
+        "name": "Compatibility Layer",
+        "uniqueTo": "Constellation Holdings",
+        "replaces": "Assimilation Protocol",
+        "cost": 30,
+        "maintenance": 0,
+        "science": 1,
+        "uniques": [
+            "Removes extra unhappiness from annexed cities",
+            "Can only be built <in [Annexed] cities>",
+            "Destroyed when the city is captured",
+            "Provides [1] [Weight]"
+        ],
+        "requiredTech": "Dynamic Programming"
+    },
+    {
 		"name": "Distributed Processor",
 		"culture": 2,
 		"cost": 40,
@@ -148,6 +163,16 @@
 		"uniques": [
             "[+1 Science] per [2] population [in this city]",
             "[+15]% [Production] [in this city] <during We Love The King Day>",
+            "Consumes [1] [Power]",
+            "Provides [1] [Weight]"
+        ],
+		"requiredTech": "Prototyping"
+	},
+    {
+		"name": "Terminal",
+		"maintenance": 1,
+        "faith": 1,
+		"uniques": [
             "Consumes [1] [Power]",
             "Provides [1] [Weight]"
         ],
@@ -206,7 +231,21 @@
         "maintenance": 1,
         "requiredTech": "Dynamic Programming",
         "uniques": [
-            "Consumes [1] [Power]"
+            "Consumes [1] [Power]",
+            "Provides [1] [Weight]"
+        ]
+    },
+    {
+        "name": "Agent Platform",
+        "uniqueTo": "OpenMind Foundation",
+        "replaces": "Parallel Processor",
+        "happiness": 2,
+        "faith": 1,
+        "requiredTech": "Dynamic Programming",
+        "uniques": [
+            "Automatically built in all cities where it is buildable",
+            "Destroyed when the city is captured",
+            "Provides [1] [Weight]"
         ]
     },
     {
@@ -253,7 +292,7 @@
         "culture": 1,
         "cost": 125,
         "uniques": [
-            "[All] Units adjacent to this city heal [+15] HP per turn when healing",
+            "[All] Units adjacent to this city heal [+5] HP per turn when healing <in [All] cities>",
             "[+5] HP when healing <in [Friendly Land] tiles>",
             "Cost increases by [30] per owned city",
             "Consumes [1] [Power]",
@@ -384,22 +423,7 @@
         "food": 2,
         "uniques": [
             "[-50]% Food consumption by [Specialists] [in this city]",
-            "Comment [[-50]% Oxygen consumption by specialists in this factory] <Civilopedia link [Resources/Oxygen]>",
-            "Provides [1] [Oxygen] <in this city> <in cities with at least [2] [Specialists]> <hidden from users>",
-            "Provides [1] [Oxygen] <in this city> <in cities with at least [4] [Specialists]> <hidden from users>",
-            "Provides [1] [Oxygen] <in this city> <in cities with at least [6] [Specialists]> <hidden from users>",
-            "Provides [1] [Oxygen] <in this city> <in cities with at least [8] [Specialists]> <hidden from users>",
-            "Provides [1] [Oxygen] <in this city> <in cities with at least [10] [Specialists]> <hidden from users>",
-            "Provides [1] [Oxygen] <in this city> <in cities with at least [12] [Specialists]> <hidden from users>",
-            "Provides [1] [Oxygen] <in this city> <in cities with at least [14] [Specialists]> <hidden from users>",
-            "Provides [1] [Oxygen] <in this city> <in cities with at least [16] [Specialists]> <hidden from users>",
-            "Provides [1] [Oxygen] <in this city> <in cities with at least [18] [Specialists]> <hidden from users>",
-            "Provides [1] [Oxygen] <in this city> <in cities with at least [20] [Specialists]> <hidden from users>",
-            "Provides [1] [Oxygen] <in this city> <in cities with at least [22] [Specialists]> <hidden from users>",
-            "Provides [1] [Oxygen] <in this city> <in cities with at least [24] [Specialists]> <hidden from users>",
-            "Provides [1] [Oxygen] <in this city> <in cities with at least [26] [Specialists]> <hidden from users>",
-            "Provides [1] [Oxygen] <in this city> <in cities with at least [28] [Specialists]> <hidden from users>",
-            "Provides [1] [Oxygen] <in this city> <in cities with at least [30] [Specialists]> <hidden from users>",
+            "Provides [1] [Oxygen] <in this city> <for every [2] [[Specialists] in [in this city] Cities]>",
             "Consumes [1] [Power]",
             "Provides [1] [Weight]"
         ],
@@ -435,6 +459,20 @@
         "requiredBuilding": "Distributed Processor",
         "requiredTech": "Precision Machining",
         "maintenance": 1
+    },
+    {
+        "name": "Gap Generator",
+        "uniqueTo": "The Others",
+        "science": 1,
+        "cityStrength": 1,
+        "uniques": [
+            "Consumes [1] [Power]",
+            "Comment [[-2] Sight for foreign units within [4] tiles of this factory]",
+            "Limited to [0] per Civilization <for [non-[The Others]] Civilizations>",
+            "Destroyed when the city is captured",
+            "Provides [1] [Weight]"
+        ],
+        "requiredTech": "Precision Machining"
     },
 
     {
@@ -535,6 +573,20 @@
         "requiredTech": "Neural Networks",
         "requiredBuilding": "Tactical Simulator"
     },
+    {
+        "name": "Circuit Hardening Facility",
+        "maintenance": 2,
+        "uniqueTo": "TS Manufacturing",
+        "replaces": "Advanced Tactical Simulator",
+        "uniques": [
+            "Consumes [1] [Power]",
+            "New [Military] units start with [20] XP [in this city]",
+            "Provides [1] [Weight]",
+            "All newly-trained [non-[Air]] units [in this city] receive the [Rad Shielding] promotion"
+        ],
+        "requiredTech": "Neural Networks",
+        "requiredBuilding": "Tactical Simulator"
+    },
 
     {
         "name": "Battlefield Management System",
@@ -575,6 +627,16 @@
 		"requiredTech": "Solid State Physics",
         "requiredBuilding": "Inventory Recorder"
 	},
+    {
+        "name": "Sandbox",
+        "faith": 2,
+        "uniques": [
+            "Consumes [1] [Power]",
+            "Provides [1] [Weight]"
+        ],
+        "requiredTech": "Solid State Physics",
+        "requiredBuilding": "Terminal"
+    },
     {
         "name": "Next-Gen Assembly Line",
         "production": 2,
@@ -989,6 +1051,18 @@
         "requiredTech": "Quantum Supremacy"
     },
     {
+        "name": "Rapid Feedback Loop",
+        "faith": 3,
+        "uniques": [
+            "Consumes [2] [Power]",
+            "Provides [1] [Weight]",
+            "[+25]% Natural religion spread [in this city]"
+        ],
+        "maintenance": 4,
+        "requiredBuilding": "Sandbox",
+        "requiredTech": "Quantum Supremacy"
+    },
+    {
         "name": "Utility Fog Generator",
         "science": 1,
         "uniques": [
@@ -999,6 +1073,46 @@
         ],
         "maintenance": 4,
         "requiredTech": "Programmable Matter"
+    },
+
+    // religious (script) buildings
+
+    {
+        "name": "App Lab",
+        "culture": 2,
+        "happiness": 2,
+        "faith": 2,
+        "cost":0,
+        "uniques": [
+            "Unbuildable",
+            "Destroyed when the city is captured"
+        ]
+    },
+    {
+        "name": "Backup Plant",
+        "culture": 1,
+        "happiness": 1,
+        "faith": 1,
+        "production": 2,
+        "cost":0,
+        "uniques": [
+            "Unbuildable",
+            "Destroyed when the city is captured",
+            "Provides [2] [Power] <in this city>"
+        ]
+    },
+    {
+        "name": "Force Field",
+        "culture": 1,
+        "happiness": 1,
+        "faith": 1,
+        "cityStrength": 5,
+        "cityHealth": 25,
+        "cost": 0,
+        "uniques": [
+            "Unbuildable",
+            "Destroyed when the city is captured"
+        ]
     }
 
 ]

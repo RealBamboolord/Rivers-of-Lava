@@ -1,12 +1,11 @@
 {
     "isBaseRuleset": true,
     "uniques": [
-        "Disable religion",
         "Can trade civilization introductions for [100] Gold",
         "Allow City States to spawn with additional units",
-        "Cannot be used as permanent audiovisual mod",
-        "Suppress warning [*contains a conditional on a unit movement unique*]",
-        "Suppress warning [*may cause translation problems*]"
+        "Cannot be used as permanent audiovisual mod"
+        //"Suppress warning [*contains a conditional on a unit movement unique*]",
+        //"Suppress warning [*may cause translation problems*]"
     ],
     "constants":{
         "maxXPfromBarbarians":60,
